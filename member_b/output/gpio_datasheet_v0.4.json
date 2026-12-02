@@ -1,0 +1,1064 @@
+{
+  "file": "gpio_datasheet_v0.4.pdf",
+  "tables": [
+    {
+      "id": "T1-1",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": "Table 2-1 GPIO hardware ports",
+      "section": "2",
+      "pages": [
+        1
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Port",
+        "Dir",
+        "Width",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "hw_data_in",
+            "in",
+            "32",
+            "New value for DATA_IN."
+          ],
+          "raw_cells": [
+            "hw_data_in",
+            "in",
+            "32",
+            "New value for DATA_IN."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "hw_data_in in 32 New value for DATA_IN."
+          }
+        },
+        {
+          "cells": [
+            "hw_data_in_we",
+            "in",
+            "1",
+            "Loads hw_data_in into DATA_IN."
+          ],
+          "raw_cells": [
+            "hw_data_in_we",
+            "in",
+            "1",
+            "Loads hw_data_in into DATA_IN."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "hw_data_in_we in 1 Loads hw_data_in into DATA_IN."
+          }
+        },
+        {
+          "cells": [
+            "reg_data_out",
+            "out",
+            "32",
+            "Current value of DATA_OUT."
+          ],
+          "raw_cells": [
+            "reg_data_out",
+            "out",
+            "32",
+            "Current value of DATA_OUT."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "reg_data_out out 32 Current value of DATA_OUT."
+          }
+        },
+        {
+          "cells": [
+            "reg_dir",
+            "out",
+            "32",
+            "Current value of DIR."
+          ],
+          "raw_cells": [
+            "reg_dir",
+            "out",
+            "32",
+            "Current value of DIR."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "reg_dir out 32 Current value of DIR."
+          }
+        },
+        {
+          "cells": [
+            "reg_rise_en",
+            "out",
+            "32",
+            "Current value of RISE_EN."
+          ],
+          "raw_cells": [
+            "reg_rise_en",
+            "out",
+            "32",
+            "Current value of RISE_EN."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "reg_rise_en out 32 Current value of RISE_EN."
+          }
+        },
+        {
+          "cells": [
+            "reg_fall_en",
+            "out",
+            "32",
+            "Current value of FALL_EN."
+          ],
+          "raw_cells": [
+            "reg_fall_en",
+            "out",
+            "32",
+            "Current value of FALL_EN."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "reg_fall_en out 32 Current value of FALL_EN."
+          }
+        },
+        {
+          "cells": [
+            "hw_set_irq_stat",
+            "in",
+            "32",
+            "Sets IRQ_STAT bits (one-cycle pulse)."
+          ],
+          "raw_cells": [
+            "hw_set_irq_stat",
+            "in",
+            "32",
+            "Sets IRQ_STAT bits (one-cycle pulse)."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "hw_set_irq_stat in 32 Sets IRQ_STAT bits (one-cycle pulse)."
+          }
+        },
+        {
+          "cells": [
+            "reg_debounce",
+            "out",
+            "32",
+            "Current value of DEBOUNCE."
+          ],
+          "raw_cells": [
+            "reg_debounce",
+            "out",
+            "32",
+            "Current value of DEBOUNCE."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "reg_debounce out 32 Current value of DEBOUNCE."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T2-1",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": "Table 4-1 GPIO register summary",
+      "section": "4",
+      "pages": [
+        2,
+        3
+      ],
+      "split_across_pages": true,
+      "header": [
+        "Register",
+        "Offset",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "DATA_IN",
+            "0x00",
+            "RO",
+            "0x00000000",
+            "Input data."
+          ],
+          "raw_cells": [
+            "DATA_IN",
+            "0x00",
+            "RO",
+            "0x00000000",
+            "Input data."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 2,
+            "section": "4",
+            "quote": "DATA_IN 0x00 RO 0x00000000 Input data."
+          }
+        },
+        {
+          "cells": [
+            "DATA_OUT",
+            "0x04",
+            "RW",
+            "0x00000000",
+            "Output data."
+          ],
+          "raw_cells": [
+            "DATA_OUT",
+            "0x04",
+            "RW",
+            "0x00000000",
+            "Output data."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 2,
+            "section": "4",
+            "quote": "DATA_OUT 0x04 RW 0x00000000 Output data."
+          }
+        },
+        {
+          "cells": [
+            "DIR",
+            "0x08",
+            "RW",
+            "0x00000000",
+            "Direction."
+          ],
+          "raw_cells": [
+            "DIR",
+            "0x08",
+            "RW",
+            "0x00000000",
+            "Direction."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 2,
+            "section": "4",
+            "quote": "DIR 0x08 RW 0x00000000 Direction."
+          }
+        },
+        {
+          "cells": [
+            "RISE_EN",
+            "0x0C",
+            "RW",
+            "0x00000000",
+            "Rising-edge interrupt enable."
+          ],
+          "raw_cells": [
+            "RISE_EN",
+            "0x0C",
+            "RW",
+            "0x00000000",
+            "Rising-edge interrupt enable."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 2,
+            "section": "4",
+            "quote": "RISE_EN 0x0C RW 0x00000000 Rising-edge interrupt enable."
+          }
+        },
+        {
+          "cells": [
+            "FALL_EN",
+            "0x10",
+            "RW",
+            "0x00000000",
+            "Falling-edge interrupt enable."
+          ],
+          "raw_cells": [
+            "FALL_EN",
+            "0x10",
+            "RW",
+            "0x00000000",
+            "Falling-edge interrupt enable."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "FALL_EN 0x10 RW 0x00000000 Falling-edge interrupt enable."
+          }
+        },
+        {
+          "cells": [
+            "IRQ_STAT",
+            "0x14",
+            "W1C",
+            "0x00000000",
+            "Interrupt status."
+          ],
+          "raw_cells": [
+            "IRQ_STAT",
+            "0x14",
+            "W1C",
+            "0x00000000",
+            "Interrupt status."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "IRQ_STAT 0x14 W1C 0x00000000 Interrupt status."
+          }
+        },
+        {
+          "cells": [
+            "DEBOUNCE",
+            "0x18",
+            "RW",
+            "0x00000010",
+            "Debounce control."
+          ],
+          "raw_cells": [
+            "DEBOUNCE",
+            "0x18",
+            "RW",
+            "0x00000010",
+            "Debounce control."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "DEBOUNCE 0x18 RW 0x00000010 Debounce control."
+          }
+        },
+        {
+          "cells": [
+            "ID",
+            "0x1C",
+            "RO",
+            "0x4750494F",
+            "Identifier."
+          ],
+          "raw_cells": [
+            "ID",
+            "0x1C",
+            "RO",
+            "0x4750494F",
+            "Identifier."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "ID 0x1C RO 0x4750494F Identifier."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-1",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.1",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15:0",
+            "PINS",
+            "RO",
+            "0x0",
+            "Sampled pin values."
+          ],
+          "raw_cells": [
+            "15:0",
+            "PINS",
+            "RO",
+            "0x0",
+            "Sampled pin values."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.1",
+            "quote": "15:0 PINS RO 0x0 Sampled pin values."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-2",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.2",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15:0",
+            "PINS",
+            "RW",
+            "0x0",
+            "Values driven on output pins."
+          ],
+          "raw_cells": [
+            "15:0",
+            "PINS",
+            "RW",
+            "0x0",
+            "Values driven on output pins."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.2",
+            "quote": "15:0 PINS RW 0x0 Values driven on output pins."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-3",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.3",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15:0",
+            "OE",
+            "RW",
+            "0x0",
+            "1 = pin is an output."
+          ],
+          "raw_cells": [
+            "15:0",
+            "OE",
+            "RW",
+            "0x0",
+            "1 = pin is an output."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.3",
+            "quote": "15:0 OE RW 0x0 1 = pin is an output."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-4",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.4",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15:0",
+            "PINS",
+            "RW",
+            "0x0",
+            "Interrupt on rising edge per pin."
+          ],
+          "raw_cells": [
+            "15:0",
+            "PINS",
+            "RW",
+            "0x0",
+            "Interrupt on rising edge per pin."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.4",
+            "quote": "15:0 PINS RW 0x0 Interrupt on rising edge per pin."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-5",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.5",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15:0",
+            "PINS",
+            "RW",
+            "0x0",
+            "Interrupt on falling edge per pin."
+          ],
+          "raw_cells": [
+            "15:0",
+            "PINS",
+            "RW",
+            "0x0",
+            "Interrupt on falling edge per pin."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.5",
+            "quote": "15:0 PINS RW 0x0 Interrupt on falling edge per pin."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-6",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.6",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15:0",
+            "PINS",
+            "W1C",
+            "0x0",
+            "Edge seen per pin, write 1 to clear."
+          ],
+          "raw_cells": [
+            "15:0",
+            "PINS",
+            "W1C",
+            "0x0",
+            "Edge seen per pin, write 1 to clear."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.6",
+            "quote": "15:0 PINS W1C 0x0 Edge seen per pin, write 1 to clear."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-7",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.7",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "11:0",
+            "CYCLES",
+            "RW",
+            "0x10",
+            "Debounce length in clock cycles."
+          ],
+          "raw_cells": [
+            "11:0",
+            "CYCLES",
+            "RW",
+            "0x10",
+            "Debounce length in clock cycles."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.7",
+            "quote": "11:0 CYCLES RW 0x10 Debounce length in clock cycles."
+          }
+        },
+        {
+          "cells": [
+            "12",
+            "BYPASS",
+            "RW",
+            "0x0",
+            "Disables debouncing."
+          ],
+          "raw_cells": [
+            "12",
+            "BYPASS",
+            "RW",
+            "0x0",
+            "Disables debouncing."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.7",
+            "quote": "12 BYPASS RW 0x0 Disables debouncing."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T4-8",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "5.8",
+      "pages": [
+        4
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "31:0",
+            "VALUE",
+            "RO",
+            "0x4750494F",
+            "Block identifier 'GPIO'."
+          ],
+          "raw_cells": [
+            "31:0",
+            "VALUE",
+            "RO",
+            "0x4750494F",
+            "Block identifier 'GPIO'."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.8",
+            "quote": "31:0 VALUE RO 0x4750494F Block identifier 'GPIO'."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T5-1",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "caption": null,
+      "section": "Appendix A",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Register",
+        "Offset",
+        "Field",
+        "Bits",
+        "Access",
+        "Reset",
+        "SW notes"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "DATA_IN",
+            "0x00",
+            "PINS",
+            "15:0",
+            "RO",
+            "0x0",
+            ""
+          ],
+          "raw_cells": [
+            "DATA_IN",
+            "0x00",
+            "PINS",
+            "15:0",
+            "RO",
+            "0x0",
+            ""
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "DATA_IN 0x00 PINS 15:0 RO 0x0"
+          }
+        },
+        {
+          "cells": [
+            "DATA_OUT",
+            "0x04",
+            "PINS",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "raw_cells": [
+            "DATA_OUT",
+            "0x04",
+            "PINS",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "DATA_OUT 0x04 PINS 15:0 RW 0x0"
+          }
+        },
+        {
+          "cells": [
+            "DIR",
+            "0x08",
+            "OE",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "raw_cells": [
+            "DIR",
+            "0x08",
+            "OE",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "DIR 0x08 OE 15:0 RW 0x0"
+          }
+        },
+        {
+          "cells": [
+            "RISE_EN",
+            "0x0C",
+            "PINS",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "raw_cells": [
+            "RISE_EN",
+            "0x0C",
+            "PINS",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "RISE_EN 0x0C PINS 15:0 RW 0x0"
+          }
+        },
+        {
+          "cells": [
+            "FALL_EN",
+            "0x10",
+            "PINS",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "raw_cells": [
+            "FALL_EN",
+            "0x10",
+            "PINS",
+            "15:0",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "FALL_EN 0x10 PINS 15:0 RW 0x0"
+          }
+        },
+        {
+          "cells": [
+            "IRQ_STAT",
+            "0x14",
+            "PINS",
+            "15:0",
+            "W1C",
+            "0x0",
+            "W1C! driver must not RMW"
+          ],
+          "raw_cells": [
+            "IRQ_STAT",
+            "0x14",
+            "PINS",
+            "15:0",
+            "W1C",
+            "0x0",
+            "W1C! driver must not RMW"
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "IRQ_STAT 0x14 PINS 15:0 W1C 0x0 W1C! driver must not RMW"
+          }
+        },
+        {
+          "cells": [
+            "DEBOUNCE",
+            "0x18",
+            "CYCLES",
+            "11:0",
+            "RW",
+            "0x10",
+            "board team: default 0x20 (32 cycles) from v0.5"
+          ],
+          "raw_cells": [
+            "DEBOUNCE",
+            "0x18",
+            "CYCLES",
+            "11:0",
+            "RW",
+            "0x10",
+            "board team: default 0x20 (32 cycles) from v0.5"
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "DEBOUNCE 0x18 CYCLES 11:0 RW 0x10 board team: default 0x20 (32 cycles) from v0.5"
+          }
+        },
+        {
+          "cells": [
+            "DEBOUNCE",
+            "0x18",
+            "BYPASS",
+            "12",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "raw_cells": [
+            null,
+            null,
+            "BYPASS",
+            "12",
+            "RW",
+            "0x0",
+            ""
+          ],
+          "inherited_columns": [
+            0,
+            1
+          ],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "BYPASS 12 RW 0x0"
+          }
+        },
+        {
+          "cells": [
+            "ID",
+            "0x1C",
+            "VALUE",
+            "31:0",
+            "RO",
+            "0x4750494F",
+            "ASCII 'GPIO'"
+          ],
+          "raw_cells": [
+            "ID",
+            "0x1C",
+            "VALUE",
+            "31:0",
+            "RO",
+            "0x4750494F",
+            "ASCII 'GPIO'"
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "ID 0x1C VALUE 31:0 RO 0x4750494F ASCII 'GPIO'"
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "type": "rotated_table",
+      "detail": "Rotated 90 degrees in memory"
+    },
+    {
+      "page": 5,
+      "type": "merged_cells",
+      "detail": "T5-1: inherited columns [0, 1]"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "DEBOUNCE default, different revision",
+      "status": "unresolved",
+      "sources": [
+        {
+          "file": "gpio_datasheet_v0.4.pdf",
+          "page": 4,
+          "section": "5.7",
+          "quote": "11:0 CYCLES RW 0x10 Debounce length in clock cycles."
+        },
+        {
+          "file": "gpio_datasheet_v0.4.pdf",
+          "page": 5,
+          "section": "Appendix A",
+          "quote": "board team: default 0x20 (32 cycles) from v0.5"
+        }
+      ]
+    }
+  ]
+}

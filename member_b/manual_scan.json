@@ -1,0 +1,461 @@
+[
+  {
+    "id": "T5-1",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "CTRL",
+    "section": "5.1",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "0",
+          "EN",
+          "RW",
+          "0x0",
+          "Starts the counter when 1."
+        ],
+        "raw_cells": [
+          "0",
+          "EN",
+          "RW",
+          "0x0",
+          "Starts the counter when 1."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.1",
+          "quote": "0 EN RW 0x0 Starts the counter when 1."
+        }
+      },
+      {
+        "cells": [
+          "1",
+          "PERIODIC",
+          "RW",
+          "0x0",
+          "Reloads LOAD after expiry when 1."
+        ],
+        "raw_cells": [
+          "1",
+          "PERIODIC",
+          "RW",
+          "0x0",
+          "Reloads LOAD after expiry when 1."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.1",
+          "quote": "1 PERIODIC RW 0x0 Reloads LOAD after expiry when 1."
+        }
+      },
+      {
+        "cells": [
+          "2",
+          "PRESCALE_EN",
+          "RW",
+          "0x0",
+          "Divides the input clock by PRESCALE.DIV+1 when 1."
+        ],
+        "raw_cells": [
+          "2",
+          "PRESCALE_EN",
+          "RW",
+          "0x0",
+          "Divides the input clock by PRESCALE.DIV+1 when 1."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.1",
+          "quote": "2 PRESCALE_EN RW 0x0 Divides the input clock by PRESCALE.DIV+1 when 1."
+        }
+      }
+    ]
+  },
+  {
+    "id": "T5-2",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "LOAD",
+    "section": "5.2",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "31:0",
+          "VALUE",
+          "RW",
+          "0xFFFF",
+          "Start value of the down-counter."
+        ],
+        "raw_cells": [
+          "31:0",
+          "VALUE",
+          "RW",
+          "0xFFFF",
+          "Start value of the down-counter."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.2",
+          "quote": "31:0 VALUE RW 0xFFFF Start value of the down-counter."
+        }
+      }
+    ]
+  },
+  {
+    "id": "T5-3",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "COUNT",
+    "section": "5.3",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "31:0",
+          "VALUE",
+          "RO",
+          "0x0",
+          "Current counter value."
+        ],
+        "raw_cells": [
+          "31:0",
+          "VALUE",
+          "RO",
+          "0x0",
+          "Current counter value."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.3",
+          "quote": "31:0 VALUE RO 0x0 Current counter value."
+        }
+      }
+    ]
+  },
+  {
+    "id": "T5-4",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "PRESCALE",
+    "section": "5.4",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "7:0",
+          "DIV",
+          "RW",
+          "0x3",
+          "Clock divider minus one."
+        ],
+        "raw_cells": [
+          "7:0",
+          "DIV",
+          "RW",
+          "0x3",
+          "Clock divider minus one."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.4",
+          "quote": "7:0 DIV RW 0x3 Clock divider minus one."
+        }
+      }
+    ]
+  },
+  {
+    "id": "T5-5",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "STATUS",
+    "section": "5.5",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "0",
+          "IDLE",
+          "RO",
+          "0x1",
+          "1 when the counter is stopped."
+        ],
+        "raw_cells": [
+          "0",
+          "IDLE",
+          "RO",
+          "0x1",
+          "1 when the counter is stopped."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.5",
+          "quote": "0 IDLE RO 0x1 1 when the counter is stopped."
+        }
+      },
+      {
+        "cells": [
+          "1",
+          "OVF",
+          "RO",
+          "0x0",
+          "1 when the counter wrapped."
+        ],
+        "raw_cells": [
+          "1",
+          "OVF",
+          "RO",
+          "0x0",
+          "1 when the counter wrapped."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.5",
+          "quote": "1 OVF RO 0x0 1 when the counter wrapped."
+        }
+      }
+    ]
+  },
+  {
+    "id": "T5-6",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "IRQ_EN",
+    "section": "5.6",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "0",
+          "EXPIRE",
+          "RW",
+          "0x0",
+          "Enables the expiry interrupt."
+        ],
+        "raw_cells": [
+          "0",
+          "EXPIRE",
+          "RW",
+          "0x0",
+          "Enables the expiry interrupt."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.6",
+          "quote": "0 EXPIRE RW 0x0 Enables the expiry interrupt."
+        }
+      },
+      {
+        "cells": [
+          "1",
+          "OVF",
+          "RW",
+          "0x0",
+          "Enables the overflow interrupt."
+        ],
+        "raw_cells": [
+          "1",
+          "OVF",
+          "RW",
+          "0x0",
+          "Enables the overflow interrupt."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.6",
+          "quote": "1 OVF RW 0x0 Enables the overflow interrupt."
+        }
+      }
+    ]
+  },
+  {
+    "id": "T5-7",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "IRQ_STAT",
+    "section": "5.7",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "0",
+          "EXPIRE",
+          "W1C",
+          "0x0",
+          "Set when the counter reaches zero."
+        ],
+        "raw_cells": [
+          "0",
+          "EXPIRE",
+          "W1C",
+          "0x0",
+          "Set when the counter reaches zero."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.7",
+          "quote": "0 EXPIRE W1C 0x0 Set when the counter reaches zero."
+        }
+      },
+      {
+        "cells": [
+          "1",
+          "OVF",
+          "W1C",
+          "0x0",
+          "Set when the counter wraps."
+        ],
+        "raw_cells": [
+          "1",
+          "OVF",
+          "W1C",
+          "0x0",
+          "Set when the counter wraps."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.7",
+          "quote": "1 OVF W1C 0x0 Set when the counter wraps."
+        }
+      }
+    ]
+  },
+  {
+    "id": "T5-8",
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "caption": "SCRATCH",
+    "section": "5.8",
+    "pages": [
+      5
+    ],
+    "split_across_pages": false,
+    "header": [
+      "Bits",
+      "Field",
+      "Access",
+      "Reset",
+      "Description"
+    ],
+    "method": "manual_scan",
+    "rows": [
+      {
+        "cells": [
+          "31:0",
+          "DATA",
+          "RW",
+          "0x0",
+          "Free for software."
+        ],
+        "raw_cells": [
+          "31:0",
+          "DATA",
+          "RW",
+          "0x0",
+          "Free for software."
+        ],
+        "inherited_columns": [],
+        "source": {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.8",
+          "quote": "31:0 DATA RW 0x0 Free for software."
+        }
+      }
+    ]
+  }
+]
