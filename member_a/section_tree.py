@@ -10,6 +10,9 @@ import pymupdf
 
 HEADING_RE = re.compile(r"^(\d+(?:\.\d+)*)\.?\s+(.+)$")
 FOOTER_RE = re.compile(r"^(?:-\s*\d+\s*-|page\s+\d+(?:\s+of\s+\d+)?|\d+)$", re.IGNORECASE)
+UNNUMBERED_HEADINGS = {
+    "revision history": "rev",
+}
 
 
 def round_bbox(bbox: tuple[float, float, float, float] | list[float]) -> list[float]:
@@ -45,8 +48,11 @@ def is_header_or_footer(text: str, bbox: list[float], page_height: float) -> boo
     clean = text.strip()
     if not clean:
         return True
-    in_margin = bbox[1] < page_height * 0.07 or bbox[3] > page_height * 0.92
-    if in_margin and FOOTER_RE.match(clean):
+    in_top_margin = bbox[1] < page_height * 0.08
+    in_bottom_margin = bbox[3] > page_height * 0.92
+    if (in_top_margin or in_bottom_margin) and FOOTER_RE.match(clean):
+        return True
+    if in_top_margin and "|" in clean:
         return True
     return False
 
@@ -128,12 +134,15 @@ def extract_sections(
                     continue
 
                 match = HEADING_RE.match(text)
-                if not match:
-                    continue
-
-                sec_id, title = match.group(1), match.group(2).strip()
-                looks_like_heading = (size >= body_size * 1.05) or is_bold
-                if not looks_like_heading or len(title) > 120 or title.endswith("."):
+                if match:
+                    sec_id, title = match.group(1), match.group(2).strip()
+                    looks_like_heading = (size >= body_size * 1.05) or is_bold
+                    if not looks_like_heading or len(title) > 120 or title.endswith("."):
+                        continue
+                elif text.lower() in UNNUMBERED_HEADINGS:
+                    sec_id = UNNUMBERED_HEADINGS[text.lower()]
+                    title = text
+                else:
                     continue
 
                 if sec_id not in seen_ids:
@@ -145,7 +154,7 @@ def extract_sections(
                             "level": level,
                             "title": title,
                             "page": page_num,
-                            "end_page": page_num,  # finalized after chunking
+                            "end_page": page_num,
                             "bbox": bbox,
                         }
                     )
