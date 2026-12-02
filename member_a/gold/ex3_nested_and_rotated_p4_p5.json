@@ -1,0 +1,107 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "gpio_datasheet_v0.4.pdf",
+  "page_count": 5,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "note": "Hand-labelled M1 example 3: Nested subsections under Section 5 (page 4) keeping prose separate from bitfield tables (owned by Member B), plus rotated landscape table flag on page 5.",
+  "sections": [
+    {
+      "id": "5",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register descriptions",
+      "page": 4,
+      "end_page": 4,
+      "bbox": null
+    },
+    {
+      "id": "5.1",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DATA_IN (offset 0x00)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": null
+    },
+    {
+      "id": "5.7",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DEBOUNCE (offset 0x18)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": null
+    },
+    {
+      "id": "5.8",
+      "parent_id": "5",
+      "level": 2,
+      "title": "ID (offset 0x1C)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": null
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "C-007",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.1",
+      "kind": "prose",
+      "text": "Input data.",
+      "char_count": 11,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.1",
+        "quote": "Input data."
+      }
+    },
+    {
+      "chunk_id": "C-008",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.7",
+      "kind": "prose",
+      "text": "Debounce control.",
+      "char_count": 17,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.7",
+        "quote": "Debounce control."
+      }
+    },
+    {
+      "chunk_id": "C-009",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.8",
+      "kind": "prose",
+      "text": "Identifier.",
+      "char_count": 11,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.8",
+        "quote": "Identifier."
+      }
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "section": null,
+      "type": "rotated_table",
+      "detail": "Page 5 contains a rotated landscape driver table with no standard portrait prose body (plain text shows only footer '- 5 -')."
+    }
+  ],
+  "conflicts": []
+}
