@@ -1,0 +1,90 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "gpio_datasheet_v0.4.pdf",
+  "page_count": 5,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "note": "Hand-labelled M1 example 2: Section 3 Functional description spanning pages 1-2 with footer '- 1 -' excluded and informative Application note tagged as kind='note'.",
+  "sections": [
+    {
+      "id": "3",
+      "parent_id": null,
+      "level": 1,
+      "title": "Functional description",
+      "page": 1,
+      "end_page": 2,
+      "bbox": null
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "C-003",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not driven. DATA_IN.PINS shows the debounced value of every pin.",
+      "char_count": 172,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not driven. DATA_IN.PINS shows the debounced value of every pin."
+      }
+    },
+    {
+      "chunk_id": "C-004",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered with SLVERR. All registers hold their reset values while rst_n is low.",
+      "char_count": 186,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered with SLVERR. All registers hold their reset values while rst_n is low."
+      }
+    },
+    {
+      "chunk_id": "C-005",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Debug tools can read every register at any time without side effects, because no register in this block clears on read.",
+      "char_count": 119,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Debug tools can read every register at any time without side effects, because no register in this block clears on read."
+      }
+    },
+    {
+      "chunk_id": "C-006",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Interrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits by writing them back.",
+      "char_count": 133,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Interrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits by writing them back."
+      }
+    }
+  ],
+  "flags": [],
+  "conflicts": []
+}

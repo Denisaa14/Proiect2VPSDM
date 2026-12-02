@@ -1,0 +1,283 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "tmr_datasheet_rev0.9_draft.pdf",
+  "page_count": 6,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "note": "Hand-labelled M1 gold for TMR pages 3-6 (continuing after seed/tmr_pages_1_2.gold.json). Page 4 holds only Table 4-1 continuation; Page 5 is a scan with a handwritten correction; Page 6 holds text subsections 5.9 and 5.10.",
+  "sections": [
+    {
+      "id": "3",
+      "parent_id": null,
+      "level": 1,
+      "title": "Functional description",
+      "page": 2,
+      "end_page": 3,
+      "bbox": null
+    },
+    {
+      "id": "4",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register map",
+      "page": 3,
+      "end_page": 4,
+      "bbox": null
+    },
+    {
+      "id": "5",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register descriptions",
+      "page": 5,
+      "end_page": 6,
+      "bbox": null
+    },
+    {
+      "id": "5.1",
+      "parent_id": "5",
+      "level": 2,
+      "title": "CTRL (offset 0x00)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.2",
+      "parent_id": "5",
+      "level": 2,
+      "title": "LOAD (offset 0x04)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.3",
+      "parent_id": "5",
+      "level": 2,
+      "title": "COUNT (offset 0x08)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.4",
+      "parent_id": "5",
+      "level": 2,
+      "title": "PRESCALE (offset 0x0C)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.5",
+      "parent_id": "5",
+      "level": 2,
+      "title": "STATUS (offset 0x10)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.6",
+      "parent_id": "5",
+      "level": 2,
+      "title": "IRQ_EN (offset 0x14)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.7",
+      "parent_id": "5",
+      "level": 2,
+      "title": "IRQ_STAT (offset 0x18)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.8",
+      "parent_id": "5",
+      "level": 2,
+      "title": "SCRATCH (offset 0x1C)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    },
+    {
+      "id": "5.9",
+      "parent_id": "5",
+      "level": 2,
+      "title": "ID (offset 0x20)",
+      "page": 6,
+      "end_page": 6,
+      "bbox": null
+    },
+    {
+      "id": "5.10",
+      "parent_id": "5",
+      "level": 2,
+      "title": "VERSION (offset 0x24)",
+      "page": 6,
+      "end_page": 6,
+      "bbox": null
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "TMR-C01",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped.",
+      "char_count": 124,
+      "bbox": null,
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped."
+      }
+    },
+    {
+      "chunk_id": "TMR-C02",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "After power-up, software usually reads back the configuration registers to detect a failed initialisation.",
+      "char_count": 106,
+      "bbox": null,
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "After power-up, software usually reads back the configuration registers to detect a failed initialisation."
+      }
+    },
+    {
+      "chunk_id": "TMR-C03",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Debug tools can read every register at any time without side effects, because no register in this block clears on read.",
+      "char_count": 119,
+      "bbox": null,
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Debug tools can read every register at any time without side effects, because no register in this block clears on read."
+      }
+    },
+    {
+      "chunk_id": "TMR-C04",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Revision history and errata are published separately from this datasheet.",
+      "char_count": 73,
+      "bbox": null,
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Revision history and errata are published separately from this datasheet."
+      }
+    },
+    {
+      "chunk_id": "TMR-C05",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "4",
+      "kind": "caption",
+      "text": "Table 4-1 TMR register summary",
+      "char_count": 30,
+      "bbox": null,
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "4",
+        "quote": "Table 4-1 TMR register summary"
+      }
+    },
+    {
+      "chunk_id": "TMR-C06",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 6,
+      "section": "5.9",
+      "kind": "prose",
+      "text": "Identifier.",
+      "char_count": 11,
+      "bbox": null,
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 6,
+        "line": null,
+        "section": "5.9",
+        "quote": "Identifier."
+      }
+    },
+    {
+      "chunk_id": "TMR-C07",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 6,
+      "section": "5.10",
+      "kind": "prose",
+      "text": "Version.",
+      "char_count": 8,
+      "bbox": null,
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 6,
+        "line": null,
+        "section": "5.10",
+        "quote": "Version."
+      }
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "section": null,
+      "type": "scan",
+      "detail": "No text layer on page 5; sections 5 and 5.1-5.8 require OCR or manual review."
+    },
+    {
+      "page": 5,
+      "section": "5.4",
+      "type": "handwritten_correction",
+      "detail": "0x7 !! RP 14/05; printed 0x3 crossed out; manual visual reading."
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "PRESCALE reset",
+      "status": "unresolved",
+      "sources": [
+        {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 3,
+          "line": null,
+          "section": "4",
+          "quote": "PRESCALE 0x0C RW 0x00000003 Prescaler."
+        },
+        {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "line": null,
+          "section": "5.4",
+          "quote": "0x7 !! RP 14/05"
+        }
+      ]
+    }
+  ]
+}
