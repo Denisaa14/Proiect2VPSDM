@@ -17,3 +17,6 @@ __pycache__/
 
 # Temporary files
 *.tmp
+
+# AI-use logs - temporarily local
+ai_logs/
