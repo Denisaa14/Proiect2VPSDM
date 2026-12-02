@@ -1,0 +1,158 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "tmr_datasheet_rev0.9_draft.pdf",
+  "page_count": 5,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "sections": [
+    {
+      "id": "4",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register map",
+      "page": 3,
+      "end_page": 4,
+      "bbox": [40.0, 92.0, 210.0, 110.0]
+    },
+    {
+      "id": "5",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register descriptions",
+      "page": 4,
+      "end_page": 5,
+      "bbox": [40.0, 310.0, 240.0, 328.0]
+    },
+    {
+      "id": "5.4",
+      "parent_id": "5",
+      "level": 2,
+      "title": "PRESCALE (offset 0x0C)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "C-001",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "4",
+      "kind": "prose",
+      "text": "Table 4-1 lists the timer control and status registers.",
+      "char_count": 55,
+      "bbox": [40.0, 112.0, 420.0, 126.0],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "4",
+        "quote": "Table 4-1 lists the timer control and status registers."
+      }
+    }
+  ],
+  "tables": [
+    {
+      "id": "T3-1",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "Table 4-1 TMR register summary",
+      "section": "4",
+      "pages": [3, 4],
+      "split_across_pages": true,
+      "header": ["Register", "Offset", "Access", "Reset", "Description"],
+      "bounding_boxes": [
+        {"page": 3, "bbox": [40, 120, 555, 760]},
+        {"page": 4, "bbox": [40, 50, 555, 280]}
+      ],
+      "header_locations": [
+        {"page": 3, "bbox": [40, 120, 555, 145]},
+        {"page": 4, "bbox": [40, 50, 555, 75]}
+      ],
+      "rows": [
+        {
+          "cells": ["CTRL", "0x00", "RW", "0x00000000", "Timer control."],
+          "raw_cells": ["CTRL", "0x00", "RW", "0x00000000", "Timer control."],
+          "inherited_columns": [],
+          "bbox": [40, 145, 555, 170],
+          "cell_bboxes": [
+            [40, 145, 110, 170],
+            [110, 145, 180, 170],
+            [180, 145, 240, 170],
+            [240, 145, 350, 170],
+            [350, 145, 555, 170]
+          ],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "line": null,
+            "section": "4",
+            "quote": "CTRL 0x00 RW 0x00000000 Timer control."
+          }
+        },
+        {
+          "cells": ["STATUS", "0x10", "RO", "0x00000001", "Status."],
+          "raw_cells": ["STATUS", "0x10", "RO", "0x00000001", "Status."],
+          "inherited_columns": [],
+          "bbox": [40, 75, 555, 100],
+          "cell_bboxes": [
+            [40, 75, 110, 100],
+            [110, 75, 180, 100],
+            [180, 75, 240, 100],
+            [240, 75, 350, 100],
+            [350, 75, 555, 100]
+          ],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "line": null,
+            "section": "4",
+            "quote": "STATUS 0x10 RO 0x00000001 Status."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "section": null,
+      "type": "scan",
+      "detail": "No text layer; manual review required"
+    },
+    {
+      "page": 2,
+      "section": null,
+      "type": "margin_note",
+      "detail": "IM 03.06: PRESCALE_EN still needed? ask SW (Mihai)"
+    },
+    {
+      "page": 5,
+      "section": "5.4",
+      "type": "handwritten_correction",
+      "detail": "0x7 !! RP 14/05; printed 0x3 crossed out; manual visual reading"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "PRESCALE reset",
+      "status": "unresolved",
+      "sources": [
+        {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 3,
+          "line": null,
+          "section": "4",
+          "quote": "PRESCALE 0x0C RW 0x00000003 Prescaler."
+        },
+        {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "line": null,
+          "section": "5.4",
+          "quote": "0x7 !! RP 14/05"
+        }
+      ]
+    }
+  ]
+}
