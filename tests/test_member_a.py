@@ -96,3 +96,14 @@ def test_validator_catches_faults(
     p2 = tmp_path / "bad_section.json"
     p2.write_text(json.dumps(bad_sec), encoding="utf-8")
     assert any("unknown section" in e for e in validate_file(p2, schema, INPUTS_DIR))
+
+def test_tmr_extracts_rev_section_and_scan_flag(schema: dict, tmp_path: Path) -> None:
+    tmr_pdf = INPUTS_DIR / "tmr_datasheet_rev0.9_draft.pdf"
+    data = extract_pdf(tmr_pdf)
+    out_path = tmp_path / "tmr_datasheet_rev0.9_draft.json"
+    out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    assert validate_file(out_path, schema, INPUTS_DIR) == []
+    by_id = {s["id"]: s for s in data["sections"]}
+    assert "rev" in by_id and by_id["rev"]["page"] == 1
+    assert any(f["page"] == 5 and f["type"] == "scan" for f in data["flags"])
