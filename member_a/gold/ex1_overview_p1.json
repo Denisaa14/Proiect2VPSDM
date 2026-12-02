@@ -1,0 +1,56 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "gpio_datasheet_v0.4.pdf",
+  "page_count": 5,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "note": "Hand-labelled M1 example 1: Section 1 Overview (page 1). Document header/title excluded from section chunks.",
+  "sections": [
+    {
+      "id": "1",
+      "parent_id": null,
+      "level": 1,
+      "title": "Overview",
+      "page": 1,
+      "end_page": 1,
+      "bbox": null
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "C-001",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "1",
+      "kind": "prose",
+      "text": "GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed through an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block.",
+      "char_count": 213,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "1",
+        "quote": "GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed through an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block."
+      }
+    },
+    {
+      "chunk_id": "C-002",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "1",
+      "kind": "prose",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor.",
+      "char_count": 277,
+      "bbox": null,
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "1",
+        "quote": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor."
+      }
+    }
+  ],
+  "flags": [],
+  "conflicts": []
+}
