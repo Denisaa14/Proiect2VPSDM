@@ -1,0 +1,592 @@
+{
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "method": "layout_aware_v1",
+    "chunk_size": 500,
+    "scanned_pages": [
+        5
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 1,
+            "text": "TMR-Lite programmable timer - Datasheet\nRevision history\nRev\nDate\nAuthor\nChange\n0.6\n2026-02-11\nRP\nFirst version.\n0.7\n2026-03-02\nRP\nIRQ_STAT is write-1-to-clear.\n0.8\n2026-03-20\nRP\nPRESCALE.DIV default changed to 3 (divide by 4) on SW request.\n0.9\n2026-05-07\nAS\nByte strobes; SLVERR for unmapped addresses. Register tables re-typed.\nApprovals\nAuthor: R. Petrescu\nReviewed: I. Marin  ______________  (not signed)\nStatus: DRAFT - do not distribute outside the project",
+            "bboxes": [
+                [
+                    56.692909240722656,
+                    68.98936462402344,
+                    355.0729064941406,
+                    89.64437103271484
+                ],
+                [
+                    56.692909240722656,
+                    115.78907775878906,
+                    142.2729034423828,
+                    130.9360809326172
+                ],
+                [
+                    62.692909240722656,
+                    144.102294921875,
+                    265.77459716796875,
+                    156.49530029296875
+                ],
+                [
+                    62.692909240722656,
+                    160.8572998046875,
+                    284.2785949707031,
+                    173.22329711914062
+                ],
+                [
+                    62.692909240722656,
+                    177.6573028564453,
+                    350.78863525390625,
+                    190.02330017089844
+                ],
+                [
+                    62.692909240722656,
+                    194.45729064941406,
+                    498.39776611328125,
+                    206.8232879638672
+                ],
+                [
+                    62.692909240722656,
+                    211.25729370117188,
+                    528.8987426757812,
+                    223.623291015625
+                ],
+                [
+                    56.692909240722656,
+                    242.3087921142578,
+                    276.87445068359375,
+                    296.9193115234375
+                ]
+            ]
+        },
+        {
+            "id": "C002",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 1,
+            "text": "TMR-Lite datasheet  |  rev 0.9 DRAFT  |  internal\nPage 1 of 6",
+            "bboxes": [
+                [
+                    56.692909240722656,
+                    20.28399658203125,
+                    217.73292541503906,
+                    30.58899688720703
+                ],
+                [
+                    500.22021484375,
+                    805.4808349609375,
+                    538.582763671875,
+                    815.7858276367188
+                ]
+            ]
+        },
+        {
+            "id": "C003",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "text": "TMR-Lite programmable timer - Datasheet rev 0.9 DRAFT\n1 Overview\nTMR-Lite is a 32-bit programmable down-counter with an AXI4-Lite register interface. This release\ncontains the register block; the counter core connects to its hw_ ports. The block uses one clock, clk, and\none active-low asynchronous reset, rst_n.",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    55.97367858886719,
+                    467.76788330078125,
+                    76.6286849975586
+                ],
+                [
+                    62.692909240722656,
+                    86.18368530273438,
+                    126.06491088867188,
+                    102.70767974853516
+                ],
+                [
+                    62.692909240722656,
+                    110.273681640625,
+                    527.352783203125,
+                    151.01368713378906
+                ]
+            ]
+        },
+        {
+            "id": "C004",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    156.773681640625,
+                    532.5824584960938,
+                    238.01368713378906
+                ]
+            ]
+        },
+        {
+            "id": "C005",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "text": "into the peripheral address space of the host processor.\n2 Interface\nThe block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low\nasynchronous reset rst_n and the hardware ports listed below.\nTable 2-1 TMR hardware ports\nPort\nDir\nWidth\nDescription\nreg_ctrl\nout\n32\nCurrent value of CTRL.\nreg_load\nout\n32\nCurrent value of LOAD.\nhw_count\nin\n32\nNew value for COUNT.\nhw_count_we\nin\n1\nLoads hw_count into COUNT.\nreg_prescale\nout\n32\nCurrent value of PRESCALE.",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    156.773681640625,
+                    532.5824584960938,
+                    238.01368713378906
+                ],
+                [
+                    62.692909240722656,
+                    245.68368530273438,
+                    122.7169189453125,
+                    262.2076721191406
+                ],
+                [
+                    62.692909240722656,
+                    269.773681640625,
+                    524.552734375,
+                    297.013671875
+                ],
+                [
+                    62.692909240722656,
+                    302.7571716308594,
+                    212.64341735839844,
+                    317.2681884765625
+                ],
+                [
+                    76.86614227294922,
+                    323.9286193847656,
+                    293.703369140625,
+                    335.63311767578125
+                ],
+                [
+                    76.86614227294922,
+                    342.08612060546875,
+                    334.3333740234375,
+                    353.76513671875
+                ],
+                [
+                    76.86614227294922,
+                    360.2861328125,
+                    335.2853698730469,
+                    371.96514892578125
+                ],
+                [
+                    76.86614227294922,
+                    378.4861145019531,
+                    333.8488464355469,
+                    390.1651306152344
+                ],
+                [
+                    76.86614227294922,
+                    396.6861267089844,
+                    359.850341796875,
+                    408.3651428222656
+                ],
+                [
+                    76.86614227294922,
+                    414.8861083984375,
+                    357.48736572265625,
+                    426.56512451171875
+                ]
+            ]
+        },
+        {
+            "id": "C006",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "text": "hw_status\nin\n32\nNew value for STATUS.\nhw_status_we\nin\n1\nLoads hw_status into STATUS.\nreg_irq_en\nout\n32\nCurrent value of IRQ_EN.\nhw_set_irq_stat\nin\n32\nSets IRQ_STAT bits (one-cycle pulse).\nreg_scratch\nout\n32\nCurrent value of SCRATCH.\n3 Functional description\nThe counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.",
+            "bboxes": [
+                [
+                    76.86614227294922,
+                    433.08612060546875,
+                    337.1638488769531,
+                    444.76513671875
+                ],
+                [
+                    76.86614227294922,
+                    451.2861328125,
+                    365.0523681640625,
+                    462.96514892578125
+                ],
+                [
+                    76.86614227294922,
+                    469.4861145019531,
+                    343.7853698730469,
+                    481.1651306152344
+                ],
+                [
+                    76.86614227294922,
+                    487.6861267089844,
+                    392.9069519042969,
+                    499.3651428222656
+                ],
+                [
+                    76.86614227294922,
+                    505.8861083984375,
+                    353.2203674316406,
+                    517.5651245117188
+                ],
+                [
+                    62.692909240722656,
+                    527.8836059570312,
+                    201.388916015625,
+                    544.4076538085938
+                ],
+                [
+                    62.692909240722656,
+                    551.9736328125,
+                    525.6327514648438,
+                    592.713623046875
+                ]
+            ]
+        },
+        {
+            "id": "C007",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "text": "When CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.\nWhen CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is\nthe usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching\nIRQ_EN bit are both 1.",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    598.4736328125,
+                    525.3629760742188,
+                    639.213623046875
+                ],
+                [
+                    62.692909240722656,
+                    644.9736328125,
+                    526.1928100585938,
+                    685.713623046875
+                ]
+            ]
+        },
+        {
+            "id": "C008",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the\nsame cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered\nwith OKAY.\nAn access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a\nregister a write changes. All registers hold their reset values while rst_n is low.\nTMR-Lite datasheet  |  rev 0.9 DRAFT  |  internal\nPage 2 of 6",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    691.4736938476562,
+                    532.5826416015625,
+                    732.2136840820312
+                ],
+                [
+                    62.692909240722656,
+                    737.9736328125,
+                    525.122802734375,
+                    765.213623046875
+                ],
+                [
+                    56.692909240722656,
+                    20.28399658203125,
+                    217.73292541503906,
+                    30.58899688720703
+                ],
+                [
+                    500.22021484375,
+                    805.4808349609375,
+                    538.582763671875,
+                    815.7858276367188
+                ]
+            ]
+        },
+        {
+            "id": "C009",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "text": "IM 03.06:\nPRESCALE_EN\nstill needed?\nask SW (Mihai)",
+            "bboxes": [
+                [
+                    544.2520141601562,
+                    315.16998291015625,
+                    591.5720825195312,
+                    345.1009826660156
+                ]
+            ]
+        },
+        {
+            "id": "C010",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no\nrequirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the\nregister block into the peripheral address space of the host processor.\nApplication note (informative)\nLow-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is\nstopped.",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    56.273681640625,
+                    527.9127197265625,
+                    97.01367950439453
+                ],
+                [
+                    62.692909240722656,
+                    100.82362365722656,
+                    204.37290954589844,
+                    114.59362030029297
+                ],
+                [
+                    62.692909240722656,
+                    117.31114959716797,
+                    525.7516479492188,
+                    142.86415100097656
+                ]
+            ]
+        },
+        {
+            "id": "C011",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "text": "After power-up, software usually reads back the configuration registers to detect a failed initialisation.\nBus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with\nthe address.\nDebug tools can read every register at any time without side effects, because no register in this block clears on\nread.\nInterrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits\nby writing them back.",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    154.8111572265625,
+                    486.15557861328125,
+                    167.86415100097656
+                ],
+                [
+                    62.692909240722656,
+                    179.8111572265625,
+                    526.8345336914062,
+                    205.36415100097656
+                ],
+                [
+                    62.692909240722656,
+                    217.3111572265625,
+                    527.8701171875,
+                    242.86415100097656
+                ],
+                [
+                    62.692909240722656,
+                    254.8111572265625,
+                    523.6426391601562,
+                    280.3641357421875
+                ]
+            ]
+        },
+        {
+            "id": "C012",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "text": "When the block is integrated behind an interconnect with posted writes, a read-back of the last written register\nconfirms that the write has completed.\nSimulation models of the block are cycle-accurate at the register interface; the timing of the hardware ports\ndepends on the surrounding logic.\nRevision history and errata are published separately from this datasheet.\n4 Register map\nTable 4-1 TMR register summary\nRegister\nOffset\nAccess\nReset\nDescription\nCTRL\n0x00\nRW\n0x00000000\nTimer control.",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    292.3111572265625,
+                    523.652099609375,
+                    317.8641357421875
+                ],
+                [
+                    62.692909240722656,
+                    329.8111572265625,
+                    510.4376220703125,
+                    355.3641357421875
+                ],
+                [
+                    62.692909240722656,
+                    367.3111572265625,
+                    367.8804016113281,
+                    380.3641357421875
+                ],
+                [
+                    62.692909240722656,
+                    642.026123046875,
+                    148.72091674804688,
+                    658.5501708984375
+                ],
+                [
+                    62.692909240722656,
+                    666.0996704101562,
+                    224.9073944091797,
+                    680.6106567382812
+                ],
+                [
+                    76.86614227294922,
+                    687.2711791992188,
+                    367.4042053222656,
+                    698.9756469726562
+                ],
+                [
+                    76.86614227294922,
+                    705.4286499023438,
+                    372.59771728515625,
+                    717.107666015625
+                ]
+            ]
+        },
+        {
+            "id": "C013",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "text": "LOAD\n0x04\nRW\n0x0000FFFF\nReload value.\nCOUNT\n0x08\nRO\n0x00000000\nCurrent count.\nPRESCALE\n0x0C\nRW\n0x00000003\nPrescaler.\nTMR-Lite datasheet  |  rev 0.9 DRAFT  |  internal\nPage 3 of 6",
+            "bboxes": [
+                [
+                    76.86614227294922,
+                    723.628662109375,
+                    372.6147155761719,
+                    735.3076782226562
+                ],
+                [
+                    76.86614227294922,
+                    741.82861328125,
+                    374.5017395019531,
+                    753.5076293945312
+                ],
+                [
+                    76.86614227294922,
+                    760.0286254882812,
+                    358.9041748046875,
+                    771.7076416015625
+                ],
+                [
+                    56.692909240722656,
+                    20.28399658203125,
+                    217.73292541503906,
+                    30.58899688720703
+                ],
+                [
+                    500.22021484375,
+                    805.4808349609375,
+                    538.582763671875,
+                    815.7858276367188
+                ]
+            ]
+        },
+        {
+            "id": "C014",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "text": "Register\nOffset\nAccess\nReset\nDescription\nSTATUS\n0x10\nRO\n0x00000001\nStatus.\nIRQ_EN\n0x14\nRW\n0x00000000\nInterrupt enable.\nIRQ_STAT\n0x18\nW1C\n0x00000000\nInterrupt status, write 1 to clear.\nSCRATCH\n0x1C\nRW\n0x00000000\nScratch register.\nID\n0x20\nRO\n0x544D5201\nIdentifier.\nVERSION\n0x24\nRO\n0x00010002\nVersion.\nTMR-Lite datasheet  |  rev 0.9 DRAFT  |  internal\nPage 4 of 6",
+            "bboxes": [
+                [
+                    76.86614227294922,
+                    60.42864227294922,
+                    367.4042053222656,
+                    72.13314056396484
+                ],
+                [
+                    76.86614227294922,
+                    78.58615112304688,
+                    347.1061706542969,
+                    90.26514434814453
+                ],
+                [
+                    76.86614227294922,
+                    96.78614807128906,
+                    382.54278564453125,
+                    108.46514129638672
+                ],
+                [
+                    76.86614227294922,
+                    114.98614501953125,
+                    439.6968688964844,
+                    126.6651382446289
+                ],
+                [
+                    76.86614227294922,
+                    133.18614196777344,
+                    382.5257263183594,
+                    144.86514282226562
+                ],
+                [
+                    76.86614227294922,
+                    151.3861541748047,
+                    355.606201171875,
+                    163.06515502929688
+                ],
+                [
+                    76.86614227294922,
+                    169.58615112304688,
+                    351.82366943359375,
+                    181.26515197753906
+                ],
+                [
+                    56.692909240722656,
+                    20.28399658203125,
+                    217.73292541503906,
+                    30.58899688720703
+                ],
+                [
+                    500.22021484375,
+                    805.4808349609375,
+                    538.582763671875,
+                    815.7858276367188
+                ]
+            ]
+        },
+        {
+            "id": "C015",
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 6,
+            "text": "5.9 ID (offset 0x20)\nIdentifier.\nBits\nField\nAccess\nReset\nDescription\n31:0\nVALUE\nRO\n0x544D5201\nBlock identifier 'TMR' rev 1.\n5.10 VERSION (offset 0x24)\nVersion.\nBits\nField\nAccess\nReset\nDescription\n15:0\nMINOR\nRO\n0x2\nMinor version.\n31:16\nMAJOR\nRO\n0x1\nMajor version.\nTMR-Lite datasheet  |  rev 0.9 DRAFT  |  internal\nPage 6 of 6",
+            "bboxes": [
+                [
+                    62.692909240722656,
+                    56.25718307495117,
+                    155.4709014892578,
+                    70.76818084716797
+                ],
+                [
+                    62.692909240722656,
+                    76.273681640625,
+                    103.82291412353516,
+                    90.01367950439453
+                ],
+                [
+                    76.86614227294922,
+                    93.92864227294922,
+                    361.7348937988281,
+                    105.63314056396484
+                ],
+                [
+                    76.86614227294922,
+                    112.08615112304688,
+                    417.885986328125,
+                    123.76514434814453
+                ],
+                [
+                    62.692909240722656,
+                    132.1571502685547,
+                    198.0694122314453,
+                    146.66815185546875
+                ],
+                [
+                    62.692909240722656,
+                    152.17364501953125,
+                    99.37290954589844,
+                    165.9136505126953
+                ],
+                [
+                    76.86614227294922,
+                    169.82867431640625,
+                    361.7348937988281,
+                    181.53317260742188
+                ],
+                [
+                    76.86614227294922,
+                    187.98619079589844,
+                    368.3479309082031,
+                    199.66519165039062
+                ],
+                [
+                    76.86614227294922,
+                    206.18618774414062,
+                    368.3479309082031,
+                    217.8651885986328
+                ],
+                [
+                    56.692909240722656,
+                    20.28399658203125,
+                    217.73292541503906,
+                    30.58899688720703
+                ],
+                [
+                    500.22021484375,
+                    805.4808349609375,
+                    538.582763671875,
+                    815.7858276367188
+                ]
+            ]
+        }
+    ]
+}

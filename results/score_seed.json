@@ -1,0 +1,327 @@
+{
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "seed": "tmr_pages_1_2.gold.json",
+    "metric": "seed_text_evidence_coverage",
+    "baseline": {
+        "total_checks": 6,
+        "passed_checks": 6,
+        "failed_checks": 0,
+        "match_rate": 1.0,
+        "checks": [
+            {
+                "expected_text": "Revision history",
+                "expected_page": 1,
+                "matched": true,
+                "matching_chunks": [
+                    "C001"
+                ],
+                "type": "section_title",
+                "reference_id": "rev"
+            },
+            {
+                "expected_text": "Overview",
+                "expected_page": 2,
+                "matched": true,
+                "matching_chunks": [
+                    "C003"
+                ],
+                "type": "section_title",
+                "reference_id": "1"
+            },
+            {
+                "expected_text": "Interface",
+                "expected_page": 2,
+                "matched": true,
+                "matching_chunks": [
+                    "C003",
+                    "C004"
+                ],
+                "type": "section_title",
+                "reference_id": "2"
+            },
+            {
+                "expected_text": "Functional description",
+                "expected_page": 2,
+                "matched": true,
+                "matching_chunks": [
+                    "C006"
+                ],
+                "type": "section_title",
+                "reference_id": "3"
+            },
+            {
+                "expected_text": "Revision history",
+                "expected_page": 1,
+                "matched": true,
+                "matching_chunks": [
+                    "C001"
+                ],
+                "type": "table_caption",
+                "reference_id": "T0-1"
+            },
+            {
+                "expected_text": "Rev Date Author Change",
+                "expected_page": 1,
+                "matched": true,
+                "matching_chunks": [
+                    "C001"
+                ],
+                "type": "table_header",
+                "reference_id": "T0-1"
+            }
+        ]
+    },
+    "layout_aware": {
+        "total_checks": 6,
+        "passed_checks": 6,
+        "failed_checks": 0,
+        "match_rate": 1.0,
+        "checks": [
+            {
+                "expected_text": "Revision history",
+                "expected_page": 1,
+                "matched": true,
+                "matching_chunks": [
+                    "C001"
+                ],
+                "type": "section_title",
+                "reference_id": "rev"
+            },
+            {
+                "expected_text": "Overview",
+                "expected_page": 2,
+                "matched": true,
+                "matching_chunks": [
+                    "C003"
+                ],
+                "type": "section_title",
+                "reference_id": "1"
+            },
+            {
+                "expected_text": "Interface",
+                "expected_page": 2,
+                "matched": true,
+                "matching_chunks": [
+                    "C003",
+                    "C005"
+                ],
+                "type": "section_title",
+                "reference_id": "2"
+            },
+            {
+                "expected_text": "Functional description",
+                "expected_page": 2,
+                "matched": true,
+                "matching_chunks": [
+                    "C006"
+                ],
+                "type": "section_title",
+                "reference_id": "3"
+            },
+            {
+                "expected_text": "Revision history",
+                "expected_page": 1,
+                "matched": true,
+                "matching_chunks": [
+                    "C001"
+                ],
+                "type": "table_caption",
+                "reference_id": "T0-1"
+            },
+            {
+                "expected_text": "Rev Date Author Change",
+                "expected_page": 1,
+                "matched": true,
+                "matching_chunks": [
+                    "C001"
+                ],
+                "type": "table_header",
+                "reference_id": "T0-1"
+            }
+        ]
+    },
+    "scanned_pages": [
+        5
+    ],
+    "limitations": [
+        "Checks text evidence on expected pages.",
+        "Does not validate section hierarchy.",
+        "Does not validate table row count or cell accuracy.",
+        "Does not validate multi-page table reconstruction."
+    ],
+    "structured": {
+        "sections": {
+            "total_checks": 4,
+            "passed_checks": 3,
+            "failed_checks": 1,
+            "match_rate": 0.75,
+            "checks": [
+                {
+                    "reference_id": "rev",
+                    "id_found": false,
+                    "matched": false,
+                    "fields": {
+                        "title": {
+                            "expected": "Revision history",
+                            "actual": null,
+                            "matched": false
+                        },
+                        "page": {
+                            "expected": 1,
+                            "actual": null,
+                            "matched": false
+                        }
+                    }
+                },
+                {
+                    "reference_id": "1",
+                    "id_found": true,
+                    "matched": true,
+                    "fields": {
+                        "title": {
+                            "expected": "Overview",
+                            "actual": "Overview",
+                            "matched": true
+                        },
+                        "page": {
+                            "expected": 2,
+                            "actual": 2,
+                            "matched": true
+                        }
+                    }
+                },
+                {
+                    "reference_id": "2",
+                    "id_found": true,
+                    "matched": true,
+                    "fields": {
+                        "title": {
+                            "expected": "Interface",
+                            "actual": "Interface",
+                            "matched": true
+                        },
+                        "page": {
+                            "expected": 2,
+                            "actual": 2,
+                            "matched": true
+                        }
+                    }
+                },
+                {
+                    "reference_id": "3",
+                    "id_found": true,
+                    "matched": true,
+                    "fields": {
+                        "title": {
+                            "expected": "Functional description",
+                            "actual": "Functional description",
+                            "matched": true
+                        },
+                        "page": {
+                            "expected": 2,
+                            "actual": 2,
+                            "matched": true
+                        }
+                    }
+                }
+            ]
+        },
+        "tables": {
+            "total_checks": 1,
+            "passed_checks": 1,
+            "failed_checks": 0,
+            "match_rate": 1.0,
+            "checks": [
+                {
+                    "reference_id": "T0-1",
+                    "id_found": true,
+                    "matched": true,
+                    "fields": {
+                        "caption": {
+                            "expected": "Revision history",
+                            "actual": "Revision history",
+                            "matched": true
+                        },
+                        "pages": {
+                            "expected": [
+                                1
+                            ],
+                            "actual": [
+                                1
+                            ],
+                            "matched": true
+                        },
+                        "split_across_pages": {
+                            "expected": false,
+                            "actual": false,
+                            "matched": true
+                        },
+                        "header": {
+                            "expected": [
+                                "Rev",
+                                "Date",
+                                "Author",
+                                "Change"
+                            ],
+                            "actual": [
+                                "Rev",
+                                "Date",
+                                "Author",
+                                "Change"
+                            ],
+                            "matched": true
+                        },
+                        "rows": {
+                            "expected": 4,
+                            "actual": 4,
+                            "matched": true
+                        }
+                    }
+                }
+            ]
+        },
+        "chunk_reference_consistency": {
+            "total": 26,
+            "valid": 26,
+            "invalid_chunk_ids": []
+        },
+        "unresolved_table_section_links": [
+            {
+                "table_id": "T0-1",
+                "section": "rev"
+            },
+            {
+                "table_id": "T5-1",
+                "section": "5.1"
+            },
+            {
+                "table_id": "T5-2",
+                "section": "5.2"
+            },
+            {
+                "table_id": "T5-3",
+                "section": "5.3"
+            },
+            {
+                "table_id": "T5-4",
+                "section": "5.4"
+            },
+            {
+                "table_id": "T5-5",
+                "section": "5.5"
+            },
+            {
+                "table_id": "T5-6",
+                "section": "5.6"
+            },
+            {
+                "table_id": "T5-7",
+                "section": "5.7"
+            },
+            {
+                "table_id": "T5-8",
+                "section": "5.8"
+            }
+        ]
+    }
+}

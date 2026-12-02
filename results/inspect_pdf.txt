@@ -1,0 +1,39 @@
+﻿Document: tmr_datasheet_rev0.9_draft.pdf
+Numar pagini: 6
+
+Pagina 1
+Caractere: 525
+Blocuri: 10
+Imagini: 0
+Rotatie: 0
+
+Pagina 2
+Caractere: 2756
+Blocuri: 27
+Imagini: 0
+Rotatie: 0
+
+Pagina 3
+Caractere: 1594
+Blocuri: 19
+Imagini: 0
+Rotatie: 0
+
+Pagina 4
+Caractere: 360
+Blocuri: 9
+Imagini: 0
+Rotatie: 0
+
+Pagina 5
+Caractere: 0
+Blocuri: 0
+Imagini: 1
+Rotatie: 0
+ATENTIE: posibila pagina scanata!
+
+Pagina 6
+Caractere: 324
+Blocuri: 11
+Imagini: 0
+Rotatie: 0
