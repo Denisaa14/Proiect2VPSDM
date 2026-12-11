@@ -1,0 +1,675 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "tmr_datasheet_rev0.9_draft.pdf",
+  "page_count": 6,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "sections": [
+    {
+      "id": "1",
+      "parent_id": null,
+      "level": 1,
+      "title": "Overview",
+      "page": 2,
+      "end_page": 2,
+      "bbox": [
+        62.69,
+        86.18,
+        126.06,
+        102.71
+      ]
+    },
+    {
+      "id": "2",
+      "parent_id": null,
+      "level": 1,
+      "title": "Interface",
+      "page": 2,
+      "end_page": 2,
+      "bbox": [
+        62.69,
+        245.68,
+        122.72,
+        262.21
+      ]
+    },
+    {
+      "id": "3",
+      "parent_id": null,
+      "level": 1,
+      "title": "Functional description",
+      "page": 2,
+      "end_page": 3,
+      "bbox": [
+        62.69,
+        527.88,
+        201.39,
+        544.41
+      ]
+    },
+    {
+      "id": "4",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register map",
+      "page": 3,
+      "end_page": 6,
+      "bbox": [
+        62.69,
+        642.03,
+        148.72,
+        658.55
+      ]
+    },
+    {
+      "id": "5.9",
+      "parent_id": null,
+      "level": 2,
+      "title": "ID (offset 0x20)",
+      "page": 6,
+      "end_page": 6,
+      "bbox": [
+        62.69,
+        56.26,
+        155.47,
+        70.77
+      ]
+    },
+    {
+      "id": "5.10",
+      "parent_id": null,
+      "level": 2,
+      "title": "VERSION (offset 0x24)",
+      "page": 6,
+      "end_page": 6,
+      "bbox": [
+        62.69,
+        132.16,
+        198.07,
+        146.67
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "C-001",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "1",
+      "kind": "prose",
+      "text": "TMR-Lite is a 32-bit programmable down-counter with an AXI4-Lite register interface. This release contains the register block; the counter core connects to its hw_ ports. The block uses one clock, clk, and one active-low asynchronous reset, rst_n.",
+      "char_count": 247,
+      "bbox": [
+        62.69,
+        110.27,
+        527.35,
+        151.01
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "1",
+        "quote": "TMR-Lite is a 32-bit programmable down-counter with an AXI4-Lite register interface. This release contains the register block; the counter core connects to its hw_ ports. The block uses one clock, clk, and one active-low asynchronous reset, rst_n."
+      }
+    },
+    {
+      "chunk_id": "C-002",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "1",
+      "kind": "prose",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor.",
+      "char_count": 555,
+      "bbox": [
+        62.69,
+        156.77,
+        532.58,
+        238.01
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "1",
+        "quote": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor."
+      }
+    },
+    {
+      "chunk_id": "C-003",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "2",
+      "kind": "prose",
+      "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low asynchronous reset rst_n and the hardware ports listed below.",
+      "char_count": 170,
+      "bbox": [
+        62.69,
+        269.77,
+        524.55,
+        297.01
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "2",
+        "quote": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low asynchronous reset rst_n and the hardware ports listed below."
+      }
+    },
+    {
+      "chunk_id": "C-004",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "2",
+      "kind": "caption",
+      "text": "Table 2-1 TMR hardware ports",
+      "char_count": 28,
+      "bbox": [
+        62.69,
+        302.76,
+        212.64,
+        317.27
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "2",
+        "quote": "Table 2-1 TMR hardware ports"
+      }
+    },
+    {
+      "chunk_id": "C-005",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "2",
+      "kind": "prose",
+      "text": "IM 03.06: PRESCALE_EN still needed? ask SW (Mihai)",
+      "char_count": 50,
+      "bbox": [
+        544.25,
+        315.17,
+        591.57,
+        345.1
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "2",
+        "quote": "IM 03.06: PRESCALE_EN still needed? ask SW (Mihai)"
+      }
+    },
+    {
+      "chunk_id": "C-006",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "prose",
+      "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs LOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter decrements once per clock cycle.",
+      "char_count": 210,
+      "bbox": [
+        62.69,
+        551.97,
+        525.63,
+        592.71
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs LOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter decrements once per clock cycle."
+      }
+    },
+    {
+      "chunk_id": "C-007",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "prose",
+      "text": "When CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles. When the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter reloads LOAD.VALUE after it reaches zero.",
+      "char_count": 226,
+      "bbox": [
+        62.69,
+        598.47,
+        525.36,
+        639.21
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "When CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles. When the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter reloads LOAD.VALUE after it reaches zero."
+      }
+    },
+    {
+      "chunk_id": "C-008",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "prose",
+      "text": "When CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is the usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching IRQ_EN bit are both 1.",
+      "char_count": 221,
+      "bbox": [
+        62.69,
+        644.97,
+        526.19,
+        685.71
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "When CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is the usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching IRQ_EN bit are both 1."
+      }
+    },
+    {
+      "chunk_id": "C-009",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "prose",
+      "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the same cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered with OKAY.",
+      "char_count": 229,
+      "bbox": [
+        62.69,
+        691.47,
+        532.58,
+        732.21
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the same cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered with OKAY."
+      }
+    },
+    {
+      "chunk_id": "C-010",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "prose",
+      "text": "An access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a register a write changes. All registers hold their reset values while rst_n is low.",
+      "char_count": 182,
+      "bbox": [
+        62.69,
+        737.97,
+        525.12,
+        765.21
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "An access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a register a write changes. All registers hold their reset values while rst_n is low."
+      }
+    },
+    {
+      "chunk_id": "C-011",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "prose",
+      "text": "TMR-Lite datasheet | rev 0.9 DRAFT | internal",
+      "char_count": 45,
+      "bbox": [
+        56.69,
+        20.28,
+        217.73,
+        30.59
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "TMR-Lite datasheet | rev 0.9 DRAFT | internal"
+      }
+    },
+    {
+      "chunk_id": "C-012",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "prose",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor.",
+      "char_count": 277,
+      "bbox": [
+        62.69,
+        56.27,
+        527.91,
+        97.01
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor."
+      }
+    },
+    {
+      "chunk_id": "C-013",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Application note (informative)",
+      "char_count": 30,
+      "bbox": [
+        62.69,
+        100.82,
+        204.37,
+        114.59
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Application note (informative)"
+      }
+    },
+    {
+      "chunk_id": "C-014",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped.",
+      "char_count": 124,
+      "bbox": [
+        62.69,
+        117.31,
+        525.75,
+        142.86
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped."
+      }
+    },
+    {
+      "chunk_id": "C-015",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "After power-up, software usually reads back the configuration registers to detect a failed initialisation.",
+      "char_count": 106,
+      "bbox": [
+        62.69,
+        154.81,
+        486.16,
+        167.86
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "After power-up, software usually reads back the configuration registers to detect a failed initialisation."
+      }
+    },
+    {
+      "chunk_id": "C-016",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with the address.",
+      "char_count": 124,
+      "bbox": [
+        62.69,
+        179.81,
+        526.83,
+        205.36
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with the address."
+      }
+    },
+    {
+      "chunk_id": "C-017",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Debug tools can read every register at any time without side effects, because no register in this block clears on read.",
+      "char_count": 119,
+      "bbox": [
+        62.69,
+        217.31,
+        527.87,
+        242.86
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Debug tools can read every register at any time without side effects, because no register in this block clears on read."
+      }
+    },
+    {
+      "chunk_id": "C-018",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Interrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits by writing them back.",
+      "char_count": 133,
+      "bbox": [
+        62.69,
+        254.81,
+        523.64,
+        280.36
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Interrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits by writing them back."
+      }
+    },
+    {
+      "chunk_id": "C-019",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "When the block is integrated behind an interconnect with posted writes, a read-back of the last written register confirms that the write has completed.",
+      "char_count": 151,
+      "bbox": [
+        62.69,
+        292.31,
+        523.65,
+        317.86
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "When the block is integrated behind an interconnect with posted writes, a read-back of the last written register confirms that the write has completed."
+      }
+    },
+    {
+      "chunk_id": "C-020",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Simulation models of the block are cycle-accurate at the register interface; the timing of the hardware ports depends on the surrounding logic.",
+      "char_count": 143,
+      "bbox": [
+        62.69,
+        329.81,
+        510.44,
+        355.36
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Simulation models of the block are cycle-accurate at the register interface; the timing of the hardware ports depends on the surrounding logic."
+      }
+    },
+    {
+      "chunk_id": "C-021",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "3",
+      "kind": "note",
+      "text": "Revision history and errata are published separately from this datasheet.",
+      "char_count": 73,
+      "bbox": [
+        62.69,
+        367.31,
+        367.88,
+        380.36
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "3",
+        "quote": "Revision history and errata are published separately from this datasheet."
+      }
+    },
+    {
+      "chunk_id": "C-022",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "section": "4",
+      "kind": "caption",
+      "text": "Table 4-1 TMR register summary",
+      "char_count": 30,
+      "bbox": [
+        62.69,
+        666.1,
+        224.91,
+        680.61
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 3,
+        "line": null,
+        "section": "4",
+        "quote": "Table 4-1 TMR register summary"
+      }
+    },
+    {
+      "chunk_id": "C-023",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 4,
+      "section": "4",
+      "kind": "prose",
+      "text": "TMR-Lite datasheet | rev 0.9 DRAFT | internal",
+      "char_count": 45,
+      "bbox": [
+        56.69,
+        20.28,
+        217.73,
+        30.59
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 4,
+        "line": null,
+        "section": "4",
+        "quote": "TMR-Lite datasheet | rev 0.9 DRAFT | internal"
+      }
+    },
+    {
+      "chunk_id": "C-024",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 6,
+      "section": "4",
+      "kind": "prose",
+      "text": "TMR-Lite datasheet | rev 0.9 DRAFT | internal",
+      "char_count": 45,
+      "bbox": [
+        56.69,
+        20.28,
+        217.73,
+        30.59
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 6,
+        "line": null,
+        "section": "4",
+        "quote": "TMR-Lite datasheet | rev 0.9 DRAFT | internal"
+      }
+    },
+    {
+      "chunk_id": "C-025",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 6,
+      "section": "5.9",
+      "kind": "prose",
+      "text": "Identifier.",
+      "char_count": 11,
+      "bbox": [
+        62.69,
+        76.27,
+        103.82,
+        90.01
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 6,
+        "line": null,
+        "section": "5.9",
+        "quote": "Identifier."
+      }
+    },
+    {
+      "chunk_id": "C-026",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 6,
+      "section": "5.10",
+      "kind": "prose",
+      "text": "Version.",
+      "char_count": 8,
+      "bbox": [
+        62.69,
+        152.17,
+        99.37,
+        165.91
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 6,
+        "line": null,
+        "section": "5.10",
+        "quote": "Version."
+      }
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "section": null,
+      "type": "scan",
+      "detail": "Page 5 has no usable text layer (1 image(s)); OCR or manual review required."
+    }
+  ],
+  "conflicts": []
+}

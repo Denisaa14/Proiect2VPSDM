@@ -1,0 +1,273 @@
+{
+  "file": "skb_architecture_spec_1.0.pdf",
+  "tables": [
+    {
+      "id": "T1-1",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "caption": "Table 2-1 SKB ports",
+      "section": "2",
+      "pages": [
+        1
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Port",
+        "Dir",
+        "Width",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "clk",
+            "in",
+            "1",
+            "Clock."
+          ],
+          "raw_cells": [
+            "clk",
+            "in",
+            "1",
+            "Clock."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "clk in 1 Clock."
+          }
+        },
+        {
+          "cells": [
+            "rst_n",
+            "in",
+            "1",
+            "Active-low asynchronous reset."
+          ],
+          "raw_cells": [
+            "rst_n",
+            "in",
+            "1",
+            "Active-low asynchronous reset."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "rst_n in 1 Active-low asynchronous reset."
+          }
+        },
+        {
+          "cells": [
+            "s_valid",
+            "in",
+            "1",
+            "Input beat valid."
+          ],
+          "raw_cells": [
+            "s_valid",
+            "in",
+            "1",
+            "Input beat valid."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_valid in 1 Input beat valid."
+          }
+        },
+        {
+          "cells": [
+            "s_ready",
+            "out",
+            "1",
+            "Buffer can accept a beat."
+          ],
+          "raw_cells": [
+            "s_ready",
+            "out",
+            "1",
+            "Buffer can accept a beat."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_ready out 1 Buffer can accept a beat."
+          }
+        },
+        {
+          "cells": [
+            "s_data",
+            "in",
+            "W",
+            "Input data."
+          ],
+          "raw_cells": [
+            "s_data",
+            "in",
+            "W",
+            "Input data."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_data in W Input data."
+          }
+        },
+        {
+          "cells": [
+            "s_last",
+            "in",
+            "1",
+            "Input last flag."
+          ],
+          "raw_cells": [
+            "s_last",
+            "in",
+            "1",
+            "Input last flag."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_last in 1 Input last flag."
+          }
+        },
+        {
+          "cells": [
+            "m_valid",
+            "out",
+            "1",
+            "Output beat valid."
+          ],
+          "raw_cells": [
+            "m_valid",
+            "out",
+            "1",
+            "Output beat valid."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_valid out 1 Output beat valid."
+          }
+        },
+        {
+          "cells": [
+            "m_ready",
+            "in",
+            "1",
+            "Sink accepts the beat."
+          ],
+          "raw_cells": [
+            "m_ready",
+            "in",
+            "1",
+            "Sink accepts the beat."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_ready in 1 Sink accepts the beat."
+          }
+        },
+        {
+          "cells": [
+            "m_data",
+            "out",
+            "W",
+            "Output data."
+          ],
+          "raw_cells": [
+            "m_data",
+            "out",
+            "W",
+            "Output data."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_data out W Output data."
+          }
+        },
+        {
+          "cells": [
+            "m_last",
+            "out",
+            "1",
+            "Output last flag."
+          ],
+          "raw_cells": [
+            "m_last",
+            "out",
+            "1",
+            "Output last flag."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_last out 1 Output last flag."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    },
+    {
+      "id": "T1-2",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "caption": "Table 2-2 SKB parameters",
+      "section": "2",
+      "pages": [
+        1
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Parameter",
+        "Default",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "W",
+            "32",
+            "Data width in bits."
+          ],
+          "raw_cells": [
+            "W",
+            "32",
+            "Data width in bits."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "W 32 Data width in bits."
+          }
+        }
+      ],
+      "method": "pdfplumber"
+    }
+  ],
+  "flags": [],
+  "conflicts": []
+}

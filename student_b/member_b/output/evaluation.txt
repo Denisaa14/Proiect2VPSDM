@@ -1,0 +1,2 @@
+Baseline: 32/152 cells = 21.05% (logical table alignment)
+Improved: 131/131 cells = 100.00% (logical table alignment)

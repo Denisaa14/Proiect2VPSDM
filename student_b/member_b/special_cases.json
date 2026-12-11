@@ -1,0 +1,111 @@
+{
+  "tmr_datasheet_rev0.9_draft.pdf": {
+    "flags": [
+      {
+        "page": 2,
+        "type": "margin_note",
+        "detail": "IM 03.06: PRESCALE_EN still needed? ask SW (Mihai)"
+      },
+      {
+        "page": 5,
+        "type": "handwritten_correction",
+        "detail": "0x7 !! RP 14/05; printed 0x3 crossed out; manual visual reading"
+      }
+    ],
+    "conflicts": [
+      {
+        "topic": "PRESCALE reset",
+        "status": "unresolved",
+        "sources": [
+          {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "PRESCALE 0x0C RW 0x00000003 Prescaler."
+          },
+          {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.4",
+            "quote": "0x7 !! RP 14/05"
+          }
+        ]
+      }
+    ]
+  },
+  "gpio_datasheet_v0.4.pdf": {
+    "flags": [],
+    "conflicts": [
+      {
+        "topic": "DEBOUNCE default, different revision",
+        "status": "unresolved",
+        "sources": [
+          {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 4,
+            "section": "5.7",
+            "quote": "11:0 CYCLES RW 0x10 Debounce length in clock cycles."
+          },
+          {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "page": 5,
+            "section": "Appendix A",
+            "quote": "board team: default 0x20 (32 cycles) from v0.5"
+          }
+        ]
+      }
+    ]
+  },
+  "skb_architecture_spec_1.0.pdf": {
+    "flags": [
+      {
+        "page": 1,
+        "type": "footnote",
+        "detail": "1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle."
+      },
+      {
+        "page": 1,
+        "type": "footnote",
+        "detail": "2) W is fixed to 32 in the first tape-out; other widths are not verified."
+      }
+    ],
+    "conflicts": [
+      {
+        "topic": "s_ready when full: proposed future ECO",
+        "status": "unresolved",
+        "sources": [
+          {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "3",
+            "quote": "s_ready is low when two beats are stored."
+          },
+          {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "footnote 1",
+            "quote": "Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle."
+          }
+        ]
+      },
+      {
+        "topic": "W configurability versus tape-out scope",
+        "status": "unresolved",
+        "sources": [
+          {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "W 32 Data width in bits."
+          },
+          {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "footnote 2",
+            "quote": "W is fixed to 32 in the first tape-out; other widths are not verified."
+          }
+        ]
+      }
+    ]
+  }
+}
