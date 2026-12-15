@@ -277,3 +277,129 @@ După aceste modificări, am obținut 13 teste trecute din 13, în 0,22 secunde.
 **Limitări:** Evaluarea structurală utilizează încă rezultatele salvate la M1. Cele 9 legături tabel–secțiune nerezolvate vor fi investigate în etapa de integrare M2.
 
 **Concluzie:** Am validat practic soluția propusă de AI, fără să modific algoritmii existenți. Proiectul poate continua pe noua structură a repository-ului.
+
+PROMPT 03:
+Am finalizat etapa de adaptare a căilor după reorganizarea repository-ului. Am verificat local toate scripturile Studentului C și am obținut 13 teste trecute din 13, înainte de sincronizarea cu ultimele modificări ale colegilor.
+
+Am reprodus următoarele rezultate M1:
+
+- Baseline: 14 chunk-uri.
+- Layout-aware: 15 chunk-uri.
+- Pagina scanată identificată: 5.
+- Acoperire textuală: 6/6 pentru ambele metode.
+- Evaluarea secțiunilor Studentului A: 3/4.
+- Evaluarea tabelelor Studentului B: 1/1.
+- Referințe interne consistente: 26/26.
+- Legături tabel–secțiune nerezolvate: 9.
+
+Atașez versiunea actualizată a repository-ului.
+
+Pe baza cerințelor originale ale proiectului, a documentului Milestone 2 și a implementării actuale, vreau să proiectăm protocolul de evaluare pentru Studentul C înainte de a modifica algoritmii.
+
+Te rog să analizezi:
+
+1. Ce metrici existente sunt adecvate și ce limitări prezintă.
+2. Cum putem măsura corect acuratețea celulelor din tabele pentru baseline și metoda îmbunătățită, utilizând aceleași exemple gold și reguli de evaluare.
+3. Cum putem verifica dacă citările indică documentul, pagina, secțiunea și informația corectă, nu doar dacă referințele sunt consistente intern.
+4. Cum putem măsura avantajele chunking-ului layout-aware față de împărțirea fixă la 500 de caractere.
+5. Cum putem defini și verifica un buget de context, ținând cont de constrângerea de 8 GB RAM, fără a confunda dimensiunea contextului cu memoria consumată.
+6. Ce exemple gold suplimentare trebuie verificate manual în documentele originale.
+7. Ce teste pozitive și negative sunt necesare pentru validarea evaluatorului.
+8. Ce date trebuie incluse în raportul CSV pentru a permite o comparație reproductibilă între metode.
+
+Pentru fiecare metrică propusă, precizează definiția, formula, datele necesare, un exemplu simplu de calcul, limitările și modalitatea prin care pot verifica manual rezultatul.
+
+Separă clar responsabilitățile Studentului C de cele ale Studenților A și B. Verifică dacă rezultatele lor actuale permit calcularea metricilor și semnalează informațiile care lipsesc, fără să presupui că implementările lor sunt finalizate.
+
+Nu genera încă o implementare completă. Vreau întâi să analizez variantele, să aleg metricile justificate și să stabilesc un plan incremental de implementare.
+
+Nu inventa rezultate experimentale sau praguri de acceptare care nu sunt specificate în cerințele proiectului.
+În urma sincronizării repository-ului cu modificările colegilor, am verificat din nou local cele 13 teste ale Studentului C. Toate au trecut, în 0,42 secunde.
+
+Am identificat în arhiva actualizată rezultate pentru toate cele trei PDF-uri, atât pentru Studentul A, cât și pentru Studentul B.
+
+Am observat următoarele aspecte care necesită analiză:
+
+- Raportul `student_b/results/section_links_b.json` utilizează încă secțiuni marcate ca M1_snapshot.
+- Raportul `student_b/results/eval_m2_b.csv` conține evaluări ale celulelor în care numitorul diferă între baseline și improved pentru GPIO. Analizează justificarea acestei diferențe și dacă metodologia este adecvată.
+- Scorer-ul Studentului C evaluează încă explicit documentul TMR.
+- Rezultatele integrate raportate anterior trebuie considerate rezultate de referință M1, nu rezultate M2 actualizate.
+
+Te rog să identifici ce componente existente pot fi reutilizate pentru evaluatorul Studentului C, astfel încât să evităm duplicarea implementărilor colegilor. Justifică eventualele modificări necesare și diferențiază evaluarea structurală de verificarea efectivă a corectitudinii informației din PDF.
+
+DECIZIA MEA :
+Înainte de a accepta recomandarea AI privind modificarea evaluatorului, am verificat local comportamentul funcției check_text() prin două exemple sintetice.
+
+Am constatat că funcția acceptă atât un fragment provenit din alt document, cât și o referință textuală formată exclusiv din spații. În ambele situații, rezultatul returnat a fost matched=True.
+
+Aceste verificări confirmă existența unor potriviri fals pozitive. Am decis să corectez evaluatorul înainte de dezvoltarea metricilor suplimentare, deoarece o evaluare comparativă corectă depinde de validitatea verificărilor existente.
+
+
+## M2 – Prompt 04: Corectarea evaluatorului textual
+
+**Context:** În urma analizei protocolului de evaluare M2, am identificat două situații în care funcția `check_text()` putea produce rezultate fals pozitive: identificarea unui text din alt document și acceptarea unui text de referință gol.
+
+**Scop:** Eliminarea acestor probleme înainte de implementarea metricilor noi, fără afectarea algoritmilor de fragmentare existenți.
+
+**Prompt:**  
+[Am analizat protocolul de evaluare propus și am decis să încep cu remedierea funcției check_text(), înainte de implementarea metricilor noi sau modificarea algoritmului layout-aware.
+
+Am efectuat local două experimente cu implementarea actuală:
+
+1. Am căutat textul „Overview” pe pagina 2 într-un chunk provenit din documentul GPIO. Funcția a returnat matched=True, deși intenția evaluării era verificarea documentului TMR.
+2. Am căutat un text format exclusiv din spații. Funcția a returnat din nou matched=True.
+
+Aceste experimente confirmă că evaluatorul actual poate produce rezultate fals pozitive.
+
+Vreau să corectăm strict această problemă, respectând structura și stilul codului existent.
+
+Cerințe:
+
+- Modifică funcția check_text() astfel încât identitatea documentului așteptat să fie un parametru explicit și obligatoriu.
+- Verifică simultan documentul, pagina și prezența textului.
+- Tratează explicit textele de referință goale sau formate exclusiv din spații, fără a le considera potriviri valide.
+- Un chunk cu metadate obligatorii lipsă nu trebuie considerat o potrivire validă.
+- Actualizează toate apelurile funcției din score_chunks(), utilizând câmpul file din fișierul gold.
+- Păstrează metoda existentă de normalizare și calculul acoperirii textuale.
+- Actualizează datele sintetice ale testelor existente pentru noua semnătură a funcției, fără să relaxezi aserțiunile.
+- Adaugă teste pozitive și negative pentru document corect, document greșit, text gol și metadate lipsă.
+- Verifică faptul că un document corect nu este confundat cu alt document care conține același text pe aceeași pagină.
+
+Indică exact fișierele și funcțiile care trebuie modificate, explică motivul fiecărei modificări și prezintă comenzile de verificare.
+
+Nu modifica baseline.py, layout_chunker.py, implementările colegilor sau metricile structurale existente. Nu introduce biblioteci noi.
+
+Obiectivul acestei etape este eliminarea potrivirilor fals pozitive și păstrarea comportamentului corect al evaluatorului M1, nu implementarea integrală a scorer-ului M2.]
+
+**Analiza răspunsului AI și deciziile mele:**
+
+- Am acceptat introducerea parametrului obligatoriu `expected_file` pentru verificarea identității documentului.
+- Am acceptat respingerea textelor de referință goale și a chunk-urilor cu metadate obligatorii lipsă.
+- Am păstrat metoda existentă de normalizare și formula de calcul a acoperirii textuale.
+- Am verificat și completat fragmentele de cod primite, deoarece unele erau incomplete.
+- Am păstrat aserțiunile testelor existente și am adăugat cinci teste noi de regresie.
+- Am decis să nu modific algoritmii baseline și layout-aware în această etapă.
+
+**Verificare practică:**
+
+Înainte de modificare, am reprodus local cele două potriviri fals pozitive.
+
+După implementare, am obținut:
+
+- 14/14 teste ale scorer-ului trecute în 0,14 secunde.
+- 18/18 teste Student C trecute în 0,26 secunde.
+- Acoperire textuală baseline: 6/6.
+- Acoperire textuală layout-aware: 6/6.
+
+Am comparat hash-urile rapoartelor generate înainte și după modificare, pentru aceleași date de intrare. Rezultatul comparației a fost `True`, ceea ce confirmă păstrarea rezultatelor pentru setul evaluat.
+
+**Dovezi:**
+
+- `results/m2_check_text_tests.txt`
+- `results/m2_check_text_score.json`
+
+**Limitări:** Modificarea nu verifică încă apartenența informațiilor la secțiunea corectă, coordonatele citărilor sau acuratețea celulelor.
+
+**Concluzie:** Am eliminat cazurile fals pozitive identificate și am validat prin teste comportamentul evaluatorului înainte de extinderea acestuia pentru M2.
+
+

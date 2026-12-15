@@ -10,18 +10,15 @@ def test_normalize():
     assert normalize("  Revision\n HISTORY  ") == "revision history"
 
 
+
 # Verificam identificarea textului pe pagina corecta
 def test_correct_page():
     chunks = [
-        {
-            "id": "C001",
-            "page": 2,
-            "text": "1 Overview"
-        }
+        {"id": "C001", "file": "tmr.pdf",
+         "page": 2, "text": "1 Overview"}
     ]
 
-    result = check_text(chunks, "Overview", 2)
-
+    result = check_text(chunks, "Overview", 2, "tmr.pdf")
     assert result["matched"] is True
     assert result["matching_chunks"] == ["C001"]
 
@@ -29,15 +26,11 @@ def test_correct_page():
 # Verificam respingerea unei pagini gresite
 def test_wrong_page():
     chunks = [
-        {
-            "id": "C001",
-            "page": 3,
-            "text": "1 Overview"
-        }
+        {"id": "C001", "file": "tmr.pdf",
+         "page": 3, "text": "1 Overview"}
     ]
 
-    result = check_text(chunks, "Overview", 2)
-
+    result = check_text(chunks, "Overview", 2, "tmr.pdf")
     assert result["matched"] is False
     assert result["matching_chunks"] == []
 
@@ -45,14 +38,17 @@ def test_wrong_page():
 # Verificam informatia impartita intre doua chunk-uri
 def test_split_text():
     chunks = [
-        {"id": "C001", "page": 2, "text": "Functional"},
-        {"id": "C002", "page": 2, "text": "description"}
+        {"id": "C001", "file": "tmr.pdf",
+         "page": 2, "text": "Functional"},
+        {"id": "C002", "file": "tmr.pdf",
+         "page": 2, "text": "description"}
     ]
 
     result = check_text(
         chunks,
         "Functional description",
-        2
+        2,
+        "tmr.pdf"
     )
 
     assert result["matched"] is False
@@ -61,25 +57,15 @@ def test_split_text():
 # Verificam calcularea scorului
 def test_score_chunks():
     chunks = [
-        {
-            "id": "C001",
-            "page": 2,
-            "text": "1 Overview"
-        }
+        {"id": "C001", "file": "tmr.pdf",
+         "page": 2, "text": "1 Overview"}
     ]
 
     gold = {
+        "file": "tmr.pdf",
         "sections": [
-            {
-                "id": "1",
-                "title": "Overview",
-                "page": 2
-            },
-            {
-                "id": "2",
-                "title": "Interface",
-                "page": 2
-            }
+            {"id": "1", "title": "Overview", "page": 2},
+            {"id": "2", "title": "Interface", "page": 2}
         ],
         "tables": []
     }
@@ -90,6 +76,127 @@ def test_score_chunks():
     assert result["passed_checks"] == 1
     assert result["failed_checks"] == 1
     assert result["match_rate"] == 0.5
+
+
+# Verificam respingerea unui document gresit
+def test_wrong_file():
+    chunks = [
+        {"id": "C001", "file": "gpio.pdf",
+         "page": 2, "text": "1 Overview"}
+    ]
+
+    result = check_text(chunks, "Overview", 2, "tmr.pdf")
+
+    assert result["matched"] is False
+    assert result["matching_chunks"] == []
+
+
+# Verificam selectarea documentului corect
+def test_same_text_different_files():
+    chunks = [
+        {"id": "C001", "file": "gpio.pdf",
+         "page": 2, "text": "1 Overview"},
+        {"id": "C002", "file": "tmr.pdf",
+         "page": 2, "text": "1 Overview"}
+    ]
+
+    result = check_text(chunks, "Overview", 2, "tmr.pdf")
+
+    assert result["matched"] is True
+    assert result["matching_chunks"] == ["C002"]
+
+    result = check_text(chunks, "Overview", 2, "gpio.pdf")
+
+    assert result["matched"] is True
+    assert result["matching_chunks"] == ["C001"]
+
+
+# Verificam respingerea textelor de referinta goale
+def test_empty_expected_text():
+    chunks = [
+        {"id": "C001", "file": "tmr.pdf",
+         "page": 2, "text": "1 Overview"}
+    ]
+
+    for expected_text in ["", "   ", "\t\n"]:
+        result = check_text(
+            chunks, expected_text, 2, "tmr.pdf"
+        )
+
+        assert result["matched"] is False
+        assert result["matching_chunks"] == []
+
+
+# Verificam respingerea chunk-urilor cu metadate lipsa
+def test_missing_metadata():
+    valid_chunk = {
+        "id": "C001",
+        "file": "tmr.pdf",
+        "page": 2,
+        "text": "1 Overview"
+    }
+
+    for field in ["id", "file", "page", "text"]:
+        chunk = valid_chunk.copy()
+        del chunk[field]
+
+        result = check_text(
+            [chunk], "Overview", 2, "tmr.pdf"
+        )
+
+        assert result["matched"] is False
+        assert result["matching_chunks"] == []
+
+        result = check_text(
+            [chunk, valid_chunk], "Overview", 2, "tmr.pdf"
+        )
+
+        assert result["matched"] is True
+        assert result["matching_chunks"] == ["C001"]
+
+
+# Verificam documentul gold pentru toate tipurile de verificari
+def test_score_chunks_document():
+    gold = {
+        "file": "tmr.pdf",
+        "sections": [
+            {"id": "1", "title": "Overview", "page": 2}
+        ],
+        "tables": [
+            {
+                "id": "T1",
+                "caption": "Register map",
+                "pages": [2],
+                "header": ["Register", "Offset"]
+            }
+        ]
+    }
+
+    chunks = [
+        {
+            "id": "C001",
+            "file": "gpio.pdf",
+            "page": 2,
+            "text": "Overview\nRegister map\nRegister Offset"
+        }
+    ]
+
+    result = score_chunks(chunks, gold)
+
+    assert result["total_checks"] == 3
+    assert result["passed_checks"] == 0
+    assert result["failed_checks"] == 3
+    assert result["match_rate"] == 0.0
+
+    # Repetam verificarea cu documentul corect
+    chunks[0]["file"] = "tmr.pdf"
+
+    result = score_chunks(chunks, gold)
+
+    assert result["total_checks"] == 3
+    assert result["passed_checks"] == 3
+    assert result["failed_checks"] == 0
+    assert result["match_rate"] == 1.0
 
 
 # Verificarea unei sectiuni identificate corect

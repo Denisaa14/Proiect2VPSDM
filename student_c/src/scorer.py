@@ -11,16 +11,26 @@ def normalize(text):
     return " ".join(text.casefold().split())
 
 
-# Cautarea informatiei intr-un chunk de pe pagina corecta
-def check_text(chunks, expected_text, page):
+# Cautarea informatiei in documentul si pe pagina corecta
+def check_text(chunks, expected_text, page, expected_file):
     expected = normalize(expected_text)
+    matches = []
 
-    matches = [
-        chunk["id"]
-        for chunk in chunks
-        if chunk["page"] == page
-        and expected in normalize(chunk["text"])
-    ]
+    if expected:
+        for chunk in chunks:
+            if (
+                isinstance(chunk.get("id"), str)
+                and chunk["id"].strip()
+                and isinstance(chunk.get("file"), str)
+                and chunk["file"].strip()
+                and chunk["file"] == expected_file
+                and type(chunk.get("page")) is int
+                and chunk["page"] > 0
+                and chunk["page"] == page
+                and isinstance(chunk.get("text"), str)
+                and expected in normalize(chunk["text"])
+            ):
+                matches.append(chunk["id"])
 
     return {
         "expected_text": expected_text,
@@ -29,17 +39,18 @@ def check_text(chunks, expected_text, page):
         "matching_chunks": matches
     }
 
-
 # Evaluarea continutului pe baza seed-ului
 def score_chunks(chunks, gold):
     checks = []
+    expected_file = gold["file"]
 
     # Verificarea titlurilor sectiunilor
     for section in gold["sections"]:
         result = check_text(
             chunks,
             section["title"],
-            section["page"]
+            section["page"],
+            expected_file
         )
 
         result["type"] = "section_title"
@@ -53,7 +64,8 @@ def score_chunks(chunks, gold):
         caption_result = check_text(
             chunks,
             table["caption"],
-            page
+            page,
+            expected_file
         )
 
         caption_result["type"] = "table_caption"
@@ -63,7 +75,8 @@ def score_chunks(chunks, gold):
         header_result = check_text(
             chunks,
             " ".join(table["header"]),
-            page
+            page,
+            expected_file
         )
 
         header_result["type"] = "table_header"
@@ -80,7 +93,6 @@ def score_chunks(chunks, gold):
         "match_rate": passed / total if total else None,
         "checks": checks
     }
-
 
 # Evaluarea obiectelor structurate din seed
 def score_records(expected_records, actual_records, fields):
