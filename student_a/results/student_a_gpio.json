@@ -1,0 +1,883 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "gpio_datasheet_v0.4.pdf",
+  "page_count": 5,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "sections": [
+    {
+      "id": "1",
+      "parent_id": null,
+      "level": 1,
+      "title": "Overview",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        62.69,
+        86.5,
+        121.01,
+        103.12
+      ]
+    },
+    {
+      "id": "2",
+      "parent_id": null,
+      "level": 1,
+      "title": "Interface",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        62.69,
+        219.0,
+        118.34,
+        235.62
+      ]
+    },
+    {
+      "id": "3",
+      "parent_id": null,
+      "level": 1,
+      "title": "Functional description",
+      "page": 1,
+      "end_page": 2,
+      "bbox": [
+        62.69,
+        464.8,
+        187.37,
+        481.42
+      ]
+    },
+    {
+      "id": "4",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register map",
+      "page": 2,
+      "end_page": 2,
+      "bbox": [
+        62.69,
+        642.34,
+        140.01,
+        658.96
+      ]
+    },
+    {
+      "id": "5",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register descriptions",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        56.5,
+        179.34,
+        73.12
+      ]
+    },
+    {
+      "id": "5.1",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DATA_IN (offset 0x00)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        80.56,
+        182.83,
+        95.1
+      ]
+    },
+    {
+      "id": "5.2",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DATA_OUT (offset 0x04)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        156.46,
+        193.92,
+        171.0
+      ]
+    },
+    {
+      "id": "5.3",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DIR (offset 0x08)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        232.36,
+        155.42,
+        246.9
+      ]
+    },
+    {
+      "id": "5.4",
+      "parent_id": "5",
+      "level": 2,
+      "title": "RISE_EN (offset 0x0C)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        308.26,
+        182.84,
+        322.8
+      ]
+    },
+    {
+      "id": "5.5",
+      "parent_id": "5",
+      "level": 2,
+      "title": "FALL_EN (offset 0x10)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        384.16,
+        184.01,
+        398.7
+      ]
+    },
+    {
+      "id": "5.6",
+      "parent_id": "5",
+      "level": 2,
+      "title": "IRQ_STAT (offset 0x14)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        460.06,
+        188.68,
+        474.6
+      ]
+    },
+    {
+      "id": "5.7",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DEBOUNCE (offset 0x18)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        535.96,
+        195.68,
+        550.5
+      ]
+    },
+    {
+      "id": "5.8",
+      "parent_id": "5",
+      "level": 2,
+      "title": "ID (offset 0x1C)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        630.06,
+        150.17,
+        644.6
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "C-001",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "1",
+      "kind": "prose",
+      "text": "GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed through an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block.",
+      "char_count": 213,
+      "bbox": [
+        62.69,
+        110.49,
+        516.78,
+        137.33
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "1",
+        "quote": "GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed through an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block."
+      }
+    },
+    {
+      "chunk_id": "C-002",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "1",
+      "kind": "prose",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor.",
+      "char_count": 555,
+      "bbox": [
+        62.69,
+        143.49,
+        532.58,
+        210.83
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "1",
+        "quote": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor."
+      }
+    },
+    {
+      "chunk_id": "C-003",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "2",
+      "kind": "prose",
+      "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low asynchronous reset rst_n and the hardware ports listed below.",
+      "char_count": 170,
+      "bbox": [
+        62.69,
+        242.99,
+        486.21,
+        269.83
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "2",
+        "quote": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low asynchronous reset rst_n and the hardware ports listed below."
+      }
+    },
+    {
+      "chunk_id": "C-004",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "2",
+      "kind": "caption",
+      "text": "Table 2-1 GPIO hardware ports",
+      "char_count": 29,
+      "bbox": [
+        62.69,
+        276.06,
+        206.77,
+        290.6
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "2",
+        "quote": "Table 2-1 GPIO hardware ports"
+      }
+    },
+    {
+      "chunk_id": "C-005",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not driven. DATA_IN.PINS shows the debounced value of every pin.",
+      "char_count": 172,
+      "bbox": [
+        62.69,
+        488.79,
+        524.91,
+        515.63
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not driven. DATA_IN.PINS shows the debounced value of every pin."
+      }
+    },
+    {
+      "chunk_id": "C-006",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "Reading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin change is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS is 1, a pin change is accepted in the next clock cycle.",
+      "char_count": 259,
+      "bbox": [
+        62.69,
+        521.79,
+        532.58,
+        562.13
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "Reading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin change is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS is 1, a pin change is accepted in the next clock cycle."
+      }
+    },
+    {
+      "chunk_id": "C-007",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "A rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its IRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1.",
+      "char_count": 221,
+      "bbox": [
+        62.69,
+        568.29,
+        528.5,
+        595.13
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "A rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its IRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1."
+      }
+    },
+    {
+      "chunk_id": "C-008",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered with SLVERR. All registers hold their reset values while rst_n is low.",
+      "char_count": 186,
+      "bbox": [
+        62.69,
+        601.29,
+        527.34,
+        628.13
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered with SLVERR. All registers hold their reset values while rst_n is low."
+      }
+    },
+    {
+      "chunk_id": "C-009",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor.",
+      "char_count": 277,
+      "bbox": [
+        62.69,
+        634.29,
+        524.57,
+        674.63
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor."
+      }
+    },
+    {
+      "chunk_id": "C-010",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "note",
+      "text": "Application note (informative)",
+      "char_count": 30,
+      "bbox": [
+        62.69,
+        678.62,
+        204.37,
+        692.39
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "Application note (informative)"
+      }
+    },
+    {
+      "chunk_id": "C-011",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "note",
+      "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped.",
+      "char_count": 124,
+      "bbox": [
+        62.69,
+        695.11,
+        525.75,
+        720.66
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped."
+      }
+    },
+    {
+      "chunk_id": "C-012",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "note",
+      "text": "After power-up, software usually reads back the configuration registers to detect a failed initialisation.",
+      "char_count": 106,
+      "bbox": [
+        62.69,
+        732.61,
+        486.16,
+        745.66
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "After power-up, software usually reads back the configuration registers to detect a failed initialisation."
+      }
+    },
+    {
+      "chunk_id": "C-013",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "note",
+      "text": "Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with",
+      "char_count": 111,
+      "bbox": [
+        62.69,
+        757.61,
+        526.83,
+        770.66
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with"
+      }
+    },
+    {
+      "chunk_id": "C-014",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Application note (informative)",
+      "char_count": 30,
+      "bbox": [
+        62.69,
+        60.32,
+        204.37,
+        74.09
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Application note (informative)"
+      }
+    },
+    {
+      "chunk_id": "C-015",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped.",
+      "char_count": 124,
+      "bbox": [
+        62.69,
+        76.81,
+        525.75,
+        102.36
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is stopped."
+      }
+    },
+    {
+      "chunk_id": "C-016",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "After power-up, software usually reads back the configuration registers to detect a failed initialisation.",
+      "char_count": 106,
+      "bbox": [
+        62.69,
+        114.31,
+        486.16,
+        127.36
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "After power-up, software usually reads back the configuration registers to detect a failed initialisation."
+      }
+    },
+    {
+      "chunk_id": "C-017",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with the address.",
+      "char_count": 124,
+      "bbox": [
+        62.69,
+        139.31,
+        526.83,
+        164.86
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with the address."
+      }
+    },
+    {
+      "chunk_id": "C-018",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Debug tools can read every register at any time without side effects, because no register in this block clears on read.",
+      "char_count": 119,
+      "bbox": [
+        62.69,
+        176.81,
+        527.87,
+        202.36
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Debug tools can read every register at any time without side effects, because no register in this block clears on read."
+      }
+    },
+    {
+      "chunk_id": "C-019",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Interrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits by writing them back.",
+      "char_count": 133,
+      "bbox": [
+        62.69,
+        214.31,
+        523.64,
+        239.86
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Interrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits by writing them back."
+      }
+    },
+    {
+      "chunk_id": "C-020",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "When the block is integrated behind an interconnect with posted writes, a read-back of the last written register confirms that the write has completed.",
+      "char_count": 151,
+      "bbox": [
+        62.69,
+        251.81,
+        523.65,
+        277.36
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "When the block is integrated behind an interconnect with posted writes, a read-back of the last written register confirms that the write has completed."
+      }
+    },
+    {
+      "chunk_id": "C-021",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Simulation models of the block are cycle-accurate at the register interface; the timing of the hardware ports depends on the surrounding logic.",
+      "char_count": 143,
+      "bbox": [
+        62.69,
+        289.31,
+        510.44,
+        314.86
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Simulation models of the block are cycle-accurate at the register interface; the timing of the hardware ports depends on the surrounding logic."
+      }
+    },
+    {
+      "chunk_id": "C-022",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "3",
+      "kind": "note",
+      "text": "Revision history and errata are published separately from this datasheet.",
+      "char_count": 73,
+      "bbox": [
+        62.69,
+        326.81,
+        367.88,
+        339.86
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "3",
+        "quote": "Revision history and errata are published separately from this datasheet."
+      }
+    },
+    {
+      "chunk_id": "C-023",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "section": "4",
+      "kind": "caption",
+      "text": "Table 4-1 GPIO register summary",
+      "char_count": 31,
+      "bbox": [
+        62.69,
+        666.4,
+        216.68,
+        680.95
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 2,
+        "line": null,
+        "section": "4",
+        "quote": "Table 4-1 GPIO register summary"
+      }
+    },
+    {
+      "chunk_id": "C-024",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.1",
+      "kind": "prose",
+      "text": "Input data.",
+      "char_count": 11,
+      "bbox": [
+        62.69,
+        100.49,
+        105.46,
+        113.83
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.1",
+        "quote": "Input data."
+      }
+    },
+    {
+      "chunk_id": "C-025",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.2",
+      "kind": "prose",
+      "text": "Output data.",
+      "char_count": 12,
+      "bbox": [
+        62.69,
+        176.39,
+        112.13,
+        189.73
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.2",
+        "quote": "Output data."
+      }
+    },
+    {
+      "chunk_id": "C-026",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.3",
+      "kind": "prose",
+      "text": "Direction.",
+      "char_count": 10,
+      "bbox": [
+        62.69,
+        252.29,
+        102.96,
+        265.63
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.3",
+        "quote": "Direction."
+      }
+    },
+    {
+      "chunk_id": "C-027",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.4",
+      "kind": "prose",
+      "text": "Rising-edge interrupt enable.",
+      "char_count": 29,
+      "bbox": [
+        62.69,
+        328.19,
+        179.06,
+        341.53
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.4",
+        "quote": "Rising-edge interrupt enable."
+      }
+    },
+    {
+      "chunk_id": "C-028",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.5",
+      "kind": "prose",
+      "text": "Falling-edge interrupt enable.",
+      "char_count": 30,
+      "bbox": [
+        62.69,
+        404.09,
+        181.28,
+        417.43
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.5",
+        "quote": "Falling-edge interrupt enable."
+      }
+    },
+    {
+      "chunk_id": "C-029",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.6",
+      "kind": "prose",
+      "text": "Interrupt status.",
+      "char_count": 17,
+      "bbox": [
+        62.69,
+        479.99,
+        125.46,
+        493.33
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.6",
+        "quote": "Interrupt status."
+      }
+    },
+    {
+      "chunk_id": "C-030",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.7",
+      "kind": "prose",
+      "text": "Debounce control.",
+      "char_count": 17,
+      "bbox": [
+        62.69,
+        555.89,
+        136.56,
+        569.23
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.7",
+        "quote": "Debounce control."
+      }
+    },
+    {
+      "chunk_id": "C-031",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "section": "5.8",
+      "kind": "prose",
+      "text": "Identifier.",
+      "char_count": 11,
+      "bbox": [
+        62.69,
+        649.99,
+        102.4,
+        663.33
+      ],
+      "source": {
+        "file": "gpio_datasheet_v0.4.pdf",
+        "page": 4,
+        "line": null,
+        "section": "5.8",
+        "quote": "Identifier."
+      }
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "section": null,
+      "type": "rotated_table",
+      "detail": "Page 5 contains rotated/landscape content (portrait_chars=0, rotated_chars=403)."
+    }
+  ],
+  "conflicts": []
+}

@@ -63,6 +63,14 @@ def validate_file(json_path: Path, schema: dict, pdf_dir: Path) -> list[str]:
         src = chunk["source"]
         if src["page"] != chunk["page"] or src["section"] != chunk["section"]:
             errors.append(f"[chunk {cid}] source page/section does not match chunk metadata")
+
+        scan_pages = {f["page"] for f in data.get("flags", []) if f.get("type") == "scan"}
+        if chunk.get("origin") == "manual_transcription":
+            if chunk["page"] not in scan_pages:
+                errors.append(f"{cid}: manual_transcription only allowed on pages flagged 'scan'")
+            if chunk.get("bbox") is not None:
+                errors.append(f"{cid}: manual_transcription chunk must have bbox=null")
+            continue  # scanned page has no PDF text layer to search
         if _norm(src["quote"]) not in page_texts.get(src["page"], ""):
             errors.append(f"[quote {cid}] quote not found on page {src['page']} of {data['file']}")
 

@@ -1,0 +1,196 @@
+{
+  "file": "gpio_datasheet_v0.4.pdf",
+  "page_count": 5,
+  "sections": [
+    {
+      "id": "1",
+      "parent_id": null,
+      "level": 1,
+      "title": "Overview",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        62.69,
+        86.5,
+        121.01,
+        103.12
+      ]
+    },
+    {
+      "id": "2",
+      "parent_id": null,
+      "level": 1,
+      "title": "Interface",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        62.69,
+        219.0,
+        118.34,
+        235.62
+      ]
+    },
+    {
+      "id": "3",
+      "parent_id": null,
+      "level": 1,
+      "title": "Functional description",
+      "page": 1,
+      "end_page": 2,
+      "bbox": [
+        62.69,
+        464.8,
+        187.37,
+        481.42
+      ]
+    },
+    {
+      "id": "4",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register map",
+      "page": 2,
+      "end_page": 2,
+      "bbox": [
+        62.69,
+        642.34,
+        140.01,
+        658.96
+      ]
+    },
+    {
+      "id": "5",
+      "parent_id": null,
+      "level": 1,
+      "title": "Register descriptions",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        56.5,
+        179.34,
+        73.12
+      ]
+    },
+    {
+      "id": "5.1",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DATA_IN (offset 0x00)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        80.56,
+        182.83,
+        95.1
+      ]
+    },
+    {
+      "id": "5.2",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DATA_OUT (offset 0x04)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        156.46,
+        193.92,
+        171.0
+      ]
+    },
+    {
+      "id": "5.3",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DIR (offset 0x08)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        232.36,
+        155.42,
+        246.9
+      ]
+    },
+    {
+      "id": "5.4",
+      "parent_id": "5",
+      "level": 2,
+      "title": "RISE_EN (offset 0x0C)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        308.26,
+        182.84,
+        322.8
+      ]
+    },
+    {
+      "id": "5.5",
+      "parent_id": "5",
+      "level": 2,
+      "title": "FALL_EN (offset 0x10)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        384.16,
+        184.01,
+        398.7
+      ]
+    },
+    {
+      "id": "5.6",
+      "parent_id": "5",
+      "level": 2,
+      "title": "IRQ_STAT (offset 0x14)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        460.06,
+        188.68,
+        474.6
+      ]
+    },
+    {
+      "id": "5.7",
+      "parent_id": "5",
+      "level": 2,
+      "title": "DEBOUNCE (offset 0x18)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        535.96,
+        195.68,
+        550.5
+      ]
+    },
+    {
+      "id": "5.8",
+      "parent_id": "5",
+      "level": 2,
+      "title": "ID (offset 0x1C)",
+      "page": 4,
+      "end_page": 4,
+      "bbox": [
+        62.69,
+        630.06,
+        150.17,
+        644.6
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "section": null,
+      "type": "rotated_table",
+      "detail": "Page 5 contains rotated/landscape content (portrait_chars=0, rotated_chars=403)."
+    }
+  ]
+}

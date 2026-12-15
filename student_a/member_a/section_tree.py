@@ -9,6 +9,7 @@ from typing import Any
 
 import pymupdf
 
+HEADING_RE = re.compile(r"^(\d+(?:\.\d+)*)\.?\s+(.+)$")
 HEADER_FOOTER_PATTERNS = re.compile(
     r"^(?:"
     r"-\s*\d+\s*-|"                      # - 1 -
@@ -143,6 +144,7 @@ def _resolve_parent(sec_id: str, existing_ids: set[str]) -> str | None:
 def extract_sections(
     doc: pymupdf.Document,
     table_bboxes_by_page: dict[int, list[list[float]]],
+    repeating_margins: set[str] | None = None,
 ) -> tuple[list[dict[str, Any]], dict[tuple[int, tuple[float, ...]], str]]:
     """
     Build the section tree and return:
@@ -170,7 +172,7 @@ def extract_sections(
                     continue
                 bbox = round_bbox(line["bbox"])
                 text, size, is_bold = line_text_and_style(line)
-                if not text or is_header_or_footer(text, bbox, page_h):
+                if not text or is_header_or_footer(text, bbox, page_h, repeating_margins):
                     continue
                 if is_in_table(bbox, tables):
                     continue

@@ -1,0 +1,252 @@
+{
+  "schema_version": "t02-common-v1",
+  "file": "skb_architecture_spec_1.0.pdf",
+  "page_count": 1,
+  "coordinate_system": "pdf_points_top_left_original_page",
+  "sections": [
+    {
+      "id": "1",
+      "parent_id": null,
+      "level": 1,
+      "title": "Overview",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        62.69,
+        86.18,
+        126.06,
+        102.71
+      ]
+    },
+    {
+      "id": "2",
+      "parent_id": null,
+      "level": 1,
+      "title": "Interface",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        62.69,
+        218.68,
+        122.72,
+        235.21
+      ]
+    },
+    {
+      "id": "3",
+      "parent_id": null,
+      "level": 1,
+      "title": "Functional description",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        62.69,
+        527.28,
+        201.39,
+        543.81
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "C-001",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "1",
+      "kind": "prose",
+      "text": "SKB-Stream is a two-entry buffer between a valid/ready source and a valid/ready sink. A beat is transferred on a rising clock edge where valid and ready are both high. Each beat carries W data bits (default 32) and a last flag.",
+      "char_count": 227,
+      "bbox": [
+        62.69,
+        110.49,
+        513.41,
+        137.33
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "1",
+        "quote": "SKB-Stream is a two-entry buffer between a valid/ready source and a valid/ready sink. A beat is transferred on a rising clock edge where valid and ready are both high. Each beat carries W data bits (default 32) and a last flag."
+      }
+    },
+    {
+      "chunk_id": "C-002",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "1",
+      "kind": "prose",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor.",
+      "char_count": 555,
+      "bbox": [
+        62.69,
+        143.49,
+        532.58,
+        210.83
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "1",
+        "quote": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor."
+      }
+    },
+    {
+      "chunk_id": "C-003",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "2",
+      "kind": "caption",
+      "text": "Table 2-1 SKB ports",
+      "char_count": 19,
+      "bbox": [
+        62.69,
+        242.76,
+        162.46,
+        257.27
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "2",
+        "quote": "Table 2-1 SKB ports"
+      }
+    },
+    {
+      "chunk_id": "C-004",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "2",
+      "kind": "caption",
+      "text": "Table 2-2 SKB parameters",
+      "char_count": 24,
+      "bbox": [
+        62.69,
+        465.96,
+        192.82,
+        480.47
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "2",
+        "quote": "Table 2-2 SKB parameters"
+      }
+    },
+    {
+      "chunk_id": "C-005",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is low, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the order it was accepted.",
+      "char_count": 251,
+      "bbox": [
+        62.69,
+        551.59,
+        526.82,
+        591.93
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is low, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the order it was accepted."
+      }
+    },
+    {
+      "chunk_id": "C-006",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "The m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low. s_ready is low when two beats are stored.",
+      "char_count": 157,
+      "bbox": [
+        62.69,
+        598.09,
+        513.21,
+        624.93
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "The m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low. s_ready is low when two beats are stored."
+      }
+    },
+    {
+      "chunk_id": "C-007",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "A beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not change s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are stored.",
+      "char_count": 233,
+      "bbox": [
+        62.69,
+        631.09,
+        513.72,
+        671.43
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "A beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not change s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are stored."
+      }
+    },
+    {
+      "chunk_id": "C-008",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "prose",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor.",
+      "char_count": 277,
+      "bbox": [
+        62.69,
+        677.59,
+        524.57,
+        717.93
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the peripheral address space of the host processor."
+      }
+    },
+    {
+      "chunk_id": "C-009",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "section": "3",
+      "kind": "list",
+      "text": "1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle. 2) W is fixed to 32 in the first tape-out; other widths are not verified.",
+      "char_count": 182,
+      "bbox": [
+        56.69,
+        782.97,
+        390.6,
+        802.89
+      ],
+      "source": {
+        "file": "skb_architecture_spec_1.0.pdf",
+        "page": 1,
+        "line": null,
+        "section": "3",
+        "quote": "1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle. 2) W is fixed to 32 in the first tape-out; other widths are not verified."
+      }
+    }
+  ],
+  "flags": [],
+  "conflicts": []
+}

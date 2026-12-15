@@ -100,6 +100,7 @@ def extract_chunks_and_flags(
     file_name: str,
     heading_lookup: dict[tuple[int, tuple[float, ...]], str],
     table_bboxes_by_page: dict[int, list[list[float]]],
+    repeating_margins: set[str] | None = None,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Walk every page in reading order and emit schema-valid chunks and flags."""
     chunks: list[dict[str, Any]] = []
@@ -180,7 +181,7 @@ def extract_chunks_and_flags(
 
                 bbox = round_bbox(line["bbox"])
                 text, _, _ = line_text_and_style(line)
-                if not text or is_header_or_footer(text, bbox, page_h):
+                if not text or is_header_or_footer(text, bbox, page_h, repeating_margins):
                     continue
 
                 portrait_chars += len(text)

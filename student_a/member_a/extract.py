@@ -15,6 +15,7 @@ from member_a.chunker import extract_chunks_and_flags
 from member_a.section_tree import (
     extract_sections,
     finalize_section_end_pages,
+    find_repeating_margin_lines,
     get_table_bboxes,
 )
 
@@ -138,13 +139,12 @@ def _apply_manual_transcriptions(
 def extract_pdf(pdf_path: Path, transcriptions_dir: Path | None = None) -> dict[str, Any]:
     with pymupdf.open(pdf_path) as doc:
         page_count = len(doc)
+        repeating_margins = find_repeating_margin_lines(doc)
         table_bboxes_by_page = {
             i + 1: get_table_bboxes(doc[i]) for i in range(page_count)
         }
-        sections, heading_lookup = extract_sections(doc, table_bboxes_by_page)
-        chunks, flags = extract_chunks_and_flags(
-            doc, pdf_path.name, heading_lookup, table_bboxes_by_page
-        )
+        sections, heading_lookup = extract_sections(doc, table_bboxes_by_page, repeating_margins)
+        chunks, flags = extract_chunks_and_flags(doc, pdf_path.name, heading_lookup, table_bboxes_by_page, repeating_margins)
 
     conflicts: list[dict[str, Any]] = []
     _apply_manual_transcriptions(

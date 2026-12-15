@@ -5,6 +5,20 @@
   "coordinate_system": "pdf_points_top_left_original_page",
   "sections": [
     {
+      "id": "rev",
+      "parent_id": null,
+      "level": 1,
+      "title": "Revision history",
+      "page": 1,
+      "end_page": 1,
+      "bbox": [
+        56.69,
+        115.79,
+        142.27,
+        130.94
+      ]
+    },
+    {
       "id": "1",
       "parent_id": null,
       "level": 1,
@@ -52,7 +66,7 @@
       "level": 1,
       "title": "Register map",
       "page": 3,
-      "end_page": 6,
+      "end_page": 3,
       "bbox": [
         62.69,
         642.03,
@@ -61,8 +75,98 @@
       ]
     },
     {
-      "id": "5.9",
+      "id": "5",
       "parent_id": null,
+      "level": 1,
+      "title": "Register descriptions",
+      "page": 5,
+      "end_page": 6,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.1",
+      "parent_id": "5",
+      "level": 2,
+      "title": "CTRL (offset 0x00)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.2",
+      "parent_id": "5",
+      "level": 2,
+      "title": "LOAD (offset 0x04)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.3",
+      "parent_id": "5",
+      "level": 2,
+      "title": "COUNT (offset 0x08)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.4",
+      "parent_id": "5",
+      "level": 2,
+      "title": "PRESCALE (offset 0x0C)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.5",
+      "parent_id": "5",
+      "level": 2,
+      "title": "STATUS (offset 0x10)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.6",
+      "parent_id": "5",
+      "level": 2,
+      "title": "IRQ_EN (offset 0x14)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.7",
+      "parent_id": "5",
+      "level": 2,
+      "title": "IRQ_STAT (offset 0x18)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.8",
+      "parent_id": "5",
+      "level": 2,
+      "title": "SCRATCH (offset 0x1C)",
+      "page": 5,
+      "end_page": 5,
+      "bbox": null,
+      "origin": "manual_transcription"
+    },
+    {
+      "id": "5.9",
+      "parent_id": "5",
       "level": 2,
       "title": "ID (offset 0x20)",
       "page": 6,
@@ -76,7 +180,7 @@
     },
     {
       "id": "5.10",
-      "parent_id": null,
+      "parent_id": "5",
       "level": 2,
       "title": "VERSION (offset 0x24)",
       "page": 6,
@@ -92,6 +196,28 @@
   "chunks": [
     {
       "chunk_id": "C-001",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 1,
+      "section": "rev",
+      "kind": "prose",
+      "text": "Approvals Author: R. Petrescu Reviewed: I. Marin ______________ (not signed) Status: DRAFT - do not distribute outside the project",
+      "char_count": 130,
+      "bbox": [
+        56.69,
+        242.31,
+        276.87,
+        296.92
+      ],
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 1,
+        "line": null,
+        "section": "rev",
+        "quote": "Approvals Author: R. Petrescu Reviewed: I. Marin ______________ (not signed) Status: DRAFT - do not distribute outside the project"
+      }
+    },
+    {
+      "chunk_id": "C-002",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "1",
@@ -113,7 +239,7 @@
       }
     },
     {
-      "chunk_id": "C-002",
+      "chunk_id": "C-003",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "1",
@@ -135,7 +261,7 @@
       }
     },
     {
-      "chunk_id": "C-003",
+      "chunk_id": "C-004",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "2",
@@ -157,7 +283,7 @@
       }
     },
     {
-      "chunk_id": "C-004",
+      "chunk_id": "C-005",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "2",
@@ -179,7 +305,7 @@
       }
     },
     {
-      "chunk_id": "C-005",
+      "chunk_id": "C-006",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "2",
@@ -201,7 +327,7 @@
       }
     },
     {
-      "chunk_id": "C-006",
+      "chunk_id": "C-007",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "3",
@@ -223,7 +349,7 @@
       }
     },
     {
-      "chunk_id": "C-007",
+      "chunk_id": "C-008",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "3",
@@ -245,7 +371,7 @@
       }
     },
     {
-      "chunk_id": "C-008",
+      "chunk_id": "C-009",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "3",
@@ -267,7 +393,7 @@
       }
     },
     {
-      "chunk_id": "C-009",
+      "chunk_id": "C-010",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "3",
@@ -289,7 +415,7 @@
       }
     },
     {
-      "chunk_id": "C-010",
+      "chunk_id": "C-011",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 2,
       "section": "3",
@@ -308,28 +434,6 @@
         "line": null,
         "section": "3",
         "quote": "An access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a register a write changes. All registers hold their reset values while rst_n is low."
-      }
-    },
-    {
-      "chunk_id": "C-011",
-      "file": "tmr_datasheet_rev0.9_draft.pdf",
-      "page": 3,
-      "section": "3",
-      "kind": "prose",
-      "text": "TMR-Lite datasheet | rev 0.9 DRAFT | internal",
-      "char_count": 45,
-      "bbox": [
-        56.69,
-        20.28,
-        217.73,
-        30.59
-      ],
-      "source": {
-        "file": "tmr_datasheet_rev0.9_draft.pdf",
-        "page": 3,
-        "line": null,
-        "section": "3",
-        "quote": "TMR-Lite datasheet | rev 0.9 DRAFT | internal"
       }
     },
     {
@@ -577,49 +681,149 @@
     {
       "chunk_id": "C-023",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
-      "page": 4,
-      "section": "4",
+      "page": 5,
+      "section": "5.1",
       "kind": "prose",
-      "text": "TMR-Lite datasheet | rev 0.9 DRAFT | internal",
-      "char_count": 45,
-      "bbox": [
-        56.69,
-        20.28,
-        217.73,
-        30.59
-      ],
+      "text": "Timer control.",
+      "char_count": 14,
+      "bbox": null,
+      "origin": "manual_transcription",
       "source": {
         "file": "tmr_datasheet_rev0.9_draft.pdf",
-        "page": 4,
+        "page": 5,
         "line": null,
-        "section": "4",
-        "quote": "TMR-Lite datasheet | rev 0.9 DRAFT | internal"
+        "section": "5.1",
+        "quote": "Timer control."
       }
     },
     {
       "chunk_id": "C-024",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
-      "page": 6,
-      "section": "4",
+      "page": 5,
+      "section": "5.2",
       "kind": "prose",
-      "text": "TMR-Lite datasheet | rev 0.9 DRAFT | internal",
-      "char_count": 45,
-      "bbox": [
-        56.69,
-        20.28,
-        217.73,
-        30.59
-      ],
+      "text": "Reload value.",
+      "char_count": 13,
+      "bbox": null,
+      "origin": "manual_transcription",
       "source": {
         "file": "tmr_datasheet_rev0.9_draft.pdf",
-        "page": 6,
+        "page": 5,
         "line": null,
-        "section": "4",
-        "quote": "TMR-Lite datasheet | rev 0.9 DRAFT | internal"
+        "section": "5.2",
+        "quote": "Reload value."
       }
     },
     {
       "chunk_id": "C-025",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 5,
+      "section": "5.3",
+      "kind": "prose",
+      "text": "Current count.",
+      "char_count": 14,
+      "bbox": null,
+      "origin": "manual_transcription",
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 5,
+        "line": null,
+        "section": "5.3",
+        "quote": "Current count."
+      }
+    },
+    {
+      "chunk_id": "C-026",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 5,
+      "section": "5.4",
+      "kind": "prose",
+      "text": "Prescaler.",
+      "char_count": 10,
+      "bbox": null,
+      "origin": "manual_transcription",
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 5,
+        "line": null,
+        "section": "5.4",
+        "quote": "Prescaler."
+      }
+    },
+    {
+      "chunk_id": "C-027",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 5,
+      "section": "5.5",
+      "kind": "prose",
+      "text": "Status.",
+      "char_count": 7,
+      "bbox": null,
+      "origin": "manual_transcription",
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 5,
+        "line": null,
+        "section": "5.5",
+        "quote": "Status."
+      }
+    },
+    {
+      "chunk_id": "C-028",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 5,
+      "section": "5.6",
+      "kind": "prose",
+      "text": "Interrupt enable.",
+      "char_count": 17,
+      "bbox": null,
+      "origin": "manual_transcription",
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 5,
+        "line": null,
+        "section": "5.6",
+        "quote": "Interrupt enable."
+      }
+    },
+    {
+      "chunk_id": "C-029",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 5,
+      "section": "5.7",
+      "kind": "prose",
+      "text": "Interrupt status, write 1 to clear.",
+      "char_count": 35,
+      "bbox": null,
+      "origin": "manual_transcription",
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 5,
+        "line": null,
+        "section": "5.7",
+        "quote": "Interrupt status, write 1 to clear."
+      }
+    },
+    {
+      "chunk_id": "C-030",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 5,
+      "section": "5.8",
+      "kind": "prose",
+      "text": "Scratch register.",
+      "char_count": 17,
+      "bbox": null,
+      "origin": "manual_transcription",
+      "source": {
+        "file": "tmr_datasheet_rev0.9_draft.pdf",
+        "page": 5,
+        "line": null,
+        "section": "5.8",
+        "quote": "Scratch register."
+      }
+    },
+    {
+      "chunk_id": "C-031",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 6,
       "section": "5.9",
@@ -641,7 +845,7 @@
       }
     },
     {
-      "chunk_id": "C-026",
+      "chunk_id": "C-032",
       "file": "tmr_datasheet_rev0.9_draft.pdf",
       "page": 6,
       "section": "5.10",
@@ -668,7 +872,13 @@
       "page": 5,
       "section": null,
       "type": "scan",
-      "detail": "Page 5 has no usable text layer (1 image(s)); OCR or manual review required."
+      "detail": "Page 5 has no usable text layer (1 image(s)); OCR or manual review required. (handled_by: manual_transcription via tmr_page_5.json)"
+    },
+    {
+      "page": 5,
+      "section": "5.4",
+      "type": "handwritten_correction",
+      "detail": "0x7 !! RP 14/05; printed 0x3 crossed out; manual transcription."
     }
   ],
   "conflicts": []
