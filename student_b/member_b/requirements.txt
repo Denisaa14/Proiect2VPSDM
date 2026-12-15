@@ -1,4 +1,5 @@
-pdfplumber
-PyMuPDF
-jsonschema
-pytest
+# Direct dependencies, versions tested on the Member B runner.
+pdfplumber==0.11.9
+PyMuPDF==1.26.7
+jsonschema==4.26.0
+pytest==9.0.2

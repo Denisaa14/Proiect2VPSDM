@@ -1,2 +1,20 @@
-Baseline: 32/152 cells = 21.05% (logical table alignment)
-Improved: 131/131 cells = 100.00% (logical table alignment)
+{'input': 'gpio_datasheet_v0.4.pdf', 'method': 'baseline', 'metric': 'table_cell_accuracy', 'matched': 1, 'total': 81, 'value': 0.012346}
+{'input': 'gpio_datasheet_v0.4.pdf', 'method': 'baseline', 'metric': 'header_accuracy', 'matched': 0, 'total': 10, 'value': 0.0}
+{'input': 'gpio_datasheet_v0.4.pdf', 'method': 'baseline', 'metric': 'logical_table_reconstruction', 'matched': 0, 'total': 1, 'value': 0.0}
+{'input': 'gpio_datasheet_v0.4.pdf', 'method': 'improved', 'metric': 'table_cell_accuracy', 'matched': 63, 'total': 63, 'value': 1.0}
+{'input': 'gpio_datasheet_v0.4.pdf', 'method': 'improved', 'metric': 'header_accuracy', 'matched': 7, 'total': 7, 'value': 1.0}
+{'input': 'gpio_datasheet_v0.4.pdf', 'method': 'improved', 'metric': 'logical_table_reconstruction', 'matched': 1, 'total': 1, 'value': 1.0}
+{'input': 'skb_architecture_spec_1.0.pdf', 'method': 'baseline', 'metric': 'table_cell_accuracy', 'matched': 3, 'total': 3, 'value': 1.0}
+{'input': 'skb_architecture_spec_1.0.pdf', 'method': 'baseline', 'metric': 'header_accuracy', 'matched': 3, 'total': 3, 'value': 1.0}
+{'input': 'skb_architecture_spec_1.0.pdf', 'method': 'baseline', 'metric': 'logical_table_reconstruction', 'matched': 1, 'total': 1, 'value': 1.0}
+{'input': 'skb_architecture_spec_1.0.pdf', 'method': 'improved', 'metric': 'table_cell_accuracy', 'matched': 3, 'total': 3, 'value': 1.0}
+{'input': 'skb_architecture_spec_1.0.pdf', 'method': 'improved', 'metric': 'header_accuracy', 'matched': 3, 'total': 3, 'value': 1.0}
+{'input': 'skb_architecture_spec_1.0.pdf', 'method': 'improved', 'metric': 'logical_table_reconstruction', 'matched': 1, 'total': 1, 'value': 1.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'baseline', 'metric': 'table_cell_accuracy', 'matched': 50, 'total': 50, 'value': 1.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'baseline', 'metric': 'header_accuracy', 'matched': 5, 'total': 5, 'value': 1.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'baseline', 'metric': 'logical_table_reconstruction', 'matched': 0, 'total': 1, 'value': 0.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'baseline', 'metric': 'seed_table_metadata', 'matched': 6, 'total': 6, 'value': 1.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'improved', 'metric': 'table_cell_accuracy', 'matched': 50, 'total': 50, 'value': 1.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'improved', 'metric': 'header_accuracy', 'matched': 5, 'total': 5, 'value': 1.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'improved', 'metric': 'logical_table_reconstruction', 'matched': 1, 'total': 1, 'value': 1.0}
+{'input': 'tmr_datasheet_rev0.9_draft.pdf', 'method': 'improved', 'metric': 'seed_table_metadata', 'matched': 6, 'total': 6, 'value': 1.0}

@@ -45,3 +45,19 @@ Utilizarea AI m-a ajutat să înțeleg cerințele proiectului, să dezvolt algor
 Pentru M1, am obținut o implementare funcțională, care permite extragerea structurată a tabelelor și integrarea rezultatelor cu modulele celorlalți membri. În etapa M2, voi urmări îmbunătățirea algoritmului, automatizarea procesării paginilor scanate și exportarea coordonatelor.
 
 AI a fost utilizat ca instrument de sprijin pentru dezvoltare, testare și documentare, nu ca sursă de rezultate considerate automat corecte.
+
+## M2 – 15.12.2026 – ChatGPT GPT-6.2 (current modification session)
+
+### Actual user prompts (verbatim)
+
+> I'm member B, please check what I'm supposed to do and tell me
+
+Context: three screenshots of M2 instructions and `Proiect2VPSDM-main.zip`. The assistant reviewed the existing extractor, paths, gold examples and outputs. The earlier review reported failing tests due to mismatched paths. Historical model version for the review is not independently verified.
+
+> Ok, can you modify them to work?
+
+The assistant updated B only: corrected paths, restored the original source schema from the handout archive, added bounding-box export, semantic checks, fault tests, a per-document evaluator, shared-output generation, and B-specific scripts and documentation.
+
+Verification by the assistant: `python student_b/member_b/run_member_b.py` → `logs/pytest_member_b.log`, `results/table_validation.json`, `results/eval_m2_b.csv`. The original 8 tests passed after path repair. Added tests check planted faults and original rotated-page geometry. The independent student verification of this M2 version is still pending.
+
+Changes/rejections: did not report the M1 logical alignment score as cell accuracy; reconstruction is a separate metric. Did not generate invented coordinates for the scan or invent missing A section IDs. Did not label AI-assisted reference examples as hand-made. Member A/C source was left unchanged. Personal approval of the two new proposed decisions and additional manual gold verification are required.
