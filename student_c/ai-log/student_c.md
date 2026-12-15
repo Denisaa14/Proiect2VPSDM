@@ -212,3 +212,68 @@ Vreau să comparăm secțiunile și tabelele extrase cu seed-ul primit, să veri
 Nu modifica implementarea colegilor pentru a obține rezultate mai bune. Scorer-ul trebuie să reflecte rezultatele reale.
 
 Pe parcursul dezvoltării proiectului am utilizat AI într-un mod iterativ. Am discutat cerințele, am analizat soluțiile propuse, am executat local comenzile și am transmis rezultatele pentru verificare. Unele intrări din acest jurnal sintetizează mai multe interacțiuni consecutive care au avut același obiectiv tehnic. Rezultatele experimentale prezentate provin din rulările efectuate în mediul meu de lucru.
+
+## M2 – Prompt 02: Adaptarea căilor după reorganizarea repository-ului
+
+**Data:** 15.12.2026
+
+**Context:** În urma reorganizării proiectului, documentele și resursele comune au fost mutate în directorul `shared/handouts/`. La prima rulare a testelor am obținut 10 teste trecute și 3 teste eșuate din cauza căilor incorecte către documentul TMR.
+
+**Scop:** Identificarea unei soluții simple pentru actualizarea căilor, fără modificarea algoritmilor implementați la M1.
+
+**Prompt:**  
+[Continuăm proiectul T02 – The PDF Whisperer, în rolul de Student C, pentru Milestone 2.
+
+După predarea M1, repository-ul a fost reorganizat în directoarele shared, student_a, student_b și student_c. Doresc să continui dezvoltarea pe baza implementării existente, fără să refac proiectul de la zero și fără să preiau responsabilitățile colegilor.
+
+Îți atașez documentația proiectului, cerințele M1 și M2 și arhiva versiunii actuale a repository-ului.
+
+Înainte de implementarea unor funcționalități noi, vreau să verific critic codul existent.
+
+Analizează următoarele aspecte:
+1. Verifică dacă implementarea Studentului C poate fi rulată dintr-o clonare nouă a repository-ului. Identifică problemele de import, căile incorecte, fișierele lipsă și dependențele necesare.
+2. Analizează funcțiile din baseline.py, layout_chunker.py și scorer.py și stabilește ce componente pot fi reutilizate pentru M2 și ce limitări trebuie remediate.
+3. Verifică dacă funcția check_text() poate considera corectă o informație extrasă din alt document, atunci când textul și pagina coincid. Propune un experiment minimal prin care pot verifica independent acest comportament.
+4. Verifică modul în care layout_chunker.py respectă limita de dimensiune în cazul unui cuvânt care depășește 500 de caractere.
+5. Analizează datele gold existente și evaluatorul Studentului B. Explică dacă acestea sunt suficiente pentru o comparație echitabilă a acurateței celulelor între baseline și layout-aware. Verifică în special dacă numitorul metricii este comparabil pentru ambele metode.
+6. Identifică datele și interfețele necesare din contribuțiile Studenților A și B pentru realizarea evaluatorului M2.
+7. Separă activitățile pe care le pot realiza independent de cele care necesită finalizarea componentelor colegilor.
+Pentru fiecare problemă identificată, prezintă:
+- fișierul, funcția și liniile relevante;
+- comportamentul actual;
+- comportamentul așteptat;
+- dovada sau metoda de verificare;
+- impactul asupra cerințelor M2;
+- o propunere minimală de remediere.
+Separă rezultatele efectiv măsurate de observațiile rezultate doar din analiza statică a codului. Dacă anumite experimente nu pot fi efectuate din cauza lipsei documentelor originale, declară explicit această limitare.
+
+Nu genera momentan implementarea completă și nu modifica fișierele. Doresc să analizez alternativele și să verific independent concluziile înainte de a decide modificările.]
+
+**Analiza răspunsului AI și deciziile mele:**
+
+- Am acceptat păstrarea variabilei `ROOT` pentru directorul individual și introducerea variabilei `HANDOUTS` pentru accesarea resurselor comune.
+- Am ales să nu introduc un fișier suplimentar de configurare, deoarece soluția propusă este suficientă pentru structura actuală.
+- Am păstrat algoritmii, importurile și aserțiunile din teste neschimbate.
+- Am utilizat temporar rezultatele colegilor de la M1, pentru a putea reproduce evaluarea anterioară.
+
+**Verificare practică:**
+
+Am verificat existența documentului PDF, a fișierului gold și a rezultatelor colegilor prin comanda `Test-Path`. Toate cele patru verificări au returnat `True`.
+
+La prima încercare de remediere, testele continuau să utilizeze calea veche. Am identificat problema din mesajele de eroare, am verificat variabila `PDF_PATH` din `test_student_c.py` și am corectat-o.
+
+Am corectat și declararea variabilei `pdf_path` din `inspect_blocks.py`.
+
+După aceste modificări, am obținut 13 teste trecute din 13, în 0,22 secunde. Am rulat individual scripturile și am confirmat reproducerea rezultatelor M1: 14 chunk-uri pentru baseline, 15 pentru layout-aware, identificarea paginii scanate 5 și scorul textual 6/6 pentru ambele metode.
+
+**Dovezi:**
+
+- `results/m2_before_paths.txt`
+- `results/m2_paths_attempt1.txt`
+- `results/m2_after_paths.txt`
+- `results/layout_chunks.json`
+- `results/score_seed.json`
+
+**Limitări:** Evaluarea structurală utilizează încă rezultatele salvate la M1. Cele 9 legături tabel–secțiune nerezolvate vor fi investigate în etapa de integrare M2.
+
+**Concluzie:** Am validat practic soluția propusă de AI, fără să modific algoritmii existenți. Proiectul poate continua pe noua structură a repository-ului.

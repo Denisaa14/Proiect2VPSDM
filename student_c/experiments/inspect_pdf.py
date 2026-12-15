@@ -2,8 +2,9 @@ from pathlib import Path
 import pymupdf
 
 ROOT = Path(__file__).resolve().parents[1]
+HANDOUTS = ROOT.parent / "shared" / "handouts"
 
-pdf_path = ROOT / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
+pdf_path = HANDOUTS / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
 
 with pymupdf.open(pdf_path) as document:
 

@@ -208,9 +208,10 @@ def score_structured(gold, student_a, student_b):
 
 if __name__ == "__main__":
     ROOT = Path(__file__).resolve().parents[1]
+    HANDOUTS = ROOT.parent / "shared" / "handouts"
 
-    pdf_path = ROOT / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
-    gold_path = ROOT / "seed" / "tmr_pages_1_2.gold.json"
+    pdf_path = HANDOUTS / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
+    gold_path = HANDOUTS / "seed" / "tmr_pages_1_2.gold.json"
 
     with open(gold_path, encoding="utf-8-sig") as file:
         gold = json.load(file)
@@ -241,8 +242,8 @@ if __name__ == "__main__":
 
     
     # Citirea rezultatelor structurate ale colegilor
-    student_a_path = ROOT / "results" / "student_a_tmr.json"
-    student_b_path = ROOT / "results" / "student_b_tmr.json"
+    student_a_path = ROOT.parent / "student_a" / "results" / "student_a_tmr.json"
+    student_b_path = ROOT.parent / "student_b" / "results" / "student_b_tmr.json"
 
     if student_a_path.exists() and student_b_path.exists():
 

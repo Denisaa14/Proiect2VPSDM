@@ -7,7 +7,9 @@ from src.layout_chunker import extract_layout_chunks
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PDF_PATH = ROOT / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
+HANDOUTS = ROOT.parent / "shared" / "handouts"
+
+PDF_PATH = HANDOUTS / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
 
 
 # Test pentru fragmentarea la dimensiune fixa

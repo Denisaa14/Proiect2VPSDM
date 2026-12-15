@@ -29,8 +29,9 @@ def extract_plain_chunks(pdf_path, chunk_size=500):
 if __name__ == "__main__":
 
     ROOT = Path(__file__).resolve().parents[1]
+    HANDOUTS = ROOT.parent / "shared" / "handouts"
 
-    pdf_path = ROOT / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
+    pdf_path = HANDOUTS / "inputs" / "tmr_datasheet_rev0.9_draft.pdf"
 
     chunks = extract_plain_chunks(pdf_path)
 
