@@ -1,0 +1,16 @@
+file,page,type,detail
+gpio_datasheet_v0.4.pdf,5,rotated_table,Rotated 90 degrees in memory
+gpio_datasheet_v0.4.pdf,5,merged_cells,"T5-1: inherited columns [0, 1]"
+gpio_datasheet_v0.4.pdf,4,conflict,"DEBOUNCE default, different revision: 11:0 CYCLES RW 0x10 Debounce length in clock cycles."
+gpio_datasheet_v0.4.pdf,5,conflict,"DEBOUNCE default, different revision: board team: default 0x20 (32 cycles) from v0.5"
+skb_architecture_spec_1.0.pdf,1,footnote,"1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle."
+skb_architecture_spec_1.0.pdf,1,footnote,2) W is fixed to 32 in the first tape-out; other widths are not verified.
+skb_architecture_spec_1.0.pdf,1,conflict,s_ready when full: proposed future ECO: s_ready is low when two beats are stored.
+skb_architecture_spec_1.0.pdf,1,conflict,"s_ready when full: proposed future ECO: Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle."
+skb_architecture_spec_1.0.pdf,1,conflict,W configurability versus tape-out scope: W 32 Data width in bits.
+skb_architecture_spec_1.0.pdf,1,conflict,W configurability versus tape-out scope: W is fixed to 32 in the first tape-out; other widths are not verified.
+tmr_datasheet_rev0.9_draft.pdf,5,scan,No text layer; manual review required
+tmr_datasheet_rev0.9_draft.pdf,2,margin_note,IM 03.06: PRESCALE_EN still needed? ask SW (Mihai)
+tmr_datasheet_rev0.9_draft.pdf,5,handwritten_correction,0x7 !! RP 14/05; printed 0x3 crossed out; manual visual reading
+tmr_datasheet_rev0.9_draft.pdf,3,conflict,PRESCALE reset: PRESCALE 0x0C RW 0x00000003 Prescaler.
+tmr_datasheet_rev0.9_draft.pdf,5,conflict,PRESCALE reset: 0x7 !! RP 14/05

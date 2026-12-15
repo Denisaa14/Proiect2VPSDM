@@ -1,0 +1,712 @@
+{
+  "file": "skb_architecture_spec_1.0.pdf",
+  "tables": [
+    {
+      "id": "T1-1",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "caption": "Table 2-1 SKB ports",
+      "section": "2",
+      "pages": [
+        1
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Port",
+        "Dir",
+        "Width",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "clk",
+            "in",
+            "1",
+            "Clock."
+          ],
+          "raw_cells": [
+            "clk",
+            "in",
+            "1",
+            "Clock."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "clk in 1 Clock."
+          },
+          "bbox": [
+            70.866,
+            278.724,
+            524.409,
+            296.924
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              278.724,
+              155.906,
+              296.924
+            ],
+            [
+              155.906,
+              278.724,
+              195.591,
+              296.924
+            ],
+            [
+              195.591,
+              278.724,
+              240.945,
+              296.924
+            ],
+            [
+              240.945,
+              278.724,
+              524.409,
+              296.924
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "rst_n",
+            "in",
+            "1",
+            "Active-low asynchronous reset."
+          ],
+          "raw_cells": [
+            "rst_n",
+            "in",
+            "1",
+            "Active-low asynchronous reset."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "rst_n in 1 Active-low asynchronous reset."
+          },
+          "bbox": [
+            70.866,
+            296.924,
+            524.409,
+            315.124
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              296.924,
+              155.906,
+              315.124
+            ],
+            [
+              155.906,
+              296.924,
+              195.591,
+              315.124
+            ],
+            [
+              195.591,
+              296.924,
+              240.945,
+              315.124
+            ],
+            [
+              240.945,
+              296.924,
+              524.409,
+              315.124
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "s_valid",
+            "in",
+            "1",
+            "Input beat valid."
+          ],
+          "raw_cells": [
+            "s_valid",
+            "in",
+            "1",
+            "Input beat valid."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_valid in 1 Input beat valid."
+          },
+          "bbox": [
+            70.866,
+            315.124,
+            524.409,
+            333.324
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              315.124,
+              155.906,
+              333.324
+            ],
+            [
+              155.906,
+              315.124,
+              195.591,
+              333.324
+            ],
+            [
+              195.591,
+              315.124,
+              240.945,
+              333.324
+            ],
+            [
+              240.945,
+              315.124,
+              524.409,
+              333.324
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "s_ready",
+            "out",
+            "1",
+            "Buffer can accept a beat."
+          ],
+          "raw_cells": [
+            "s_ready",
+            "out",
+            "1",
+            "Buffer can accept a beat."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_ready out 1 Buffer can accept a beat."
+          },
+          "bbox": [
+            70.866,
+            333.324,
+            524.409,
+            351.524
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              333.324,
+              155.906,
+              351.524
+            ],
+            [
+              155.906,
+              333.324,
+              195.591,
+              351.524
+            ],
+            [
+              195.591,
+              333.324,
+              240.945,
+              351.524
+            ],
+            [
+              240.945,
+              333.324,
+              524.409,
+              351.524
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "s_data",
+            "in",
+            "W",
+            "Input data."
+          ],
+          "raw_cells": [
+            "s_data",
+            "in",
+            "W",
+            "Input data."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_data in W Input data."
+          },
+          "bbox": [
+            70.866,
+            351.524,
+            524.409,
+            369.724
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              351.524,
+              155.906,
+              369.724
+            ],
+            [
+              155.906,
+              351.524,
+              195.591,
+              369.724
+            ],
+            [
+              195.591,
+              351.524,
+              240.945,
+              369.724
+            ],
+            [
+              240.945,
+              351.524,
+              524.409,
+              369.724
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "s_last",
+            "in",
+            "1",
+            "Input last flag."
+          ],
+          "raw_cells": [
+            "s_last",
+            "in",
+            "1",
+            "Input last flag."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "s_last in 1 Input last flag."
+          },
+          "bbox": [
+            70.866,
+            369.724,
+            524.409,
+            387.924
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              369.724,
+              155.906,
+              387.924
+            ],
+            [
+              155.906,
+              369.724,
+              195.591,
+              387.924
+            ],
+            [
+              195.591,
+              369.724,
+              240.945,
+              387.924
+            ],
+            [
+              240.945,
+              369.724,
+              524.409,
+              387.924
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "m_valid",
+            "out",
+            "1",
+            "Output beat valid."
+          ],
+          "raw_cells": [
+            "m_valid",
+            "out",
+            "1",
+            "Output beat valid."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_valid out 1 Output beat valid."
+          },
+          "bbox": [
+            70.866,
+            387.924,
+            524.409,
+            406.124
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              387.924,
+              155.906,
+              406.124
+            ],
+            [
+              155.906,
+              387.924,
+              195.591,
+              406.124
+            ],
+            [
+              195.591,
+              387.924,
+              240.945,
+              406.124
+            ],
+            [
+              240.945,
+              387.924,
+              524.409,
+              406.124
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "m_ready",
+            "in",
+            "1",
+            "Sink accepts the beat."
+          ],
+          "raw_cells": [
+            "m_ready",
+            "in",
+            "1",
+            "Sink accepts the beat."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_ready in 1 Sink accepts the beat."
+          },
+          "bbox": [
+            70.866,
+            406.124,
+            524.409,
+            424.324
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              406.124,
+              155.906,
+              424.324
+            ],
+            [
+              155.906,
+              406.124,
+              195.591,
+              424.324
+            ],
+            [
+              195.591,
+              406.124,
+              240.945,
+              424.324
+            ],
+            [
+              240.945,
+              406.124,
+              524.409,
+              424.324
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "m_data",
+            "out",
+            "W",
+            "Output data."
+          ],
+          "raw_cells": [
+            "m_data",
+            "out",
+            "W",
+            "Output data."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_data out W Output data."
+          },
+          "bbox": [
+            70.866,
+            424.324,
+            524.409,
+            442.524
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              424.324,
+              155.906,
+              442.524
+            ],
+            [
+              155.906,
+              424.324,
+              195.591,
+              442.524
+            ],
+            [
+              195.591,
+              424.324,
+              240.945,
+              442.524
+            ],
+            [
+              240.945,
+              424.324,
+              524.409,
+              442.524
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "m_last",
+            "out",
+            "1",
+            "Output last flag."
+          ],
+          "raw_cells": [
+            "m_last",
+            "out",
+            "1",
+            "Output last flag."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "m_last out 1 Output last flag."
+          },
+          "bbox": [
+            70.866,
+            442.524,
+            524.409,
+            460.724
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              442.524,
+              155.906,
+              460.724
+            ],
+            [
+              155.906,
+              442.524,
+              195.591,
+              460.724
+            ],
+            [
+              195.591,
+              442.524,
+              240.945,
+              460.724
+            ],
+            [
+              240.945,
+              442.524,
+              524.409,
+              460.724
+            ]
+          ]
+        }
+      ],
+      "method": "pdfplumber",
+      "bounding_boxes": [
+        {
+          "page": 1,
+          "bbox": [
+            70.866,
+            260.524,
+            524.409,
+            460.724
+          ]
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 1,
+          "bbox": [
+            70.866,
+            260.524,
+            524.409,
+            278.724
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1-2",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "caption": "Table 2-2 SKB parameters",
+      "section": "2",
+      "pages": [
+        1
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Parameter",
+        "Default",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "W",
+            "32",
+            "Data width in bits."
+          ],
+          "raw_cells": [
+            "W",
+            "32",
+            "Data width in bits."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "page": 1,
+            "section": "2",
+            "quote": "W 32 Data width in bits."
+          },
+          "bbox": [
+            70.866,
+            501.924,
+            524.409,
+            520.124
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              501.924,
+              155.906,
+              520.124
+            ],
+            [
+              155.906,
+              501.924,
+              212.598,
+              520.124
+            ],
+            [
+              212.598,
+              501.924,
+              524.409,
+              520.124
+            ]
+          ]
+        }
+      ],
+      "method": "pdfplumber",
+      "bounding_boxes": [
+        {
+          "page": 1,
+          "bbox": [
+            70.866,
+            483.724,
+            524.409,
+            520.124
+          ]
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 1,
+          "bbox": [
+            70.866,
+            483.724,
+            524.409,
+            501.924
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "page": 1,
+      "type": "footnote",
+      "detail": "1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle."
+    },
+    {
+      "page": 1,
+      "type": "footnote",
+      "detail": "2) W is fixed to 32 in the first tape-out; other widths are not verified."
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "s_ready when full: proposed future ECO",
+      "status": "unresolved",
+      "sources": [
+        {
+          "file": "skb_architecture_spec_1.0.pdf",
+          "page": 1,
+          "section": "3",
+          "quote": "s_ready is low when two beats are stored."
+        },
+        {
+          "file": "skb_architecture_spec_1.0.pdf",
+          "page": 1,
+          "section": "footnote 1",
+          "quote": "Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle."
+        }
+      ]
+    },
+    {
+      "topic": "W configurability versus tape-out scope",
+      "status": "unresolved",
+      "sources": [
+        {
+          "file": "skb_architecture_spec_1.0.pdf",
+          "page": 1,
+          "section": "2",
+          "quote": "W 32 Data width in bits."
+        },
+        {
+          "file": "skb_architecture_spec_1.0.pdf",
+          "page": 1,
+          "section": "footnote 2",
+          "quote": "W is fixed to 32 in the first tape-out; other widths are not verified."
+        }
+      ]
+    }
+  ],
+  "coordinate_system": "pdf_points_top_left_original_page"
+}

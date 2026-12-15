@@ -1,0 +1,20 @@
+[
+  {
+    "file": "gpio_datasheet_v0.4.pdf",
+    "tables": 11,
+    "rows": 34,
+    "multi_page": 1
+  },
+  {
+    "file": "skb_architecture_spec_1.0.pdf",
+    "tables": 2,
+    "rows": 11,
+    "multi_page": 0
+  },
+  {
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "tables": 13,
+    "rows": 40,
+    "multi_page": 1
+  }
+]

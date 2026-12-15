@@ -1,0 +1,76 @@
+[
+  {
+    "file": "gpio_datasheet_v0.4.pdf",
+    "source": "student_a\\member_a\\output\\gpio_datasheet_v0.4.json",
+    "origin": "M1_snapshot",
+    "issues": [
+      {
+        "id": "T2-1",
+        "section": "4",
+        "reason": "page_outside_section"
+      },
+      {
+        "id": "T5-1",
+        "section": "Appendix A",
+        "reason": "missing_section"
+      }
+    ]
+  },
+  {
+    "file": "skb_architecture_spec_1.0.pdf",
+    "origin": "not_available",
+    "issues": null
+  },
+  {
+    "file": "tmr_datasheet_rev0.9_draft.pdf",
+    "source": "student_a\\member_a\\output\\tmr_datasheet_rev0.9_draft.json",
+    "origin": "M1_snapshot",
+    "issues": [
+      {
+        "id": "T3-1",
+        "section": "4",
+        "reason": "page_outside_section"
+      },
+      {
+        "id": "T5-1",
+        "section": "5.1",
+        "reason": "missing_section"
+      },
+      {
+        "id": "T5-2",
+        "section": "5.2",
+        "reason": "missing_section"
+      },
+      {
+        "id": "T5-3",
+        "section": "5.3",
+        "reason": "missing_section"
+      },
+      {
+        "id": "T5-4",
+        "section": "5.4",
+        "reason": "missing_section"
+      },
+      {
+        "id": "T5-5",
+        "section": "5.5",
+        "reason": "missing_section"
+      },
+      {
+        "id": "T5-6",
+        "section": "5.6",
+        "reason": "missing_section"
+      },
+      {
+        "id": "T5-7",
+        "section": "5.7",
+        "reason": "missing_section"
+      },
+      {
+        "id": "T5-8",
+        "section": "5.8",
+        "reason": "missing_section"
+      }
+    ]
+  }
+]

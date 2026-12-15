@@ -1,2 +1,37 @@
-....................................                                     [100%]
-36 passed in 2.49s
+................................F...                                     [100%]
+================================== FAILURES ===================================
+________________________________ test_sources _________________________________
+
+docs = {'gpio_datasheet_v0.4.pdf': {'conflicts': [{'sources': [{'file': 'gpio_datasheet_v0.4.pdf', 'page': 4, 'quote': '11:0 ...'0x7 !! RP 14/05; printed 0x3 crossed out; manual visual reading', 'page': 5, 'type': 'handwritten_correction'}], ...}}
+
+    def test_sources(docs):
+        import fitz
+>       schema=json.loads((ROOT/'common/schema/source.schema.json').read_text())
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+student_b\member_b\tests\test_tables.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1028: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('D:/Faculta/VPSDM/Proiect/Proiect2VPSDM/shared/handouts/common/schema/source.schema.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Faculta\\VPSDM\\Proiect\\Proiect2VPSDM\\shared\\handouts\\common\\schema\\source.schema.json'
+
+C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1014: FileNotFoundError
+=========================== short test summary info ===========================
+FAILED student_b/member_b/tests/test_tables.py::test_sources - FileNotFoundEr...
+1 failed, 35 passed in 3.06s

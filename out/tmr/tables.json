@@ -1,0 +1,2464 @@
+{
+  "file": "tmr_datasheet_rev0.9_draft.pdf",
+  "tables": [
+    {
+      "id": "T0-1",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "Revision history",
+      "section": "rev",
+      "pages": [
+        1
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Rev",
+        "Date",
+        "Author",
+        "Change"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "0.6",
+            "2026-02-11",
+            "RP",
+            "First version."
+          ],
+          "raw_cells": [
+            "0.6",
+            "2026-02-11",
+            "RP",
+            "First version."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 1,
+            "section": "rev",
+            "quote": "0.6 2026-02-11 RP First version."
+          },
+          "bbox": [
+            56.693,
+            158.532,
+            538.583,
+            175.332
+          ],
+          "cell_bboxes": [
+            [
+              56.693,
+              158.532,
+              102.047,
+              175.332
+            ],
+            [
+              102.047,
+              158.532,
+              175.748,
+              175.332
+            ],
+            [
+              175.748,
+              158.532,
+              226.772,
+              175.332
+            ],
+            [
+              226.772,
+              158.532,
+              538.583,
+              175.332
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "0.7",
+            "2026-03-02",
+            "RP",
+            "IRQ_STAT is write-1-to-clear."
+          ],
+          "raw_cells": [
+            "0.7",
+            "2026-03-02",
+            "RP",
+            "IRQ_STAT is write-1-to-clear."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 1,
+            "section": "rev",
+            "quote": "0.7 2026-03-02 RP IRQ_STAT is write-1-to-clear."
+          },
+          "bbox": [
+            56.693,
+            175.332,
+            538.583,
+            192.132
+          ],
+          "cell_bboxes": [
+            [
+              56.693,
+              175.332,
+              102.047,
+              192.132
+            ],
+            [
+              102.047,
+              175.332,
+              175.748,
+              192.132
+            ],
+            [
+              175.748,
+              175.332,
+              226.772,
+              192.132
+            ],
+            [
+              226.772,
+              175.332,
+              538.583,
+              192.132
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "0.8",
+            "2026-03-20",
+            "RP",
+            "PRESCALE.DIV default changed to 3 (divide by 4) on SW request."
+          ],
+          "raw_cells": [
+            "0.8",
+            "2026-03-20",
+            "RP",
+            "PRESCALE.DIV default changed to 3 (divide by 4) on SW request."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 1,
+            "section": "rev",
+            "quote": "0.8 2026-03-20 RP PRESCALE.DIV default changed to 3 (divide by 4) on SW request."
+          },
+          "bbox": [
+            56.693,
+            192.132,
+            538.583,
+            208.932
+          ],
+          "cell_bboxes": [
+            [
+              56.693,
+              192.132,
+              102.047,
+              208.932
+            ],
+            [
+              102.047,
+              192.132,
+              175.748,
+              208.932
+            ],
+            [
+              175.748,
+              192.132,
+              226.772,
+              208.932
+            ],
+            [
+              226.772,
+              192.132,
+              538.583,
+              208.932
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "0.9",
+            "2026-05-07",
+            "AS",
+            "Byte strobes; SLVERR for unmapped addresses. Register tables re-typed."
+          ],
+          "raw_cells": [
+            "0.9",
+            "2026-05-07",
+            "AS",
+            "Byte strobes; SLVERR for unmapped addresses. Register tables re-typed."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 1,
+            "section": "rev",
+            "quote": "0.9 2026-05-07 AS Byte strobes; SLVERR for unmapped addresses. Register tables re-typed."
+          },
+          "bbox": [
+            56.693,
+            208.932,
+            538.583,
+            225.732
+          ],
+          "cell_bboxes": [
+            [
+              56.693,
+              208.932,
+              102.047,
+              225.732
+            ],
+            [
+              102.047,
+              208.932,
+              175.748,
+              225.732
+            ],
+            [
+              175.748,
+              208.932,
+              226.772,
+              225.732
+            ],
+            [
+              226.772,
+              208.932,
+              538.583,
+              225.732
+            ]
+          ]
+        }
+      ],
+      "method": "pdfplumber",
+      "bounding_boxes": [
+        {
+          "page": 1,
+          "bbox": [
+            56.693,
+            141.732,
+            538.583,
+            225.732
+          ]
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 1,
+          "bbox": [
+            56.693,
+            141.732,
+            538.583,
+            158.532
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2-1",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "Table 2-1 TMR hardware ports",
+      "section": "2",
+      "pages": [
+        2
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Port",
+        "Dir",
+        "Width",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "reg_ctrl",
+            "out",
+            "32",
+            "Current value of CTRL."
+          ],
+          "raw_cells": [
+            "reg_ctrl",
+            "out",
+            "32",
+            "Current value of CTRL."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "reg_ctrl out 32 Current value of CTRL."
+          },
+          "bbox": [
+            70.866,
+            338.724,
+            524.409,
+            356.924
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              338.724,
+              167.244,
+              356.924
+            ],
+            [
+              167.244,
+              338.724,
+              201.26,
+              356.924
+            ],
+            [
+              201.26,
+              338.724,
+              240.945,
+              356.924
+            ],
+            [
+              240.945,
+              338.724,
+              524.409,
+              356.924
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "reg_load",
+            "out",
+            "32",
+            "Current value of LOAD."
+          ],
+          "raw_cells": [
+            "reg_load",
+            "out",
+            "32",
+            "Current value of LOAD."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "reg_load out 32 Current value of LOAD."
+          },
+          "bbox": [
+            70.866,
+            356.924,
+            524.409,
+            375.124
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              356.924,
+              167.244,
+              375.124
+            ],
+            [
+              167.244,
+              356.924,
+              201.26,
+              375.124
+            ],
+            [
+              201.26,
+              356.924,
+              240.945,
+              375.124
+            ],
+            [
+              240.945,
+              356.924,
+              524.409,
+              375.124
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "hw_count",
+            "in",
+            "32",
+            "New value for COUNT."
+          ],
+          "raw_cells": [
+            "hw_count",
+            "in",
+            "32",
+            "New value for COUNT."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "hw_count in 32 New value for COUNT."
+          },
+          "bbox": [
+            70.866,
+            375.124,
+            524.409,
+            393.324
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              375.124,
+              167.244,
+              393.324
+            ],
+            [
+              167.244,
+              375.124,
+              201.26,
+              393.324
+            ],
+            [
+              201.26,
+              375.124,
+              240.945,
+              393.324
+            ],
+            [
+              240.945,
+              375.124,
+              524.409,
+              393.324
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "hw_count_we",
+            "in",
+            "1",
+            "Loads hw_count into COUNT."
+          ],
+          "raw_cells": [
+            "hw_count_we",
+            "in",
+            "1",
+            "Loads hw_count into COUNT."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "hw_count_we in 1 Loads hw_count into COUNT."
+          },
+          "bbox": [
+            70.866,
+            393.324,
+            524.409,
+            411.524
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              393.324,
+              167.244,
+              411.524
+            ],
+            [
+              167.244,
+              393.324,
+              201.26,
+              411.524
+            ],
+            [
+              201.26,
+              393.324,
+              240.945,
+              411.524
+            ],
+            [
+              240.945,
+              393.324,
+              524.409,
+              411.524
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "reg_prescale",
+            "out",
+            "32",
+            "Current value of PRESCALE."
+          ],
+          "raw_cells": [
+            "reg_prescale",
+            "out",
+            "32",
+            "Current value of PRESCALE."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "reg_prescale out 32 Current value of PRESCALE."
+          },
+          "bbox": [
+            70.866,
+            411.524,
+            524.409,
+            429.724
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              411.524,
+              167.244,
+              429.724
+            ],
+            [
+              167.244,
+              411.524,
+              201.26,
+              429.724
+            ],
+            [
+              201.26,
+              411.524,
+              240.945,
+              429.724
+            ],
+            [
+              240.945,
+              411.524,
+              524.409,
+              429.724
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "hw_status",
+            "in",
+            "32",
+            "New value for STATUS."
+          ],
+          "raw_cells": [
+            "hw_status",
+            "in",
+            "32",
+            "New value for STATUS."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "hw_status in 32 New value for STATUS."
+          },
+          "bbox": [
+            70.866,
+            429.724,
+            524.409,
+            447.924
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              429.724,
+              167.244,
+              447.924
+            ],
+            [
+              167.244,
+              429.724,
+              201.26,
+              447.924
+            ],
+            [
+              201.26,
+              429.724,
+              240.945,
+              447.924
+            ],
+            [
+              240.945,
+              429.724,
+              524.409,
+              447.924
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "hw_status_we",
+            "in",
+            "1",
+            "Loads hw_status into STATUS."
+          ],
+          "raw_cells": [
+            "hw_status_we",
+            "in",
+            "1",
+            "Loads hw_status into STATUS."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "hw_status_we in 1 Loads hw_status into STATUS."
+          },
+          "bbox": [
+            70.866,
+            447.924,
+            524.409,
+            466.124
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              447.924,
+              167.244,
+              466.124
+            ],
+            [
+              167.244,
+              447.924,
+              201.26,
+              466.124
+            ],
+            [
+              201.26,
+              447.924,
+              240.945,
+              466.124
+            ],
+            [
+              240.945,
+              447.924,
+              524.409,
+              466.124
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "reg_irq_en",
+            "out",
+            "32",
+            "Current value of IRQ_EN."
+          ],
+          "raw_cells": [
+            "reg_irq_en",
+            "out",
+            "32",
+            "Current value of IRQ_EN."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "reg_irq_en out 32 Current value of IRQ_EN."
+          },
+          "bbox": [
+            70.866,
+            466.124,
+            524.409,
+            484.324
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              466.124,
+              167.244,
+              484.324
+            ],
+            [
+              167.244,
+              466.124,
+              201.26,
+              484.324
+            ],
+            [
+              201.26,
+              466.124,
+              240.945,
+              484.324
+            ],
+            [
+              240.945,
+              466.124,
+              524.409,
+              484.324
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "hw_set_irq_stat",
+            "in",
+            "32",
+            "Sets IRQ_STAT bits (one-cycle pulse)."
+          ],
+          "raw_cells": [
+            "hw_set_irq_stat",
+            "in",
+            "32",
+            "Sets IRQ_STAT bits (one-cycle pulse)."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "hw_set_irq_stat in 32 Sets IRQ_STAT bits (one-cycle pulse)."
+          },
+          "bbox": [
+            70.866,
+            484.324,
+            524.409,
+            502.524
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              484.324,
+              167.244,
+              502.524
+            ],
+            [
+              167.244,
+              484.324,
+              201.26,
+              502.524
+            ],
+            [
+              201.26,
+              484.324,
+              240.945,
+              502.524
+            ],
+            [
+              240.945,
+              484.324,
+              524.409,
+              502.524
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "reg_scratch",
+            "out",
+            "32",
+            "Current value of SCRATCH."
+          ],
+          "raw_cells": [
+            "reg_scratch",
+            "out",
+            "32",
+            "Current value of SCRATCH."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 2,
+            "section": "2",
+            "quote": "reg_scratch out 32 Current value of SCRATCH."
+          },
+          "bbox": [
+            70.866,
+            502.524,
+            524.409,
+            520.724
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              502.524,
+              167.244,
+              520.724
+            ],
+            [
+              167.244,
+              502.524,
+              201.26,
+              520.724
+            ],
+            [
+              201.26,
+              502.524,
+              240.945,
+              520.724
+            ],
+            [
+              240.945,
+              502.524,
+              524.409,
+              520.724
+            ]
+          ]
+        }
+      ],
+      "method": "pdfplumber",
+      "bounding_boxes": [
+        {
+          "page": 2,
+          "bbox": [
+            70.866,
+            320.524,
+            524.409,
+            520.724
+          ]
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 2,
+          "bbox": [
+            70.866,
+            320.524,
+            524.409,
+            338.724
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T3-1",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "Table 4-1 TMR register summary",
+      "section": "4",
+      "pages": [
+        3,
+        4
+      ],
+      "split_across_pages": true,
+      "header": [
+        "Register",
+        "Offset",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "CTRL",
+            "0x00",
+            "RW",
+            "0x00000000",
+            "Timer control."
+          ],
+          "raw_cells": [
+            "CTRL",
+            "0x00",
+            "RW",
+            "0x00000000",
+            "Timer control."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "CTRL 0x00 RW 0x00000000 Timer control."
+          },
+          "bbox": [
+            70.866,
+            702.066,
+            524.409,
+            720.266
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              702.066,
+              150.236,
+              720.266
+            ],
+            [
+              150.236,
+              702.066,
+              195.591,
+              720.266
+            ],
+            [
+              195.591,
+              702.066,
+              240.945,
+              720.266
+            ],
+            [
+              240.945,
+              702.066,
+              314.646,
+              720.266
+            ],
+            [
+              314.646,
+              702.066,
+              524.409,
+              720.266
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "LOAD",
+            "0x04",
+            "RW",
+            "0x0000FFFF",
+            "Reload value."
+          ],
+          "raw_cells": [
+            "LOAD",
+            "0x04",
+            "RW",
+            "0x0000FFFF",
+            "Reload value."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "LOAD 0x04 RW 0x0000FFFF Reload value."
+          },
+          "bbox": [
+            70.866,
+            720.266,
+            524.409,
+            738.466
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              720.266,
+              150.236,
+              738.466
+            ],
+            [
+              150.236,
+              720.266,
+              195.591,
+              738.466
+            ],
+            [
+              195.591,
+              720.266,
+              240.945,
+              738.466
+            ],
+            [
+              240.945,
+              720.266,
+              314.646,
+              738.466
+            ],
+            [
+              314.646,
+              720.266,
+              524.409,
+              738.466
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "COUNT",
+            "0x08",
+            "RO",
+            "0x00000000",
+            "Current count."
+          ],
+          "raw_cells": [
+            "COUNT",
+            "0x08",
+            "RO",
+            "0x00000000",
+            "Current count."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "COUNT 0x08 RO 0x00000000 Current count."
+          },
+          "bbox": [
+            70.866,
+            738.466,
+            524.409,
+            756.666
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              738.466,
+              150.236,
+              756.666
+            ],
+            [
+              150.236,
+              738.466,
+              195.591,
+              756.666
+            ],
+            [
+              195.591,
+              738.466,
+              240.945,
+              756.666
+            ],
+            [
+              240.945,
+              738.466,
+              314.646,
+              756.666
+            ],
+            [
+              314.646,
+              738.466,
+              524.409,
+              756.666
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "PRESCALE",
+            "0x0C",
+            "RW",
+            "0x00000003",
+            "Prescaler."
+          ],
+          "raw_cells": [
+            "PRESCALE",
+            "0x0C",
+            "RW",
+            "0x00000003",
+            "Prescaler."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 3,
+            "section": "4",
+            "quote": "PRESCALE 0x0C RW 0x00000003 Prescaler."
+          },
+          "bbox": [
+            70.866,
+            756.666,
+            524.409,
+            774.866
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              756.666,
+              150.236,
+              774.866
+            ],
+            [
+              150.236,
+              756.666,
+              195.591,
+              774.866
+            ],
+            [
+              195.591,
+              756.666,
+              240.945,
+              774.866
+            ],
+            [
+              240.945,
+              756.666,
+              314.646,
+              774.866
+            ],
+            [
+              314.646,
+              756.666,
+              524.409,
+              774.866
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "STATUS",
+            "0x10",
+            "RO",
+            "0x00000001",
+            "Status."
+          ],
+          "raw_cells": [
+            "STATUS",
+            "0x10",
+            "RO",
+            "0x00000001",
+            "Status."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "section": "4",
+            "quote": "STATUS 0x10 RO 0x00000001 Status."
+          },
+          "bbox": [
+            70.866,
+            75.224,
+            524.409,
+            93.424
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              75.224,
+              150.236,
+              93.424
+            ],
+            [
+              150.236,
+              75.224,
+              195.591,
+              93.424
+            ],
+            [
+              195.591,
+              75.224,
+              240.945,
+              93.424
+            ],
+            [
+              240.945,
+              75.224,
+              314.646,
+              93.424
+            ],
+            [
+              314.646,
+              75.224,
+              524.409,
+              93.424
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "IRQ_EN",
+            "0x14",
+            "RW",
+            "0x00000000",
+            "Interrupt enable."
+          ],
+          "raw_cells": [
+            "IRQ_EN",
+            "0x14",
+            "RW",
+            "0x00000000",
+            "Interrupt enable."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "section": "4",
+            "quote": "IRQ_EN 0x14 RW 0x00000000 Interrupt enable."
+          },
+          "bbox": [
+            70.866,
+            93.424,
+            524.409,
+            111.624
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              93.424,
+              150.236,
+              111.624
+            ],
+            [
+              150.236,
+              93.424,
+              195.591,
+              111.624
+            ],
+            [
+              195.591,
+              93.424,
+              240.945,
+              111.624
+            ],
+            [
+              240.945,
+              93.424,
+              314.646,
+              111.624
+            ],
+            [
+              314.646,
+              93.424,
+              524.409,
+              111.624
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "IRQ_STAT",
+            "0x18",
+            "W1C",
+            "0x00000000",
+            "Interrupt status, write 1 to clear."
+          ],
+          "raw_cells": [
+            "IRQ_STAT",
+            "0x18",
+            "W1C",
+            "0x00000000",
+            "Interrupt status, write 1 to clear."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "section": "4",
+            "quote": "IRQ_STAT 0x18 W1C 0x00000000 Interrupt status, write 1 to clear."
+          },
+          "bbox": [
+            70.866,
+            111.624,
+            524.409,
+            129.824
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              111.624,
+              150.236,
+              129.824
+            ],
+            [
+              150.236,
+              111.624,
+              195.591,
+              129.824
+            ],
+            [
+              195.591,
+              111.624,
+              240.945,
+              129.824
+            ],
+            [
+              240.945,
+              111.624,
+              314.646,
+              129.824
+            ],
+            [
+              314.646,
+              111.624,
+              524.409,
+              129.824
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "SCRATCH",
+            "0x1C",
+            "RW",
+            "0x00000000",
+            "Scratch register."
+          ],
+          "raw_cells": [
+            "SCRATCH",
+            "0x1C",
+            "RW",
+            "0x00000000",
+            "Scratch register."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "section": "4",
+            "quote": "SCRATCH 0x1C RW 0x00000000 Scratch register."
+          },
+          "bbox": [
+            70.866,
+            129.824,
+            524.409,
+            148.024
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              129.824,
+              150.236,
+              148.024
+            ],
+            [
+              150.236,
+              129.824,
+              195.591,
+              148.024
+            ],
+            [
+              195.591,
+              129.824,
+              240.945,
+              148.024
+            ],
+            [
+              240.945,
+              129.824,
+              314.646,
+              148.024
+            ],
+            [
+              314.646,
+              129.824,
+              524.409,
+              148.024
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "ID",
+            "0x20",
+            "RO",
+            "0x544D5201",
+            "Identifier."
+          ],
+          "raw_cells": [
+            "ID",
+            "0x20",
+            "RO",
+            "0x544D5201",
+            "Identifier."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "section": "4",
+            "quote": "ID 0x20 RO 0x544D5201 Identifier."
+          },
+          "bbox": [
+            70.866,
+            148.024,
+            524.409,
+            166.224
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              148.024,
+              150.236,
+              166.224
+            ],
+            [
+              150.236,
+              148.024,
+              195.591,
+              166.224
+            ],
+            [
+              195.591,
+              148.024,
+              240.945,
+              166.224
+            ],
+            [
+              240.945,
+              148.024,
+              314.646,
+              166.224
+            ],
+            [
+              314.646,
+              148.024,
+              524.409,
+              166.224
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "VERSION",
+            "0x24",
+            "RO",
+            "0x00010002",
+            "Version."
+          ],
+          "raw_cells": [
+            "VERSION",
+            "0x24",
+            "RO",
+            "0x00010002",
+            "Version."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 4,
+            "section": "4",
+            "quote": "VERSION 0x24 RO 0x00010002 Version."
+          },
+          "bbox": [
+            70.866,
+            166.224,
+            524.409,
+            184.424
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              166.224,
+              150.236,
+              184.424
+            ],
+            [
+              150.236,
+              166.224,
+              195.591,
+              184.424
+            ],
+            [
+              195.591,
+              166.224,
+              240.945,
+              184.424
+            ],
+            [
+              240.945,
+              166.224,
+              314.646,
+              184.424
+            ],
+            [
+              314.646,
+              166.224,
+              524.409,
+              184.424
+            ]
+          ]
+        }
+      ],
+      "method": "pdfplumber",
+      "bounding_boxes": [
+        {
+          "page": 3,
+          "bbox": [
+            70.866,
+            683.866,
+            524.409,
+            774.866
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            70.866,
+            57.024,
+            524.409,
+            184.424
+          ]
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 3,
+          "bbox": [
+            70.866,
+            683.866,
+            524.409,
+            702.066
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            70.866,
+            57.024,
+            524.409,
+            75.224
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T5-1",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "CTRL",
+      "section": "5.1",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "0",
+            "EN",
+            "RW",
+            "0x0",
+            "Starts the counter when 1."
+          ],
+          "raw_cells": [
+            "0",
+            "EN",
+            "RW",
+            "0x0",
+            "Starts the counter when 1."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.1",
+            "quote": "0 EN RW 0x0 Starts the counter when 1."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cells": [
+            "1",
+            "PERIODIC",
+            "RW",
+            "0x0",
+            "Reloads LOAD after expiry when 1."
+          ],
+          "raw_cells": [
+            "1",
+            "PERIODIC",
+            "RW",
+            "0x0",
+            "Reloads LOAD after expiry when 1."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.1",
+            "quote": "1 PERIODIC RW 0x0 Reloads LOAD after expiry when 1."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cells": [
+            "2",
+            "PRESCALE_EN",
+            "RW",
+            "0x0",
+            "Divides the input clock by PRESCALE.DIV+1 when 1."
+          ],
+          "raw_cells": [
+            "2",
+            "PRESCALE_EN",
+            "RW",
+            "0x0",
+            "Divides the input clock by PRESCALE.DIV+1 when 1."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.1",
+            "quote": "2 PRESCALE_EN RW 0x0 Divides the input clock by PRESCALE.DIV+1 when 1."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T5-2",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "LOAD",
+      "section": "5.2",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "31:0",
+            "VALUE",
+            "RW",
+            "0xFFFF",
+            "Start value of the down-counter."
+          ],
+          "raw_cells": [
+            "31:0",
+            "VALUE",
+            "RW",
+            "0xFFFF",
+            "Start value of the down-counter."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.2",
+            "quote": "31:0 VALUE RW 0xFFFF Start value of the down-counter."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T5-3",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "COUNT",
+      "section": "5.3",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "31:0",
+            "VALUE",
+            "RO",
+            "0x0",
+            "Current counter value."
+          ],
+          "raw_cells": [
+            "31:0",
+            "VALUE",
+            "RO",
+            "0x0",
+            "Current counter value."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.3",
+            "quote": "31:0 VALUE RO 0x0 Current counter value."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T5-4",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "PRESCALE",
+      "section": "5.4",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "7:0",
+            "DIV",
+            "RW",
+            "0x3",
+            "Clock divider minus one."
+          ],
+          "raw_cells": [
+            "7:0",
+            "DIV",
+            "RW",
+            "0x3",
+            "Clock divider minus one."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.4",
+            "quote": "7:0 DIV RW 0x3 Clock divider minus one."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T5-5",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "STATUS",
+      "section": "5.5",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "0",
+            "IDLE",
+            "RO",
+            "0x1",
+            "1 when the counter is stopped."
+          ],
+          "raw_cells": [
+            "0",
+            "IDLE",
+            "RO",
+            "0x1",
+            "1 when the counter is stopped."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.5",
+            "quote": "0 IDLE RO 0x1 1 when the counter is stopped."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cells": [
+            "1",
+            "OVF",
+            "RO",
+            "0x0",
+            "1 when the counter wrapped."
+          ],
+          "raw_cells": [
+            "1",
+            "OVF",
+            "RO",
+            "0x0",
+            "1 when the counter wrapped."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.5",
+            "quote": "1 OVF RO 0x0 1 when the counter wrapped."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T5-6",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "IRQ_EN",
+      "section": "5.6",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "0",
+            "EXPIRE",
+            "RW",
+            "0x0",
+            "Enables the expiry interrupt."
+          ],
+          "raw_cells": [
+            "0",
+            "EXPIRE",
+            "RW",
+            "0x0",
+            "Enables the expiry interrupt."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.6",
+            "quote": "0 EXPIRE RW 0x0 Enables the expiry interrupt."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cells": [
+            "1",
+            "OVF",
+            "RW",
+            "0x0",
+            "Enables the overflow interrupt."
+          ],
+          "raw_cells": [
+            "1",
+            "OVF",
+            "RW",
+            "0x0",
+            "Enables the overflow interrupt."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.6",
+            "quote": "1 OVF RW 0x0 Enables the overflow interrupt."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T5-7",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "IRQ_STAT",
+      "section": "5.7",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "0",
+            "EXPIRE",
+            "W1C",
+            "0x0",
+            "Set when the counter reaches zero."
+          ],
+          "raw_cells": [
+            "0",
+            "EXPIRE",
+            "W1C",
+            "0x0",
+            "Set when the counter reaches zero."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.7",
+            "quote": "0 EXPIRE W1C 0x0 Set when the counter reaches zero."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cells": [
+            "1",
+            "OVF",
+            "W1C",
+            "0x0",
+            "Set when the counter wraps."
+          ],
+          "raw_cells": [
+            "1",
+            "OVF",
+            "W1C",
+            "0x0",
+            "Set when the counter wraps."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.7",
+            "quote": "1 OVF W1C 0x0 Set when the counter wraps."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T5-8",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": "SCRATCH",
+      "section": "5.8",
+      "pages": [
+        5
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "method": "manual_scan",
+      "rows": [
+        {
+          "cells": [
+            "31:0",
+            "DATA",
+            "RW",
+            "0x0",
+            "Free for software."
+          ],
+          "raw_cells": [
+            "31:0",
+            "DATA",
+            "RW",
+            "0x0",
+            "Free for software."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 5,
+            "section": "5.8",
+            "quote": "31:0 DATA RW 0x0 Free for software."
+          },
+          "bbox": null,
+          "cell_bboxes": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "bounding_boxes": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 5,
+          "bbox": null
+        }
+      ]
+    },
+    {
+      "id": "T6-1",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": null,
+      "section": "5.9",
+      "pages": [
+        6
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "31:0",
+            "VALUE",
+            "RO",
+            "0x544D5201",
+            "Block identifier 'TMR' rev 1."
+          ],
+          "raw_cells": [
+            "31:0",
+            "VALUE",
+            "RO",
+            "0x544D5201",
+            "Block identifier 'TMR' rev 1."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 6,
+            "section": "5.9",
+            "quote": "31:0 VALUE RO 0x544D5201 Block identifier 'TMR' rev 1."
+          },
+          "bbox": [
+            70.866,
+            108.724,
+            524.409,
+            126.924
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              108.724,
+              116.22,
+              126.924
+            ],
+            [
+              116.22,
+              108.724,
+              201.26,
+              126.924
+            ],
+            [
+              201.26,
+              108.724,
+              246.614,
+              126.924
+            ],
+            [
+              246.614,
+              108.724,
+              308.976,
+              126.924
+            ],
+            [
+              308.976,
+              108.724,
+              524.409,
+              126.924
+            ]
+          ]
+        }
+      ],
+      "method": "pdfplumber",
+      "bounding_boxes": [
+        {
+          "page": 6,
+          "bbox": [
+            70.866,
+            90.524,
+            524.409,
+            126.924
+          ]
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 6,
+          "bbox": [
+            70.866,
+            90.524,
+            524.409,
+            108.724
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T6-2",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "caption": null,
+      "section": "5.10",
+      "pages": [
+        6
+      ],
+      "split_across_pages": false,
+      "header": [
+        "Bits",
+        "Field",
+        "Access",
+        "Reset",
+        "Description"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15:0",
+            "MINOR",
+            "RO",
+            "0x2",
+            "Minor version."
+          ],
+          "raw_cells": [
+            "15:0",
+            "MINOR",
+            "RO",
+            "0x2",
+            "Minor version."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 6,
+            "section": "5.10",
+            "quote": "15:0 MINOR RO 0x2 Minor version."
+          },
+          "bbox": [
+            70.866,
+            184.624,
+            524.409,
+            202.824
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              184.624,
+              116.22,
+              202.824
+            ],
+            [
+              116.22,
+              184.624,
+              201.26,
+              202.824
+            ],
+            [
+              201.26,
+              184.624,
+              246.614,
+              202.824
+            ],
+            [
+              246.614,
+              184.624,
+              308.976,
+              202.824
+            ],
+            [
+              308.976,
+              184.624,
+              524.409,
+              202.824
+            ]
+          ]
+        },
+        {
+          "cells": [
+            "31:16",
+            "MAJOR",
+            "RO",
+            "0x1",
+            "Major version."
+          ],
+          "raw_cells": [
+            "31:16",
+            "MAJOR",
+            "RO",
+            "0x1",
+            "Major version."
+          ],
+          "inherited_columns": [],
+          "source": {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "page": 6,
+            "section": "5.10",
+            "quote": "31:16 MAJOR RO 0x1 Major version."
+          },
+          "bbox": [
+            70.866,
+            202.824,
+            524.409,
+            221.024
+          ],
+          "cell_bboxes": [
+            [
+              70.866,
+              202.824,
+              116.22,
+              221.024
+            ],
+            [
+              116.22,
+              202.824,
+              201.26,
+              221.024
+            ],
+            [
+              201.26,
+              202.824,
+              246.614,
+              221.024
+            ],
+            [
+              246.614,
+              202.824,
+              308.976,
+              221.024
+            ],
+            [
+              308.976,
+              202.824,
+              524.409,
+              221.024
+            ]
+          ]
+        }
+      ],
+      "method": "pdfplumber",
+      "bounding_boxes": [
+        {
+          "page": 6,
+          "bbox": [
+            70.866,
+            166.424,
+            524.409,
+            221.024
+          ]
+        }
+      ],
+      "header_locations": [
+        {
+          "page": 6,
+          "bbox": [
+            70.866,
+            166.424,
+            524.409,
+            184.624
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "page": 5,
+      "type": "scan",
+      "detail": "No text layer; manual review required"
+    },
+    {
+      "page": 2,
+      "type": "margin_note",
+      "detail": "IM 03.06: PRESCALE_EN still needed? ask SW (Mihai)"
+    },
+    {
+      "page": 5,
+      "type": "handwritten_correction",
+      "detail": "0x7 !! RP 14/05; printed 0x3 crossed out; manual visual reading"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "PRESCALE reset",
+      "status": "unresolved",
+      "sources": [
+        {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 3,
+          "section": "4",
+          "quote": "PRESCALE 0x0C RW 0x00000003 Prescaler."
+        },
+        {
+          "file": "tmr_datasheet_rev0.9_draft.pdf",
+          "page": 5,
+          "section": "5.4",
+          "quote": "0x7 !! RP 14/05"
+        }
+      ]
+    }
+  ],
+  "coordinate_system": "pdf_points_top_left_original_page"
+}
