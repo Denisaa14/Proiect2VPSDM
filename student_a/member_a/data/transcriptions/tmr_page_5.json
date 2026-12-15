@@ -1,0 +1,69 @@
+{
+  "file": "tmr_datasheet_rev0.9_draft.pdf",
+  "page": 5,
+  "origin": "manual_transcription",
+  "transcribed_by": "Alecsandru Costa",
+  "note": "Manual visual transcription of scanned page 5 (no text layer). Handwritten correction on 5.4 recorded separately as flag/conflict.",
+  "sections": [
+    { "id": "5", "parent_id": null, "level": 1, "title": "Register descriptions", "page": 5, "end_page": 6, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.1", "parent_id": "5", "level": 2, "title": "CTRL (offset 0x00)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.2", "parent_id": "5", "level": 2, "title": "LOAD (offset 0x04)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.3", "parent_id": "5", "level": 2, "title": "COUNT (offset 0x08)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.4", "parent_id": "5", "level": 2, "title": "PRESCALE (offset 0x0C)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.5", "parent_id": "5", "level": 2, "title": "STATUS (offset 0x10)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.6", "parent_id": "5", "level": 2, "title": "IRQ_EN (offset 0x14)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.7", "parent_id": "5", "level": 2, "title": "IRQ_STAT (offset 0x18)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" },
+    { "id": "5.8", "parent_id": "5", "level": 2, "title": "SCRATCH (offset 0x1C)", "page": 5, "end_page": 5, "bbox": null, "origin": "manual_transcription" }
+  ],
+  "chunks": [
+    {
+        "section": "5.1",
+        "kind": "prose",
+        "text": "Timer control."
+    },
+    {
+        "section": "5.2",
+        "kind": "prose",
+        "text": "Reload value."
+    },
+    {
+        "section": "5.3",
+        "kind": "prose",
+        "text": "Current count."
+    },
+    {
+        "section": "5.4",
+        "kind": "prose",
+        "text": "Prescaler."
+    },
+    {
+        "section": "5.5",
+        "kind": "prose",
+        "text": "Status."
+    },
+    {
+        "section": "5.6",
+        "kind": "prose",
+        "text": "Interrupt enable."
+    },
+    {
+        "section": "5.7",
+        "kind": "prose",
+        "text": "Interrupt status, write 1 to clear."
+    },
+    {
+        "section": "5.8",
+        "kind": "prose",
+        "text": "Scratch register."
+    }
+  ],
+ 
+  "flags": [
+    {
+      "page": 5,
+      "section": "5.4",
+      "type": "handwritten_correction",
+      "detail": "0x7 !! RP 14/05; printed 0x3 crossed out; manual transcription."
+    }
+  ]
+}
