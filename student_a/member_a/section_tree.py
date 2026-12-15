@@ -1,6 +1,7 @@
 """Extract a hierarchical section tree from a datasheet PDF using PyMuPDF."""
 
 from __future__ import annotations
+from collections import Counter
 
 import re
 import statistics
@@ -8,11 +9,45 @@ from typing import Any
 
 import pymupdf
 
-HEADING_RE = re.compile(r"^(\d+(?:\.\d+)*)\.?\s+(.+)$")
-FOOTER_RE = re.compile(r"^(?:-\s*\d+\s*-|page\s+\d+(?:\s+of\s+\d+)?|\d+)$", re.IGNORECASE)
+HEADER_FOOTER_PATTERNS = re.compile(
+    r"^(?:"
+    r"-\s*\d+\s*-|"                      # - 1 -
+    r"page\s+\d+(?:\s+of\s+\d+)?|"       # Page 1 of 6
+    r"\d+\s*/\s*\d+|"                    # 1/1 or 2 / 5
+    r".*\|.*|"                           # TMR-Lite datasheet | rev 0.9 DRAFT | internal
+    r".*(?:confidential|internal|draft).*"  # SKB-Stream - Architecture spec - ... - project confidential
+    r")$",
+    re.IGNORECASE,
+)
 UNNUMBERED_HEADINGS = {
     "revision history": "rev",
 }
+
+def _normalize_margin_line(text: str) -> str:
+    return re.sub(r"\d+", "#", re.sub(r"\s+", " ", text).strip().lower())
+
+def find_repeating_margin_lines(doc: pymupdf.Document) -> set[str]:
+    """Return normalized lines that repeat in top/bottom 10% margins across >= 2 pages."""
+    if len(doc) < 2:
+        return set()
+    page_hits: Counter[str] = Counter()
+    for page in doc:
+        page_h = float(page.rect.height)
+        seen_on_page: set[str] = set()
+        for block in page.get_text("dict").get("blocks", []):
+            if block.get("type") != 0:
+                continue
+            for line in block.get("lines", []):
+                bbox = line["bbox"]
+                if bbox[1] < page_h * 0.10 or bbox[3] > page_h * 0.90:
+                    text = "".join(s.get("text", "") for s in line.get("spans", [])).strip()
+                    norm = _normalize_margin_line(text)
+                    if norm and len(norm) <= 120:
+                        seen_on_page.add(norm)
+        for norm in seen_on_page:
+            page_hits[norm] += 1
+    return {norm for norm, count in page_hits.items() if count >= 2}
+
 
 
 def round_bbox(bbox: tuple[float, float, float, float] | list[float]) -> list[float]:
@@ -44,15 +79,22 @@ def is_in_table(bbox: list[float], table_bboxes: list[list[float]], threshold: f
     return any(overlap_ratio(bbox, tb) >= threshold for tb in table_bboxes)
 
 
-def is_header_or_footer(text: str, bbox: list[float], page_height: float) -> bool:
-    clean = text.strip()
+def is_header_or_footer(
+    text: str,
+    bbox: list[float],
+    page_height: float,
+    repeating_margins: set[str] | None = None,
+) -> bool:
+    clean = re.sub(r"\s+", " ", text).strip()
     if not clean:
         return True
-    in_top_margin = bbox[1] < page_height * 0.08
-    in_bottom_margin = bbox[3] > page_height * 0.92
-    if (in_top_margin or in_bottom_margin) and FOOTER_RE.match(clean):
+    in_top = bbox[1] < page_height * 0.10
+    in_bottom = bbox[3] > page_height * 0.90
+    if not (in_top or in_bottom):
+        return False
+    if repeating_margins and _normalize_margin_line(clean) in repeating_margins:
         return True
-    if in_top_margin and "|" in clean:
+    if HEADER_FOOTER_PATTERNS.match(clean):
         return True
     return False
 
