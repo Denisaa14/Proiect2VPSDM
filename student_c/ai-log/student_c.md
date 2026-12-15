@@ -402,4 +402,85 @@ Am comparat hash-urile rapoartelor generate înainte și după modificare, pentr
 
 **Concluzie:** Am eliminat cazurile fals pozitive identificate și am validat prin teste comportamentul evaluatorului înainte de extinderea acestuia pentru M2.
 
+## M2 – Prompt 05: Evaluarea acurateței celulelor
+
+**Scop:** Implementarea unei metrici de evaluare a celulelor din tabele, utilizând rezultatele Studentului B și un numitor fix, determinat exclusiv de datele gold.
+
+**Prompt:**  
+[Am finalizat corectarea evaluatorului textual și am verificat local toate cele 18 teste Student C, care au trecut cu succes. Raportul evaluării existente a rămas identic înainte și după modificare.
+
+Următoarea etapă este implementarea evaluării acurateței celulelor din tabele.
+
+Am analizat fișierele Studentului B, `gold/examples.json` și `evaluate.py`. Gold-ul actual conține trei tabele, cu 50 de celule pentru TMR, 63 pentru GPIO și 3 pentru SKB.
+
+Am observat că evaluatorul existent utilizează zip_longest pentru a penaliza diferențele de structură. Vreau să păstrez această evaluare a Studentului B, dar să implementez în evaluatorul Studentului C o metrică complementară cu numitor fix, determinat exclusiv de celulele gold, și cu raportarea separată a abaterilor.
+
+Cerințe:
+
+1. Creează un modul simplu, `student_c/src/table_scorer.py`, fără biblioteci suplimentare.
+2. Separă identificarea și alinierea tabelelor de funcția care compară matricele de celule.
+3. Reutilizează conceptual mecanismul de identificare a tabelelor și continuărilor din evaluatorul B. Verifică și identitatea documentului. Nu selecta tabelul în funcție de numărul valorilor care coincid cu gold-ul.
+4. Calculează acuratețea prin raportarea numărului celulelor gold corecte la numărul total de celule gold.
+5. Raportează separat celulele incorecte, lipsă și suplimentare, cu poziția lor și valorile relevante.
+6. Diferențiază o celulă goală, prezentă în tabel, de o celulă absentă.
+7. Compară valorile hardware exact, fără normalizări care ar putea ascunde diferențe semnificative.
+8. Utilizează rezultatele salvate baseline și improved din `student_b/out/` pentru toate cele trei PDF-uri, fără să rulezi sau să modifici extractorul B.
+9. Tratează explicit tabelele lipsă și identificările ambigue, fără să inventezi potriviri.
+10. Adaugă teste sintetice în `student_c/tests/test_table_scorer.py` pentru valori corecte, valori greșite, celule lipsă, celule suplimentare, celule goale, document greșit și tabele împărțite între pagini.
+11. Propune salvarea rezultatelor detaliate într-un fișier JSON separat, în `student_c/results/`.
+
+Păstrează implementarea simplă și ușor de explicat. Prezintă integral codul noilor funcții, testele și comenzile de verificare.
+
+Nu modifica fișierele Studentului B, algoritmii baseline și layout-aware ai Studentului C sau evaluatorul textual deja validat.
+
+Această etapă trebuie prezentată ca evaluare a rezultatelor extractorului de tabele B, nu ca demonstrație directă a avantajului algoritmului de chunking C. Evaluarea păstrării celulelor și rândurilor după chunking va fi tratată separat.
+
+Nu declara rezultatele experimentale confirmate înaintea rulării și nu considera gold-ul complet validat manual dacă au fost verificate numai câteva celule.
+Am confruntat exemplul gold pentru tabelul TMR cu documentul original, pe paginile 3 și 4. Toate cele 50 de celule de date corespund valorilor din PDF.
+
+Am observat că tabelul continuă pe pagina următoare și că antetul este repetat. Evaluatorul trebuie să compare cele zece rânduri de date ca parte a aceluiași tabel logic, fără să numere antetul repetat drept rând suplimentar.
+
+Această verificare justifică reutilizarea exemplului gold pentru TMR în evaluarea M2.
+]
+
+**Analiza răspunsului AI și deciziile mele:**
+
+- Am acceptat implementarea unui modul separat, `table_scorer.py`, fără modificarea extractorului Studentului B.
+- Am ales numitorul gold fix pentru comparabilitatea rezultatelor.
+- Am decis să raportez separat celulele incorecte, lipsă și suplimentare.
+- Am păstrat compararea exactă a valorilor hardware, fără normalizări suplimentare.
+- Am acceptat compararea pozițională, documentând limitarea acesteia în cazul deplasării rândurilor.
+- Am completat fragmentele de cod incomplete din răspunsul AI și am verificat implementarea local.
+
+**Verificare manuală a datelor gold:**
+
+Am analizatcele trei exemple gold :
+
+- TMR, paginile 3–4: 50 de celule, tabel continuat între pagini.
+- GPIO, pagina 5: 63 de celule, tabel rotit și valori moștenite din celule unite.
+- SKB, pagina 1: 3 celule din tabelul parametrilor.
+
+Am confirmat concordanța exemplelor analizate cu documentele originale. În GPIO am păstrat distincția dintre valoarea curentă și modificarea propusă pentru versiunea viitoare.
+
+**Rezultate experimentale:**
+
+| Document | Baseline B | Improved B |
+|---|---|---|
+| TMR | 50/50 | 50/50 |
+| GPIO | 1/63 | 63/63 |
+| SKB | 3/3 | 3/3 |
+
+Pentru GPIO baseline au fost identificate 41 de celule incorecte, 21 de poziții lipsă și 18 poziții suplimentare. Am verificat manual exemple de abateri prin inspectarea raportului JSON.
+
+Am obținut 12/12 teste noi trecute și 30/30 teste Student C trecute în 0,40 secunde.
+
+**Dovezi:**
+
+- `results/table_scores.json`
+- `results/m2_table_tests.txt`
+
+**Limitări:** Evaluarea acoperă trei tabele de referință, nu toate tabelele documentelor. Rezultatele măsoară acuratețea extractorului Studentului B, nu avantajul algoritmului meu de chunking.
+
+**Concluzie:** Am implementat și validat o metrică reproductibilă pentru acuratețea celulelor, păstrând separat abaterile structurale și valorile incorecte.
+
 
