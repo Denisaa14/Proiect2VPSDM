@@ -1,0 +1,15 @@
+From: Andrei Stan
+To: Ioana Marin
+Subject: datasheet-uri pentru extractor
+
+Buna Ioana,
+
+am pus in inputs/ ce am gasit pe share:
+- TMR: draft-ul 0.9. O pagina am scanat-o din exemplarul printat de la review (avea o corectura de mana a lui Radu),
+  restul e PDF-ul original. N-am apucat sa refac pagina.
+- GPIO: v0.4 de la Mihai. Are la final un tabel landscape pentru driveri, lipit "intors" in document.
+- SKB: spec-ul de arhitectura al Elenei, are note de subsol.
+
+Nu stiu care din ele e versiunea finala. Pagina scanata nu are text (am incercat copy-paste).
+
+Andrei

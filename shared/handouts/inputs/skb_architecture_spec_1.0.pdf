@@ -1,0 +1,369 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 3 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F1-0 6 0 R
+/F2 7 0 R
+/F2-0 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 7200
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 762.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (SKB-Stream two-entry valid/ready buffer - Datasheet rev 1.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 736.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (1 Overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 703.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F3 10 Tf 13.5 TL (SKB-Stream is a two-entry buffer between a valid/ready source and a valid/ready sink. A beat is transferred on a) Tj T* (rising clock edge where valid and ready are both high. Each beat carries W data bits \(default 32\) and a last flag.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 630.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 57.5 Tm /F3 10 Tf 13.5 TL (This paragraph is informative. It describes typical use of the block in a system and contains no requirement.) Tj T* (Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the) Tj T* -0.044223 Tw (peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a) Tj T* 0 Tw (system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller) Tj T* (and map the register block into the peripheral address space of the host processor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 604.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (2 Interface) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 584.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F4 10.5 Tf 14 TL (Table 2-1 SKB ports) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 381.1661 cm
+q
+.909804 .909804 .909804 rg
+n 0 200.2 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F2 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 187.7 Tm (Port) Tj T* ET
+BT 1 0 0 1 91.03937 187.7 Tm (Dir) Tj T* ET
+BT 1 0 0 1 130.7244 187.7 Tm (Width) Tj T* ET
+BT 1 0 0 1 176.0787 187.7 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 169.5 Tm (clk) Tj T* ET
+BT 1 0 0 1 91.03937 169.5 Tm (in) Tj T* ET
+BT 1 0 0 1 130.7244 169.5 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 169.5 Tm (Clock.) Tj T* ET
+BT 1 0 0 1 6 151.3 Tm (rst_n) Tj T* ET
+BT 1 0 0 1 91.03937 151.3 Tm (in) Tj T* ET
+BT 1 0 0 1 130.7244 151.3 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 151.3 Tm (Active-low asynchronous reset.) Tj T* ET
+BT 1 0 0 1 6 133.1 Tm (s_valid) Tj T* ET
+BT 1 0 0 1 91.03937 133.1 Tm (in) Tj T* ET
+BT 1 0 0 1 130.7244 133.1 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 133.1 Tm (Input beat valid.) Tj T* ET
+BT 1 0 0 1 6 114.9 Tm (s_ready) Tj T* ET
+BT 1 0 0 1 91.03937 114.9 Tm (out) Tj T* ET
+BT 1 0 0 1 130.7244 114.9 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 114.9 Tm (Buffer can accept a beat.) Tj T* ET
+BT 1 0 0 1 6 96.7 Tm (s_data) Tj T* ET
+BT 1 0 0 1 91.03937 96.7 Tm (in) Tj T* ET
+BT 1 0 0 1 130.7244 96.7 Tm (W) Tj T* ET
+BT 1 0 0 1 176.0787 96.7 Tm (Input data.) Tj T* ET
+BT 1 0 0 1 6 78.5 Tm (s_last) Tj T* ET
+BT 1 0 0 1 91.03937 78.5 Tm (in) Tj T* ET
+BT 1 0 0 1 130.7244 78.5 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 78.5 Tm (Input last flag.) Tj T* ET
+BT 1 0 0 1 6 60.3 Tm (m_valid) Tj T* ET
+BT 1 0 0 1 91.03937 60.3 Tm (out) Tj T* ET
+BT 1 0 0 1 130.7244 60.3 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 60.3 Tm (Output beat valid.) Tj T* ET
+BT 1 0 0 1 6 42.1 Tm (m_ready) Tj T* ET
+BT 1 0 0 1 91.03937 42.1 Tm (in) Tj T* ET
+BT 1 0 0 1 130.7244 42.1 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 42.1 Tm (Sink accepts the beat.) Tj T* ET
+BT 1 0 0 1 6 23.9 Tm (m_data) Tj T* ET
+BT 1 0 0 1 91.03937 23.9 Tm (out) Tj T* ET
+BT 1 0 0 1 130.7244 23.9 Tm (W) Tj T* ET
+BT 1 0 0 1 176.0787 23.9 Tm (Output data.) Tj T* ET
+BT 1 0 0 1 6 5.7 Tm (m_last) Tj T* ET
+BT 1 0 0 1 91.03937 5.7 Tm (out) Tj T* ET
+BT 1 0 0 1 130.7244 5.7 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 5.7 Tm (Output last flag.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 200.2 m 453.5433 200.2 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 200.2 l S
+n 453.5433 0 m 453.5433 200.2 l S
+n 0 182 m 453.5433 182 l S
+n 0 163.8 m 453.5433 163.8 l S
+n 0 145.6 m 453.5433 145.6 l S
+n 0 127.4 m 453.5433 127.4 l S
+n 0 109.2 m 453.5433 109.2 l S
+n 0 91 m 453.5433 91 l S
+n 0 72.8 m 453.5433 72.8 l S
+n 0 54.6 m 453.5433 54.6 l S
+n 0 36.4 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 85.03937 0 m 85.03937 200.2 l S
+n 124.7244 0 m 124.7244 200.2 l S
+n 170.0787 0 m 170.0787 200.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 361.1661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F4 10.5 Tf 14 TL (Table 2-2 SKB parameters) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 321.7661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F2 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Parameter) Tj T* ET
+BT 1 0 0 1 91.03937 23.9 Tm (Default) Tj T* ET
+BT 1 0 0 1 147.7323 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (W) Tj T* ET
+BT 1 0 0 1 91.03937 5.7 Tm (32) Tj T* ET
+BT 1 0 0 1 147.7323 5.7 Tm (Data width in bits.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 85.03937 0 m 85.03937 36.4 l S
+n 141.7323 0 m 141.7323 36.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 295.7661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (3 Functional description) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 249.2661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.5 Tm /F3 10 Tf 13.5 TL (Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is) Tj T* (low, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the) Tj T* (order it was accepted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 216.2661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F3 10 Tf 13.5 TL (The m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.) Tj T* (s_ready is low when two beats are stored.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 169.7661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.5 Tm /F3 10 Tf 13.5 TL (A beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not) Tj T* (change s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are) Tj T* (stored.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 123.2661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.5 Tm /F3 10 Tf 13.5 TL (This paragraph is informative. It describes typical use of the block in a system and contains no requirement.) Tj T* (Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the) Tj T* (peripheral address space of the host processor.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 7.5 Tf
+9 TL
+ET
+0.501961 0.501961 0.501961 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(SKB\055Stream  \055  Architecture spec  \055  E\056 Dobre  \055  project confidential) Tj
+T*
+ET
+BT
+1 0 0 1 528.9977 28.34646 Tm
+(1\0571) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F2-0 7.5 Tf
+9 TL
+ET
+n
+56.69291 62.3622 m
+198.4252 62.3622 l
+S
+BT
+1 0 0 1 56.69291 51.02362 Tm
+(1\051 Rev 1\0561 \050ECO\05517\054 not yet approved\051 may allow s\137ready high when full if m\137ready is high in the same cycle\056) Tj
+T*
+ET
+BT
+1 0 0 1 56.69291 41.10236 Tm
+(2\051 W is fixed to 32 in the first tape\055out\073 other widths are not verified\056) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+5 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Author (Elena Dobre)
+/Title (skb architecture spec 1\0560)
+>>
+endobj
+xref
+0 13
+0000000011 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000123 00000 n 
+0000000399 00000 n 
+0000007651 00000 n 
+0000007758 00000 n 
+0000007865 00000 n 
+0000007977 00000 n 
+0000008086 00000 n 
+0000008195 00000 n 
+0000000000 00001 f 
+0000008315 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 12 0 R
+>>
+startxref
+8397
+%%EOF

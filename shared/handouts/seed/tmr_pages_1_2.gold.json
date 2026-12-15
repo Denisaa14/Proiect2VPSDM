@@ -1,0 +1,43 @@
+{
+ "file": "tmr_datasheet_rev0.9_draft.pdf",
+ "note": "pages 1-2 only, checked by Ioana",
+ "sections": [
+  {
+   "id": "rev",
+   "title": "Revision history",
+   "page": 1
+  },
+  {
+   "id": "1",
+   "title": "Overview",
+   "page": 2
+  },
+  {
+   "id": "2",
+   "title": "Interface",
+   "page": 2
+  },
+  {
+   "id": "3",
+   "title": "Functional description",
+   "page": 2
+  }
+ ],
+ "tables": [
+  {
+   "id": "T0-1",
+   "caption": "Revision history",
+   "pages": [
+    1
+   ],
+   "split_across_pages": false,
+   "header": [
+    "Rev",
+    "Date",
+    "Author",
+    "Change"
+   ],
+   "rows": 4
+  }
+ ]
+}

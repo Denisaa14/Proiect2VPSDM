@@ -1,0 +1,1245 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 3 0 R 11 0 R 13 0 R 15 0 R 17 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F1-0 6 0 R
+/F2 7 0 R
+/F2-0 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 6957
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 762.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (GPIO-Lite 16-bit general purpose I/O - Datasheet rev 0.4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 736.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (1 Overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 703.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F3 10 Tf 13.5 TL (GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed) Tj T* (through an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 630.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 57.5 Tm /F3 10 Tf 13.5 TL (This paragraph is informative. It describes typical use of the block in a system and contains no requirement.) Tj T* (Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the) Tj T* -0.044223 Tw (peripheral address space of the host processor. This paragraph is informative. It describes typical use of the block in a) Tj T* 0 Tw (system and contains no requirement. Integrators usually connect the interrupt output to a platform interrupt controller) Tj T* (and map the register block into the peripheral address space of the host processor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 604.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (2 Interface) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 571.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F3 10 Tf 13.5 TL (The block has an AXI4-Lite slave port \(8-bit address, 32-bit data, byte strobes\), a clock clk, an active-low) Tj T* (asynchronous reset rst_n and the hardware ports listed below.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 551.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Table 2-1 GPIO hardware ports) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 384.5661 cm
+q
+.909804 .909804 .909804 rg
+n 0 163.8 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 151.3 Tm (Port) Tj T* ET
+BT 1 0 0 1 102.378 151.3 Tm (Dir) Tj T* ET
+BT 1 0 0 1 136.3937 151.3 Tm (Width) Tj T* ET
+BT 1 0 0 1 176.0787 151.3 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 133.1 Tm (hw_data_in) Tj T* ET
+BT 1 0 0 1 102.378 133.1 Tm (in) Tj T* ET
+BT 1 0 0 1 136.3937 133.1 Tm (32) Tj T* ET
+BT 1 0 0 1 176.0787 133.1 Tm (New value for DATA_IN.) Tj T* ET
+BT 1 0 0 1 6 114.9 Tm (hw_data_in_we) Tj T* ET
+BT 1 0 0 1 102.378 114.9 Tm (in) Tj T* ET
+BT 1 0 0 1 136.3937 114.9 Tm (1) Tj T* ET
+BT 1 0 0 1 176.0787 114.9 Tm (Loads hw_data_in into DATA_IN.) Tj T* ET
+BT 1 0 0 1 6 96.7 Tm (reg_data_out) Tj T* ET
+BT 1 0 0 1 102.378 96.7 Tm (out) Tj T* ET
+BT 1 0 0 1 136.3937 96.7 Tm (32) Tj T* ET
+BT 1 0 0 1 176.0787 96.7 Tm (Current value of DATA_OUT.) Tj T* ET
+BT 1 0 0 1 6 78.5 Tm (reg_dir) Tj T* ET
+BT 1 0 0 1 102.378 78.5 Tm (out) Tj T* ET
+BT 1 0 0 1 136.3937 78.5 Tm (32) Tj T* ET
+BT 1 0 0 1 176.0787 78.5 Tm (Current value of DIR.) Tj T* ET
+BT 1 0 0 1 6 60.3 Tm (reg_rise_en) Tj T* ET
+BT 1 0 0 1 102.378 60.3 Tm (out) Tj T* ET
+BT 1 0 0 1 136.3937 60.3 Tm (32) Tj T* ET
+BT 1 0 0 1 176.0787 60.3 Tm (Current value of RISE_EN.) Tj T* ET
+BT 1 0 0 1 6 42.1 Tm (reg_fall_en) Tj T* ET
+BT 1 0 0 1 102.378 42.1 Tm (out) Tj T* ET
+BT 1 0 0 1 136.3937 42.1 Tm (32) Tj T* ET
+BT 1 0 0 1 176.0787 42.1 Tm (Current value of FALL_EN.) Tj T* ET
+BT 1 0 0 1 6 23.9 Tm (hw_set_irq_stat) Tj T* ET
+BT 1 0 0 1 102.378 23.9 Tm (in) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (32) Tj T* ET
+BT 1 0 0 1 176.0787 23.9 Tm (Sets IRQ_STAT bits \(one-cycle pulse\).) Tj T* ET
+BT 1 0 0 1 6 5.7 Tm (reg_debounce) Tj T* ET
+BT 1 0 0 1 102.378 5.7 Tm (out) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (32) Tj T* ET
+BT 1 0 0 1 176.0787 5.7 Tm (Current value of DEBOUNCE.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 163.8 m 453.5433 163.8 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 163.8 l S
+n 453.5433 0 m 453.5433 163.8 l S
+n 0 145.6 m 453.5433 145.6 l S
+n 0 127.4 m 453.5433 127.4 l S
+n 0 109.2 m 453.5433 109.2 l S
+n 0 91 m 453.5433 91 l S
+n 0 72.8 m 453.5433 72.8 l S
+n 0 54.6 m 453.5433 54.6 l S
+n 0 36.4 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 96.37795 0 m 96.37795 163.8 l S
+n 130.3937 0 m 130.3937 163.8 l S
+n 170.0787 0 m 170.0787 163.8 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 358.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (3 Functional description) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 325.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F3 10 Tf 13.5 TL (A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not) Tj T* (driven. DATA_IN.PINS shows the debounced value of every pin.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 279.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.5 Tm /F3 10 Tf 13.5 TL (Reading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin) Tj T* -0.062874 Tw (change is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS) Tj T* 0 Tw (is 1, a pin change is accepted in the next clock cycle.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 246.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F3 10 Tf 13.5 TL (A rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its) Tj T* (IRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 213.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F3 10 Tf 13.5 TL (Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered) Tj T* (with SLVERR. All registers hold their reset values while rst_n is low.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 166.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.5 Tm /F3 10 Tf 13.5 TL (This paragraph is informative. It describes typical use of the block in a system and contains no requirement.) Tj T* (Integrators usually connect the interrupt output to a platform interrupt controller and map the register block into the) Tj T* (peripheral address space of the host processor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 57.02362 cm
+BT /F4 10 Tf 12 TL ET
+BT 1 0 0 1 0 95.54252 Tm (Application note \(informative\)) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 0 79.54252 Tm (Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is) Tj T* ET
+BT 1 0 0 1 0 67.04252 Tm (stopped.) Tj T* ET
+BT 1 0 0 1 0 54.54252 Tm  T* ET
+BT 1 0 0 1 0 42.04252 Tm (After power-up, software usually reads back the configuration registers to detect a failed initialisation.) Tj T* ET
+BT 1 0 0 1 0 29.54252 Tm  T* ET
+BT 1 0 0 1 0 17.04252 Tm (Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with) Tj T* ET
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 290.9738 25.51181 Tm
+(\055 1 \055) Tj
+T*
+ET
+BT
+1 0 0 1 404.3827 813.5433 Tm
+(M\056 Ilie\054 GPIO\055Lite v0\0564 \050draft\051\054 May 2026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+5 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F1-0 6 0 R
+/F2 7 0 R
+/F2-0 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 4014
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 207.0236 cm
+BT /F4 10 Tf 12 TL ET
+BT 1 0 0 1 0 563.8425 Tm (Application note \(informative\)) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 0 547.8425 Tm (Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is) Tj T* ET
+BT 1 0 0 1 0 535.3425 Tm (stopped.) Tj T* ET
+BT 1 0 0 1 0 522.8425 Tm  T* ET
+BT 1 0 0 1 0 510.3425 Tm (After power-up, software usually reads back the configuration registers to detect a failed initialisation.) Tj T* ET
+BT 1 0 0 1 0 497.8425 Tm  T* ET
+BT 1 0 0 1 0 485.3425 Tm (Bus bridges that split 32-bit accesses into byte accesses are expected to keep the byte strobes consistent with) Tj T* ET
+BT 1 0 0 1 0 472.8425 Tm (the address.) Tj T* ET
+BT 1 0 0 1 0 460.3425 Tm  T* ET
+BT 1 0 0 1 0 447.8425 Tm (Debug tools can read every register at any time without side effects, because no register in this block clears on) Tj T* ET
+BT 1 0 0 1 0 435.3425 Tm (read.) Tj T* ET
+BT 1 0 0 1 0 422.8425 Tm  T* ET
+BT 1 0 0 1 0 410.3425 Tm (Interrupt service routines typically read IRQ_STAT once, handle every set bit and then clear exactly those bits) Tj T* ET
+BT 1 0 0 1 0 397.8425 Tm (by writing them back.) Tj T* ET
+BT 1 0 0 1 0 385.3425 Tm  T* ET
+BT 1 0 0 1 0 372.8425 Tm (When the block is integrated behind an interconnect with posted writes, a read-back of the last written register) Tj T* ET
+BT 1 0 0 1 0 360.3425 Tm (confirms that the write has completed.) Tj T* ET
+BT 1 0 0 1 0 347.8425 Tm  T* ET
+BT 1 0 0 1 0 335.3425 Tm (Simulation models of the block are cycle-accurate at the register interface; the timing of the hardware ports) Tj T* ET
+BT 1 0 0 1 0 322.8425 Tm (depends on the surrounding logic.) Tj T* ET
+BT 1 0 0 1 0 310.3425 Tm  T* ET
+BT 1 0 0 1 0 297.8425 Tm (Revision history and errata are published separately from this datasheet.) Tj T* ET
+BT 1 0 0 1 0 285.3425 Tm  T* ET
+Q
+q
+1 0 0 1 62.69291 181.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (4 Register map) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 161.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Table 4-1 GPIO register summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 67.02362 cm
+q
+.909804 .909804 .909804 rg
+n 0 91 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 78.5 Tm (Register) Tj T* ET
+BT 1 0 0 1 85.37008 78.5 Tm (Offset) Tj T* ET
+BT 1 0 0 1 130.7244 78.5 Tm (Access) Tj T* ET
+BT 1 0 0 1 176.0787 78.5 Tm (Reset) Tj T* ET
+BT 1 0 0 1 249.7795 78.5 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 60.3 Tm (DATA_IN) Tj T* ET
+BT 1 0 0 1 85.37008 60.3 Tm (0x00) Tj T* ET
+BT 1 0 0 1 130.7244 60.3 Tm (RO) Tj T* ET
+BT 1 0 0 1 176.0787 60.3 Tm (0x00000000) Tj T* ET
+BT 1 0 0 1 249.7795 60.3 Tm (Input data.) Tj T* ET
+BT 1 0 0 1 6 42.1 Tm (DATA_OUT) Tj T* ET
+BT 1 0 0 1 85.37008 42.1 Tm (0x04) Tj T* ET
+BT 1 0 0 1 130.7244 42.1 Tm (RW) Tj T* ET
+BT 1 0 0 1 176.0787 42.1 Tm (0x00000000) Tj T* ET
+BT 1 0 0 1 249.7795 42.1 Tm (Output data.) Tj T* ET
+BT 1 0 0 1 6 23.9 Tm (DIR) Tj T* ET
+BT 1 0 0 1 85.37008 23.9 Tm (0x08) Tj T* ET
+BT 1 0 0 1 130.7244 23.9 Tm (RW) Tj T* ET
+BT 1 0 0 1 176.0787 23.9 Tm (0x00000000) Tj T* ET
+BT 1 0 0 1 249.7795 23.9 Tm (Direction.) Tj T* ET
+BT 1 0 0 1 6 5.7 Tm (RISE_EN) Tj T* ET
+BT 1 0 0 1 85.37008 5.7 Tm (0x0C) Tj T* ET
+BT 1 0 0 1 130.7244 5.7 Tm (RW) Tj T* ET
+BT 1 0 0 1 176.0787 5.7 Tm (0x00000000) Tj T* ET
+BT 1 0 0 1 249.7795 5.7 Tm (Rising-edge interrupt enable.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 91 m 453.5433 91 l S
+n 0 0 m 0 91 l S
+n 453.5433 0 m 453.5433 91 l S
+n 0 0 m 453.5433 0 l S
+n 0 72.8 m 453.5433 72.8 l S
+n 0 54.6 m 453.5433 54.6 l S
+n 0 36.4 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 79.37008 0 m 79.37008 91 l S
+n 124.7244 0 m 124.7244 91 l S
+n 170.0787 0 m 170.0787 91 l S
+n 243.7795 0 m 243.7795 91 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 290.9738 25.51181 Tm
+(\055 2 \055) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F1-0 6 0 R
+/F2 7 0 R
+/F2-0 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 2107
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 70.86614 693.8661 cm
+q
+.909804 .909804 .909804 rg
+n 0 91 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 78.5 Tm (Register) Tj T* ET
+BT 1 0 0 1 85.37008 78.5 Tm (Offset) Tj T* ET
+BT 1 0 0 1 130.7244 78.5 Tm (Access) Tj T* ET
+BT 1 0 0 1 176.0787 78.5 Tm (Reset) Tj T* ET
+BT 1 0 0 1 249.7795 78.5 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 60.3 Tm (FALL_EN) Tj T* ET
+BT 1 0 0 1 85.37008 60.3 Tm (0x10) Tj T* ET
+BT 1 0 0 1 130.7244 60.3 Tm (RW) Tj T* ET
+BT 1 0 0 1 176.0787 60.3 Tm (0x00000000) Tj T* ET
+BT 1 0 0 1 249.7795 60.3 Tm (Falling-edge interrupt enable.) Tj T* ET
+BT 1 0 0 1 6 42.1 Tm (IRQ_STAT) Tj T* ET
+BT 1 0 0 1 85.37008 42.1 Tm (0x14) Tj T* ET
+BT 1 0 0 1 130.7244 42.1 Tm (W1C) Tj T* ET
+BT 1 0 0 1 176.0787 42.1 Tm (0x00000000) Tj T* ET
+BT 1 0 0 1 249.7795 42.1 Tm (Interrupt status.) Tj T* ET
+BT 1 0 0 1 6 23.9 Tm (DEBOUNCE) Tj T* ET
+BT 1 0 0 1 85.37008 23.9 Tm (0x18) Tj T* ET
+BT 1 0 0 1 130.7244 23.9 Tm (RW) Tj T* ET
+BT 1 0 0 1 176.0787 23.9 Tm (0x00000010) Tj T* ET
+BT 1 0 0 1 249.7795 23.9 Tm (Debounce control.) Tj T* ET
+BT 1 0 0 1 6 5.7 Tm (ID) Tj T* ET
+BT 1 0 0 1 85.37008 5.7 Tm (0x1C) Tj T* ET
+BT 1 0 0 1 130.7244 5.7 Tm (RO) Tj T* ET
+BT 1 0 0 1 176.0787 5.7 Tm (0x4750494F) Tj T* ET
+BT 1 0 0 1 249.7795 5.7 Tm (Identifier.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 91 m 453.5433 91 l S
+n 0 72.8 m 0 91 l S
+n 0 0 m 0 72.8 l S
+n 453.5433 72.8 m 453.5433 91 l S
+n 453.5433 0 m 453.5433 72.8 l S
+n 0 0 m 453.5433 0 l S
+n 0 72.8 m 453.5433 72.8 l S
+n 79.37008 72.8 m 79.37008 91 l S
+n 124.7244 72.8 m 124.7244 91 l S
+n 170.0787 72.8 m 170.0787 91 l S
+n 243.7795 72.8 m 243.7795 91 l S
+n 0 54.6 m 453.5433 54.6 l S
+n 0 36.4 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 79.37008 0 m 79.37008 72.8 l S
+n 124.7244 0 m 124.7244 72.8 l S
+n 170.0787 0 m 170.0787 72.8 l S
+n 243.7795 0 m 243.7795 72.8 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 290.9738 25.51181 Tm
+(\055 3 \055) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F1-0 6 0 R
+/F2 7 0 R
+/F2-0 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 9767
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 766.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 12 Tf 18 TL (5 Register descriptions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 746.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.1 DATA_IN \(offset 0x00\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 727.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Input data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 690.9661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (15:0) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (PINS) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (RO) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (Sampled pin values.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 36.4 l S
+n 130.3937 0 m 130.3937 36.4 l S
+n 175.748 0 m 175.748 36.4 l S
+n 238.1102 0 m 238.1102 36.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 670.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.2 DATA_OUT \(offset 0x04\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 651.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Output data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 615.0661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (15:0) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (PINS) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (RW) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (Values driven on output pins.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 36.4 l S
+n 130.3937 0 m 130.3937 36.4 l S
+n 175.748 0 m 175.748 36.4 l S
+n 238.1102 0 m 238.1102 36.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 595.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.3 DIR \(offset 0x08\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 575.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Direction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 539.1661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (15:0) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (OE) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (RW) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (1 = pin is an output.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 36.4 l S
+n 130.3937 0 m 130.3937 36.4 l S
+n 175.748 0 m 175.748 36.4 l S
+n 238.1102 0 m 238.1102 36.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 519.1661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.4 RISE_EN \(offset 0x0C\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 499.6661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Rising-edge interrupt enable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 463.2661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (15:0) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (PINS) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (RW) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (Interrupt on rising edge per pin.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 36.4 l S
+n 130.3937 0 m 130.3937 36.4 l S
+n 175.748 0 m 175.748 36.4 l S
+n 238.1102 0 m 238.1102 36.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 443.2661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.5 FALL_EN \(offset 0x10\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 423.7661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Falling-edge interrupt enable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 387.3661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (15:0) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (PINS) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (RW) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (Interrupt on falling edge per pin.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 36.4 l S
+n 130.3937 0 m 130.3937 36.4 l S
+n 175.748 0 m 175.748 36.4 l S
+n 238.1102 0 m 238.1102 36.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 367.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.6 IRQ_STAT \(offset 0x14\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 347.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Interrupt status.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 311.4661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (15:0) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (PINS) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (W1C) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (Edge seen per pin, write 1 to clear.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 36.4 l S
+n 130.3937 0 m 130.3937 36.4 l S
+n 175.748 0 m 175.748 36.4 l S
+n 238.1102 0 m 238.1102 36.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 291.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.7 DEBOUNCE \(offset 0x18\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 271.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Debounce control.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 217.3661 cm
+q
+.909804 .909804 .909804 rg
+n 0 54.6 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 42.1 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 42.1 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 42.1 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 42.1 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 42.1 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (11:0) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (CYCLES) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (RW) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (0x10) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Debounce length in clock cycles.) Tj T* ET
+BT 1 0 0 1 6 5.7 Tm (12) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (BYPASS) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (RW) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (Disables debouncing.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 54.6 m 453.5433 54.6 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 54.6 l S
+n 453.5433 0 m 453.5433 54.6 l S
+n 0 36.4 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 54.6 l S
+n 130.3937 0 m 130.3937 54.6 l S
+n 175.748 0 m 175.748 54.6 l S
+n 238.1102 0 m 238.1102 54.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 197.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (5.8 ID \(offset 0x1C\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 177.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F3 10 Tf 13.5 TL (Identifier.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 141.4661 cm
+q
+.909804 .909804 .909804 rg
+n 0 36.4 453.5433 -18.2 re f*
+0 0 0 rg
+BT /F4 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 23.9 Tm (Bits) Tj T* ET
+BT 1 0 0 1 51.35433 23.9 Tm (Field) Tj T* ET
+BT 1 0 0 1 136.3937 23.9 Tm (Access) Tj T* ET
+BT 1 0 0 1 181.748 23.9 Tm (Reset) Tj T* ET
+BT 1 0 0 1 244.1102 23.9 Tm (Description) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 5.7 Tm (31:0) Tj T* ET
+BT 1 0 0 1 51.35433 5.7 Tm (VALUE) Tj T* ET
+BT 1 0 0 1 136.3937 5.7 Tm (RO) Tj T* ET
+BT 1 0 0 1 181.748 5.7 Tm (0x4750494F) Tj T* ET
+BT 1 0 0 1 244.1102 5.7 Tm (Block identifier 'GPIO'.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 36.4 m 453.5433 36.4 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 36.4 l S
+n 453.5433 0 m 453.5433 36.4 l S
+n 0 18.2 m 453.5433 18.2 l S
+n 45.35433 0 m 45.35433 36.4 l S
+n 130.3937 0 m 130.3937 36.4 l S
+n 175.748 0 m 175.748 36.4 l S
+n 238.1102 0 m 238.1102 36.4 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 290.9738 25.51181 Tm
+(\055 4 \055) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 19 0 R
+/F1-0 6 0 R
+/F2 20 0 R
+/F2-0 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 4060
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 1 -1 0 595.2756 0 cm
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 51.02362 544.252 Tm (Appendix A - register / field overview for the driver team \(landscape\)) Tj T* ET
+q
+1 0 0 1 51.02362 359.5748 cm
+q
+0 0 0 rg
+BT /F2 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 150.5 Tm (Register) Tj T* ET
+BT 1 0 0 1 85.37008 150.5 Tm (Offset) Tj T* ET
+BT 1 0 0 1 130.7244 150.5 Tm (Field) Tj T* ET
+BT 1 0 0 1 204.4252 150.5 Tm (Bits) Tj T* ET
+BT 1 0 0 1 249.7795 150.5 Tm (Access) Tj T* ET
+BT 1 0 0 1 295.1339 150.5 Tm (Reset) Tj T* ET
+BT 1 0 0 1 357.4961 150.5 Tm (SW notes) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 6 134.3 Tm (DATA_IN) Tj T* ET
+BT 1 0 0 1 85.37008 134.3 Tm (0x00) Tj T* ET
+BT 1 0 0 1 130.7244 134.3 Tm (PINS) Tj T* ET
+BT 1 0 0 1 204.4252 134.3 Tm (15:0) Tj T* ET
+BT 1 0 0 1 249.7795 134.3 Tm (RO) Tj T* ET
+BT 1 0 0 1 295.1339 134.3 Tm (0x0) Tj T* ET
+BT 1 0 0 1 357.4961 134.3 Tm  T* ET
+BT 1 0 0 1 6 118.1 Tm (DATA_OUT) Tj T* ET
+BT 1 0 0 1 85.37008 118.1 Tm (0x04) Tj T* ET
+BT 1 0 0 1 130.7244 118.1 Tm (PINS) Tj T* ET
+BT 1 0 0 1 204.4252 118.1 Tm (15:0) Tj T* ET
+BT 1 0 0 1 249.7795 118.1 Tm (RW) Tj T* ET
+BT 1 0 0 1 295.1339 118.1 Tm (0x0) Tj T* ET
+BT 1 0 0 1 357.4961 118.1 Tm  T* ET
+BT 1 0 0 1 6 101.9 Tm (DIR) Tj T* ET
+BT 1 0 0 1 85.37008 101.9 Tm (0x08) Tj T* ET
+BT 1 0 0 1 130.7244 101.9 Tm (OE) Tj T* ET
+BT 1 0 0 1 204.4252 101.9 Tm (15:0) Tj T* ET
+BT 1 0 0 1 249.7795 101.9 Tm (RW) Tj T* ET
+BT 1 0 0 1 295.1339 101.9 Tm (0x0) Tj T* ET
+BT 1 0 0 1 357.4961 101.9 Tm  T* ET
+BT 1 0 0 1 6 85.7 Tm (RISE_EN) Tj T* ET
+BT 1 0 0 1 85.37008 85.7 Tm (0x0C) Tj T* ET
+BT 1 0 0 1 130.7244 85.7 Tm (PINS) Tj T* ET
+BT 1 0 0 1 204.4252 85.7 Tm (15:0) Tj T* ET
+BT 1 0 0 1 249.7795 85.7 Tm (RW) Tj T* ET
+BT 1 0 0 1 295.1339 85.7 Tm (0x0) Tj T* ET
+BT 1 0 0 1 357.4961 85.7 Tm  T* ET
+BT 1 0 0 1 6 69.5 Tm (FALL_EN) Tj T* ET
+BT 1 0 0 1 85.37008 69.5 Tm (0x10) Tj T* ET
+BT 1 0 0 1 130.7244 69.5 Tm (PINS) Tj T* ET
+BT 1 0 0 1 204.4252 69.5 Tm (15:0) Tj T* ET
+BT 1 0 0 1 249.7795 69.5 Tm (RW) Tj T* ET
+BT 1 0 0 1 295.1339 69.5 Tm (0x0) Tj T* ET
+BT 1 0 0 1 357.4961 69.5 Tm  T* ET
+BT 1 0 0 1 6 53.3 Tm (IRQ_STAT) Tj T* ET
+BT 1 0 0 1 85.37008 53.3 Tm (0x14) Tj T* ET
+BT 1 0 0 1 130.7244 53.3 Tm (PINS) Tj T* ET
+BT 1 0 0 1 204.4252 53.3 Tm (15:0) Tj T* ET
+BT 1 0 0 1 249.7795 53.3 Tm (W1C) Tj T* ET
+BT 1 0 0 1 295.1339 53.3 Tm (0x0) Tj T* ET
+BT 1 0 0 1 357.4961 53.3 Tm (W1C! driver must not RMW) Tj T* ET
+BT 1 0 0 1 6 29 Tm (DEBOUNCE) Tj T* ET
+BT 1 0 0 1 85.37008 29 Tm (0x18) Tj T* ET
+BT 1 0 0 1 130.7244 37.1 Tm (CYCLES) Tj T* ET
+BT 1 0 0 1 204.4252 37.1 Tm (11:0) Tj T* ET
+BT 1 0 0 1 249.7795 37.1 Tm (RW) Tj T* ET
+BT 1 0 0 1 295.1339 37.1 Tm (0x10) Tj T* ET
+BT 1 0 0 1 357.4961 37.1 Tm (board team: default 0x20 \(32 cycles\) from v0.5) Tj T* ET
+BT 1 0 0 1 130.7244 20.9 Tm (BYPASS) Tj T* ET
+BT 1 0 0 1 204.4252 20.9 Tm (12) Tj T* ET
+BT 1 0 0 1 249.7795 20.9 Tm (RW) Tj T* ET
+BT 1 0 0 1 295.1339 20.9 Tm (0x0) Tj T* ET
+BT 1 0 0 1 357.4961 20.9 Tm  T* ET
+BT 1 0 0 1 6 4.7 Tm (ID) Tj T* ET
+BT 1 0 0 1 85.37008 4.7 Tm (0x1C) Tj T* ET
+BT 1 0 0 1 130.7244 4.7 Tm (VALUE) Tj T* ET
+BT 1 0 0 1 204.4252 4.7 Tm (31:0) Tj T* ET
+BT 1 0 0 1 249.7795 4.7 Tm (RO) Tj T* ET
+BT 1 0 0 1 295.1339 4.7 Tm (0x4750494F) Tj T* ET
+BT 1 0 0 1 357.4961 4.7 Tm (ASCII 'GPIO') Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 162 m 691.6535 162 l S
+n 0 0 m 691.6535 0 l S
+n 0 0 m 0 162 l S
+n 691.6535 0 m 691.6535 162 l S
+n 0 145.8 m 691.6535 145.8 l S
+n 0 129.6 m 691.6535 129.6 l S
+n 0 113.4 m 691.6535 113.4 l S
+n 0 97.2 m 691.6535 97.2 l S
+n 0 81 m 691.6535 81 l S
+n 0 64.8 m 691.6535 64.8 l S
+n 0 48.6 m 691.6535 48.6 l S
+n 124.7244 32.4 m 691.6535 32.4 l S
+n 0 16.2 m 691.6535 16.2 l S
+n 79.37008 0 m 79.37008 162 l S
+n 124.7244 0 m 124.7244 162 l S
+n 198.4252 0 m 198.4252 162 l S
+n 243.7795 0 m 243.7795 162 l S
+n 289.1339 0 m 289.1339 162 l S
+n 351.4961 0 m 351.4961 162 l S
+Q
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 290.9738 25.51181 Tm
+(\055 5 \055) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/Author (Mihai Ilie)
+/Title (gpio datasheet v0\0564)
+>>
+endobj
+xref
+0 23
+0000000021 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000151 00000 n 
+0000000427 00000 n 
+0000007436 00000 n 
+0000007543 00000 n 
+0000007650 00000 n 
+0000007758 00000 n 
+0000007868 00000 n 
+0000007977 00000 n 
+0000008090 00000 n 
+0000008368 00000 n 
+0000012435 00000 n 
+0000012713 00000 n 
+0000014873 00000 n 
+0000015151 00000 n 
+0000024971 00000 n 
+0000025230 00000 n 
+0000029343 00000 n 
+0000029451 00000 n 
+0000000000 00001 f 
+0000029564 00000 n 
+trailer
+<<
+/Size 23
+/Root 1 0 R
+/Info 22 0 R
+>>
+startxref
+29639
+%%EOF
