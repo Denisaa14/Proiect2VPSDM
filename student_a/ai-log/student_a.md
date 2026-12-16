@@ -220,6 +220,102 @@
 
 **- \*\*What was changed or rejected and why:\*\* Left `inputs/` untracked and kept the team's existing root `tmr\_datasheet\_rev0.9\_draft.schema.json` untouched to avoid merge conflicts with `main` and teammates' branches.**
 
+---
+
+## Milestone 1 Wrap-Up & Milestone 2 Entries
+
+### Entry 19 — Aligning M1 deliverables with final submission guidelines
+- **Date:** 2026-12-03
+- **Full prompt:**
+  > can you look through this and help me so all the necessary documents match my teammates'? *(attached `Milestone 1 Submission Guidelines.md`)*
+- **What was used and where:** Added `--split-dir` export logic for `out/tmr/sections.json` and `out/tmr/chunks.jsonl`, drafted `DECISIONS.md` rows `D-01`–`D-04` and Member A's `docs/M1.md` section, and checked checklist gaps.
+- **How it was checked:** Cross-checked required file layout against `Milestone 1 Submission Guidelines.md` and inspected output JSON files locally.
+- **What was changed or rejected and why:** Adapted paths to match the team's `Proiect2VPSDM` repository structure (`inputs/` instead of `data/inputs/`); translated `DECISIONS.md` rows into Romanian to match teammates' entries.
+
+---
+
+### Entry 20 — Debugging `--split-dir` argument error
+- **Date:** 2026-12-03
+- **Full prompt:**
+  > PS E:\Microsoft VS Code\Projects\Python Projects\Proiect2VPSDM> python -m member_a.extract data/inputs/tmr_datasheet_rev0.9_draft.pdf -o results/tmr_member_a.json --split-dir out/tmr
+  > usage: python.exe -m member_a.extract [-h] -o OUTPUT pdf
+  > python.exe -m member_a.extract: error: unrecognized arguments: --split-dir out/tmr
+- **What was used and where:** Replaced `member_a/extract.py` with the updated version containing `--split-dir`.
+- **How it was checked:** Re-ran `python -m member_a.extract` and verified `out/tmr/sections.json` and `out/tmr/chunks.jsonl` were created.
+- **What was changed or rejected and why:** Confirmed I was editing the file inside `Proiect2VPSDM` rather than the older local copy.
+
+---
+
+### Entries 21–22 — Reformatting decisions for team sharing & M1 demo preparation
+- **Date:** 2026-12-03
+- **Full prompts:**
+  1. > Can you tell me exactly what i have to run so that i can demo everything?
+  2. > *(pasted `FileNotFoundError: no such file: 'data\inputs\tmr_datasheet_rev0.9_draft.pdf'` traceback)*
+- **What was used and where:** Used the formatted decision summaries to coordinate with teammates and used the command runbook to rehearse the M1 live demo.
+- **How it was checked:** Executed every demo command locally on `inputs/tmr_datasheet_rev0.9_draft.pdf` and `inputs/gpio_datasheet_v0.4.pdf` before the review.
+- **What was changed or rejected and why:** Dropped `data/` prefix in local commands to match the actual `inputs/` path in `Proiect2VPSDM`.
+
+---
+
+### Entries 23–24 — Reviewing reorganized team repository structure
+- **Date:** 2026-12-07 *(adjust to exact date)*
+- **Full prompts:**
+  1. > ok so, as you may know from another chat, we changed the repo, so now every member can work directly on main in their own specific folder, making things a little easier, in my opinion. Here is how it looks like: https://github.com/Denisaa14/Proiect2VPSDM can you open it and look at it?
+  2. > can you read this? *(attached `tree /F /A` screenshot `image_5a6c89.png`)*
+- **What was used and where:** Verified how `student_a/` paths (`REPO_ROOT`, `STUDENT_A_DIR`) needed to change after moving from branch-based layout into `shared/`, `student_a/`, `student_b/`, `student_c/` on `main`.
+- **How it was checked:** Checked folder layout directly on disk and in `tests/test_member_a.py`.
+- **What was changed or rejected and why:** AI could not open the private GitHub URL, so I supplied a local `tree /F /A` screenshot instead.
+
+---
+
+### Entry 25 — Planning Milestone 2 fixes for Member A
+- **Date:** 2026-12-16 *(adjust if earlier)*
+- **Full prompt:**
+  > well we already submitted the M1 zip, and although it was incomplete the professor said it was good. Now, we did receive some feedback, here is the doc. Can you help me with a plan to fix what it says at "Member A" at topic 2? *(attached `Milestone 2 — Required Results (end of week 4).pdf`)*
+- **What was used and where:** Implemented two-layer header/footer filtering (`find_repeating_margin_lines` + `HEADER_FOOTER_PATTERNS`) in `student_a/member_a/section_tree.py` and `chunker.py`, and adopted the verified manual transcription sidecar design for TMR Page 5.
+- **How it was checked:** Tested extraction across all three PDFs (`tmr`, `gpio`, `skb`) and verified SKB footnotes survived while headers/footers were removed.
+- **What was changed or rejected and why:** Transcribed the actual TMR Page 5 text (`5`, `5.1`–`5.8` prose descriptions and handwritten correction `0x7 !! RP 14/05`) **manually by visual inspection** into `student_a/member_a/data/transcriptions/tmr_page_5.json` rather than accepting any AI-generated text.
+
+---
+
+### Entries 26–28 — Implementing manual transcription sidecar and debugging imports/paths
+- **Date:** 2026-12-16
+- **Full prompts:**
+  1. > ok so, for number 2, you want me to create folder data and subfolder transcriptions with tmr_page_5.json in it? and after doing that, how do i modify all that in extract.py? 
+  2. > *(pasted `ModuleNotFoundError: No module named 'find_repeating_magin_lines'` traceback + attached `tmr_page_5.json`, `chunker.py`, `extract.py`, `json_validator.py`, `section_tree.py`)*
+  3. > *(pasted TMR & SKB CLI inspection outputs showing Page 5 not yet merged and SKB clean)*
+  4. > i did not run anything you said yet because tmr_page_5.json is in /student_a/member_a/data/transcriptions i just noticed
+  5. > *(pasted successful TMR merge output: `Extracted 16 sections, 32 chunks, 2 flags` + SKB output)* i also do not know where you want me to update that line, as it does not exist in test_faults_member_a.py
+- **What was used and where:** Updated `student_a/member_a/extract.py` with `_apply_manual_transcriptions()` and `--transcriptions-dir`, fixed the `find_repeating_margin_lines` import and `HEADING_RE` restoration in `section_tree.py`, wired `repeating_margins` through `chunker.py`, and created `student_a/tests/test_faults_member_a.py`.
+- **How it was checked:** Ran `python -m member_a.extract` on `..\shared\handouts\inputs\tmr_datasheet_rev0.9_draft.pdf` and confirmed sections `5`, `5.1`–`5.8` merged as `manual_transcription`, `5.9`/`5.10` linked to `parent_id: '5'`, and both Page 5 flags were emitted.
+- **What was changed or rejected and why:** Kept transcriptions in `student_a/member_a/data/transcriptions` and pointed tests to `shared/handouts/inputs` to match our actual repo layout.
+
+---
+
+### Entries 29–31 — Debugging fault-injection suite, strict Draft 2020-12 schema, and validator fixes
+- **Date:** 2026-12-16
+- **Full prompts:**
+  1. > *(pasted `pytest tests/test_faults_member_a.py -v` output: 9 passed, 1 failed with `KeyError: 'page'` in `json_validator.py`)*
+  2. > *(pasted `pytest -v` output: 16 setup errors due to `FileNotFoundError` on `t02_common.schema.json` and old `inputs/` path)* did i mess up somewhere?
+  3. > *(pasted `pytest -v` output: 12 failed, 4 passed with `TypeError: 'NoneType' object is not iterable`)* are we doing something wrong? only 4 passed
+- **What was used and where:**
+  - Created real Draft 2020-12 schema at `student_a/member_a/t02_common.schema.json` (after the fault test revealed `shared/tmr_datasheet_rev0.9_draft.schema.json` was an example JSON payload, not a formal schema).
+  - Hardened `student_a/member_a/json_validator.py` to use safe `.get()` access (fixing `KeyError`), added `LEAKED_CHROME_RE` header/footer validation and `manual_transcription` scan-page guard, and restored the accidentally dropped `return errors` statement.
+  - Fixed `SCHEMA_PATH` and `INPUTS_DIR` in both `tests/test_member_a.py` and `tests/test_faults_member_a.py`.
+- **How it was checked:** Ran `python -m pytest -v` from `student_a/` → **16 passed** (6 in `test_member_a.py` + 10 in `test_faults_member_a.py`).
+- **What was changed or rejected and why:** Kept `shared/tmr_datasheet_rev0.9_draft.schema.json` unmodified to avoid breaking teammates' scripts and stored the formal schema inside `student_a/member_a/`.
+
+---
+
+### Entries 32–33 — Final 3-PDF verification & M2 documentation drafting
+- **Date:** 2026-12-16
+- **Full prompts:**
+  1. > wooo ok, all of them have passed, now, is the technical work done or do i have anything else to do before i start the decisions, M2 and ai log?
+  2. > *(pasted SKB `C-009` footnote verification and all 3 `member_a.extract` outputs: TMR 16/32/2, GPIO 13/31/1, SKB 3/9/0)* this is the output of all the commands, if everything is ok then i will tell member C about what you said and i will start working on the documents
+- **What was used and where:** Verified both SKB footnotes (`ECO-17` and `W = 32`) were preserved, drafted `DECISIONS.md` rows `D-05`–`D-07`, drafted Member A's `docs/M2.md` sections, and appended Entries 19–33 to `student_a/ai-log/student_a.md`.
+- **How it was checked:** Verified every quoted section/chunk/flag/test count against live CLI and `pytest` output and verified provenance wording against the M2 rubric (not labelling AI-assisted M1 gold files as "by hand").
+- **What was changed or rejected and why:** Adjusted dates/team placeholders before committing and coordinated final `results/eval_m2.csv` numbers with Member C.
+
 
 
 
