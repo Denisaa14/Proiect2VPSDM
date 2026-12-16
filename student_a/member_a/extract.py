@@ -150,7 +150,7 @@ def extract_pdf(pdf_path: Path, transcriptions_dir: Path | None = None) -> dict[
     _apply_manual_transcriptions(
         pdf_path.name, sections, chunks, flags, conflicts, transcriptions_dir
     )
-    finalize_section_end_pages(sections, chunks)
+    finalize_section_end_pages(sections, chunks, table_bboxes_by_page, flags)
 
     # Ensure parent end_page still covers children after finalize_section_end_pages
     by_id = {s["id"]: s for s in sections}

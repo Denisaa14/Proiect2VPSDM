@@ -212,14 +212,43 @@ def extract_sections(
 def finalize_section_end_pages(
     sections: list[dict[str, Any]],
     chunks: list[dict[str, Any]],
+    table_bboxes_by_page: dict[int, list[list[float]]] | None = None,
+    flags: list[dict[str, Any]] | None = None,
 ) -> None:
-    """Update each section's end_page from its chunks and nested child sections."""
+    """Update each section's end_page from its chunks, tables, and nested child sections."""
     max_page_by_sec: dict[str, int] = {s["id"]: s["page"] for s in sections}
 
     for chunk in chunks:
         sec = chunk["section"]
         if sec in max_page_by_sec:
             max_page_by_sec[sec] = max(max_page_by_sec[sec], chunk["page"])
+
+    if table_bboxes_by_page:
+        special_pages = {
+            f["page"]
+            for f in (flags or [])
+            if f.get("type") in {"scan", "rotated_table"}
+        }
+        for page_num, table_bboxes in sorted(table_bboxes_by_page.items()):
+            if not table_bboxes or page_num in special_pages:
+                continue
+            for tb in table_bboxes:
+                same_page_above = [
+                    s
+                    for s in sections
+                    if s["page"] == page_num
+                    and s.get("bbox") is not None
+                    and s["bbox"][1] < tb[1]
+                ]
+                if same_page_above:
+                    owner = max(same_page_above, key=lambda s: s["bbox"][1])["id"]
+                else:
+                    prev_sections = [s for s in sections if s["page"] < page_num]
+                    if not prev_sections:
+                        continue
+                    owner = prev_sections[-1]["id"]
+                if owner in max_page_by_sec:
+                    max_page_by_sec[owner] = max(max_page_by_sec[owner], page_num)
 
     # Propagate child end_pages upward to parents (deepest levels first)
     for sec in sorted(sections, key=lambda s: s["level"], reverse=True):

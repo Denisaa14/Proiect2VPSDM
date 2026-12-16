@@ -108,3 +108,12 @@ def test_tmr_extracts_rev_section_and_scan_flag(schema: dict, tmp_path: Path) ->
     by_id = {s["id"]: s for s in data["sections"]}
     assert "rev" in by_id and by_id["rev"]["page"] == 1
     assert any(f["page"] == 5 and f["type"] == "scan" for f in data["flags"])
+
+def test_split_table_pages_extend_section_end_page(gpio_extracted: tuple[dict, Path]) -> None:
+    gpio_data, _ = gpio_extracted
+    gpio_sec4 = next(s for s in gpio_data["sections"] if s["id"] == "4")
+    assert (gpio_sec4["page"], gpio_sec4["end_page"]) == (2, 3)
+
+    tmr_data = extract_pdf(INPUTS_DIR / "tmr_datasheet_rev0.9_draft.pdf")
+    tmr_sec4 = next(s for s in tmr_data["sections"] if s["id"] == "4")
+    assert (tmr_sec4["page"], tmr_sec4["end_page"]) == (3, 4)
