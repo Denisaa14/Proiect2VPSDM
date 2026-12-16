@@ -708,3 +708,124 @@ Am revenit ulterior la configurația implicită și am verificat reproductibilit
 Estimatorul bazat pe octeți UTF-8 nu reprezintă o numărătoare exactă a tokenilor unui model concret și nici o limită superioară demonstrată pentru orice tokenizer.
 
 Bugetul adoptat reprezintă o decizie experimentală pentru M2. Nu am măsurat consumul real de RAM al unui model LLM, astfel încât rezultatele nu demonstrează automat posibilitatea rulării acestuia pe un sistem cu 8 GB RAM.
+
+### M2-09 — Centralizarea rezultatelor și finalizarea livrabilelor Studentului C
+PROMPT:
+Am finalizat implementarea și verificarea evaluatorilor pentru M2. Proiectul actual are 90 de teste Student C trecute, iar rezultatele au fost generate local și verificate din perspectiva reproductibilității.
+
+Atașez versiunea actualizată a proiectului.
+
+În această etapă doresc să finalizez strict livrabilele Studentului C, în conformitate cu documentul general al proiectelor și cu cerințele Milestone 2 — Required Results.
+
+Te rog să respecți următoarele cerințe:
+
+1. Analizează cerințele profesoarei și conținutul efectiv al repository-ului. Realizează o listă de verificare cu cerințele îndeplinite, parțial îndeplinite și neîndeplinite, indicând fișierele care justifică fiecare concluzie.
+
+2. Analizează rapoartele JSON existente:
+   - m2_check_text_score.json;
+   - table_scores.json;
+   - citation_scores.json;
+   - chunking_scores.json;
+   - context_budget.json;
+   - context_budget_512.json.
+
+   Verifică numele și structura efectivă a fișierelor înainte de implementare.
+
+3. Propune un script separat, de exemplu `student_c/src/eval_compare.py`, care citește rezultatele evaluatorilor și generează automat `student_c/results/eval_m2.csv`.
+
+   CSV-ul trebuie să conțină câte un rând pentru fiecare document, componentă, metodă și metrică, cu câmpuri care identifică numărătorul, numitorul, valoarea, unitatea și fișierul sursă.
+
+   Nu introduce manual în cod scoruri experimentale. Nu combina metrici incompatibile și nu confunda rezultatele Studentului A sau B cu rezultatele algoritmilor Studentului C.
+
+4. Dacă anumite comparații solicitate de profesoară nu sunt complet acoperite, semnalează explicit acest lucru. Explică în special diferența dintre validarea textuală și validarea citărilor complete, precum și faptul că evaluarea tabelelor B nu reprezintă o măsurare directă a influenței algoritmului C asupra acurateței celulelor.
+
+5. Analizează cele 90 de teste existente și identifică testele de fault injection care demonstrează funcționarea verificărilor. Propune organizarea acestora conform cerinței `tests/test_faults*`, fără duplicarea artificială a testelor sau creșterea nejustificată a numărului acestora. Adaugă teste numai dacă există cazuri relevante neacoperite.
+
+6. Propune cel puțin două decizii noi pentru DECISIONS.md, justificate prin fișiere concrete, comenzi și rezultate efectiv obținute.
+
+7. Redactează contribuția Studentului C pentru docs/M2.md, incluzând responsabilitățile, punctele M1 remediate, implementările M2, rezultatele, verificările manuale, testele și limitările.
+
+8. Redactează draftul innovation note de maximum o pagină: ideea algoritmică, baseline, metodologia, rezultate măsurate, avantajele observate, limitările și modificările propuse pentru milestone-ul final.
+
+9. Propune un script local pentru rularea tuturor evaluatorilor Studentului C, fără acces la internet. Precizează ordinea comenzilor și dependențele față de fișierele generate de colegi. Nu modifica scripturile comune ale echipei înainte de a coordona integrarea.
+
+   Păstrează rezultatele istorice M1 și evită suprascrierea lor cu rezultate M2.
+
+10. Verifică dacă rezultatele experimentului alternativ de context sunt regenerabile, nu doar copiate dintr-o rulare anterioară.
+
+11. Analizează jurnalul AI existent pentru completitudine. Nu inventa prompturi, versiuni de modele sau verificări umane care nu au avut loc. Setul gold propus cu ajutorul AI nu trebuie prezentat ca fiind etichetat integral manual.
+
+12. Rulează scriptul și testele propuse dacă mediul disponibil permite. Raportează exclusiv rezultate efectiv obținute. Separă limitele bugetului estimat de context de absența unei măsurători reale a consumului de RAM.
+
+Nu modifica algoritmii validați anterior și nu prelua responsabilitățile colegilor. Orice modificare necesară în directoarele comune trebuie prezentată separat, pentru coordonarea cu echipa.
+
+Furnizează fișierele complete, destinația fiecărui fișier, comenzile necesare verificării locale și lista finală a lucrurilor care mai trebuie realizate de echipă înainte de predare.
+
+
+### M2-09 — Centralizarea rezultatelor și finalizarea livrabilelor Studentului C
+PROMPT:
+Am finalizat implementarea și verificarea evaluatorilor pentru M2. Proiectul actual are 90 de teste Student C trecute, iar rezultatele au fost generate local și verificate din perspectiva reproductibilității.
+
+Atașez versiunea actualizată a proiectului.
+
+În această etapă doresc să finalizez strict livrabilele Studentului C, în conformitate cu documentul general al proiectelor și cu cerințele Milestone 2 — Required Results.
+
+Te rog să respecți următoarele cerințe:
+
+1. Analizează cerințele profesoarei și conținutul efectiv al repository-ului. Realizează o listă de verificare cu cerințele îndeplinite, parțial îndeplinite și neîndeplinite, indicând fișierele care justifică fiecare concluzie.
+
+2. Analizează rapoartele JSON existente:
+   - m2_check_text_score.json;
+   - table_scores.json;
+   - citation_scores.json;
+   - chunking_scores.json;
+   - context_budget.json;
+   - context_budget_512.json.
+
+   Verifică numele și structura efectivă a fișierelor înainte de implementare.
+
+3. Propune un script separat, de exemplu `student_c/src/eval_compare.py`, care citește rezultatele evaluatorilor și generează automat `student_c/results/eval_m2.csv`.
+
+   CSV-ul trebuie să conțină câte un rând pentru fiecare document, componentă, metodă și metrică, cu câmpuri care identifică numărătorul, numitorul, valoarea, unitatea și fișierul sursă.
+
+   Nu introduce manual în cod scoruri experimentale. Nu combina metrici incompatibile și nu confunda rezultatele Studentului A sau B cu rezultatele algoritmilor Studentului C.
+
+4. Dacă anumite comparații solicitate de profesoară nu sunt complet acoperite, semnalează explicit acest lucru. Explică în special diferența dintre validarea textuală și validarea citărilor complete, precum și faptul că evaluarea tabelelor B nu reprezintă o măsurare directă a influenței algoritmului C asupra acurateței celulelor.
+
+5. Analizează cele 90 de teste existente și identifică testele de fault injection care demonstrează funcționarea verificărilor. Propune organizarea acestora conform cerinței `tests/test_faults*`, fără duplicarea artificială a testelor sau creșterea nejustificată a numărului acestora. Adaugă teste numai dacă există cazuri relevante neacoperite.
+
+6. Propune cel puțin două decizii noi pentru DECISIONS.md, justificate prin fișiere concrete, comenzi și rezultate efectiv obținute.
+
+7. Redactează contribuția Studentului C pentru docs/M2.md, incluzând responsabilitățile, punctele M1 remediate, implementările M2, rezultatele, verificările manuale, testele și limitările.
+
+8. Redactează draftul innovation note de maximum o pagină: ideea algoritmică, baseline, metodologia, rezultate măsurate, avantajele observate, limitările și modificările propuse pentru milestone-ul final.
+
+9. Propune un script local pentru rularea tuturor evaluatorilor Studentului C, fără acces la internet. Precizează ordinea comenzilor și dependențele față de fișierele generate de colegi. Nu modifica scripturile comune ale echipei înainte de a coordona integrarea.
+
+   Păstrează rezultatele istorice M1 și evită suprascrierea lor cu rezultate M2.
+
+10. Verifică dacă rezultatele experimentului alternativ de context sunt regenerabile, nu doar copiate dintr-o rulare anterioară.
+
+11. Analizează jurnalul AI existent pentru completitudine. Nu inventa prompturi, versiuni de modele sau verificări umane care nu au avut loc. Setul gold propus cu ajutorul AI nu trebuie prezentat ca fiind etichetat integral manual.
+
+12. Rulează scriptul și testele propuse dacă mediul disponibil permite. Raportează exclusiv rezultate efectiv obținute. Separă limitele bugetului estimat de context de absența unei măsurători reale a consumului de RAM.
+
+Nu modifica algoritmii validați anterior și nu prelua responsabilitățile colegilor. Orice modificare necesară în directoarele comune trebuie prezentată separat, pentru coordonarea cu echipa.
+
+Furnizează fișierele complete, destinația fiecărui fișier, comenzile necesare verificării locale și lista finală a lucrurilor care mai trebuie realizate de echipă înainte de predare.
+
+#### Decizia mea și verificările locale
+
+Am păstrat centralizatorul `eval_compare.py` și runnerul `run_student_c.py`, deoarece acestea permit regenerarea și centralizarea automată a rezultatelor M2, fără modificarea fișierelor istorice M1.
+
+Am redenumit modulele de test conform convenției `test_faults*`, fără duplicarea testelor existente, și am adăugat cele opt teste suplimentare propuse.
+
+Am executat local comanda `python run_student_c.py --with-tests`. Toate cele 98 de teste au trecut, iar CSV-ul generat conține 410 rânduri de metrici.
+
+La prima comparare a hash-urilor M1 am obținut rezultatul False din cauza expresiei PowerShell utilizate. Am corectat expresia și am verificat separat fiecare fișier. Am confirmat că `score_seed.json`, `baseline.txt` și `layout_chunks.json` au rămas neschimbate.
+
+Am verificat reproductibilitatea printr-o a doua rulare a runnerului. Hash-urile pentru `eval_m2.csv` și `context_budget_512.json` au fost identice înainte și după rulare.
+
+Am păstrat distincția dintre rezultatele algoritmului meu și acuratețea extractorului Studentului B. Nu am prezentat estimarea bugetului de context drept măsurătoare reală a memoriei RAM.
+
+Dovezile verificărilor sunt disponibile în `student_c/results/m2_final_verification.txt`, `student_c/results/eval_m2.csv` și în rapoartele JSON regenerate.
