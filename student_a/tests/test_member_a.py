@@ -11,10 +11,11 @@ import pytest
 from member_a.json_validator import validate_file
 from member_a.extract import extract_pdf
 
-ROOT = Path(__file__).resolve().parent.parent
-SCHEMA_PATH = ROOT / "tmr_datasheet_rev0.9_draft.schema.json"
-INPUTS_DIR = ROOT / "inputs"
-GOLD_DIR = ROOT / "member_a" / "gold"
+STUDENT_A_DIR = Path(__file__).resolve().parent.parent
+REPO_ROOT = STUDENT_A_DIR.parent
+SCHEMA_PATH = STUDENT_A_DIR / "member_a" / "t02_common.schema.json"
+INPUTS_DIR = REPO_ROOT / "shared" / "handouts" / "inputs"
+GOLD_DIR = STUDENT_A_DIR / "member_a" / "gold"
 GPIO_PDF = INPUTS_DIR / "gpio_datasheet_v0.4.pdf"
 
 @pytest.fixture(scope="session")

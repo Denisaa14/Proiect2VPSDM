@@ -1,13 +1,24 @@
 #!/usr/bin/env python3
-"""Validate Member A's JSON files against tmr_datasheet_rev0.9_draft.schema.json and the source PDF."""
+"""Validate Member A's JSON files against t02_common.schema.json and the source PDF."""
 
 import json
 import re
 import sys
 from pathlib import Path
 
-import pymupdf  # replaces: import fitz
+import pymupdf
 from jsonschema import Draft202012Validator
+
+LEAKED_CHROME_RE = re.compile(
+    r"^(?:"
+    r"-\s*\d+\s*-|"
+    r"page\s+\d+(?:\s+of\s+\d+)?|"
+    r"\d+\s*/\s*\d+|"
+    r".*\|\s*rev\b.*|"
+    r".*project\s+confidential.*"
+    r")$",
+    re.IGNORECASE,
+)
 
 
 def _norm(text: str) -> str:
@@ -43,45 +54,55 @@ def validate_file(json_path: Path, schema: dict, pdf_dir: Path) -> list[str]:
         errors.append(f"[pdf] Source PDF not found: {pdf_path}")
         return errors
 
-    with pymupdf.open(pdf_path) as doc:  # replaces: fitz.open(pdf_path)
+    with pymupdf.open(pdf_path) as doc:
         if len(doc) != page_count:
             errors.append(f"[pdf] page_count={page_count}, but PDF has {len(doc)} pages")
 
         page_texts = {i + 1: _norm(doc[i].get_text("text")) for i in range(len(doc))}
 
-    for chunk in data["chunks"]:
-        cid = chunk["chunk_id"]
-        if chunk["file"] != data["file"]:
-            errors.append(f"[chunk {cid}] file mismatch: {chunk['file']} != {data['file']}")
-        if chunk["page"] > page_count:
-            errors.append(f"[chunk {cid}] page {chunk['page']} exceeds page_count {page_count}")
-        if chunk["section"] is not None and chunk["section"] not in section_ids:
-            errors.append(f"[chunk {cid}] unknown section '{chunk['section']}'")
-        if chunk["char_count"] != len(chunk["text"]):
-            errors.append(f"[chunk {cid}] char_count={chunk['char_count']} != len(text)={len(chunk['text'])}")
+    scan_pages = {f["page"] for f in data.get("flags", []) if f.get("type") == "scan"}
 
-        src = chunk["source"]
-        if src["page"] != chunk["page"] or src["section"] != chunk["section"]:
+    for chunk in data["chunks"]:
+        cid = chunk.get("chunk_id", "<missing>")
+        c_page = chunk.get("page")
+        c_section = chunk.get("section")
+        c_text = chunk.get("text", "")
+
+        if chunk.get("file") != data["file"]:
+            errors.append(f"[chunk {cid}] file mismatch: {chunk.get('file')} != {data['file']}")
+        if not isinstance(c_page, int) or isinstance(c_page, bool) or not (1 <= c_page <= page_count):
+            errors.append(f"[chunk {cid}] page {c_page} out of range 1..{page_count}")
+        if not c_section or c_section not in section_ids:
+            errors.append(f"[chunk {cid}] missing or unknown section '{c_section}'")
+        if chunk.get("char_count") != len(c_text):
+            errors.append(f"[chunk {cid}] char_count={chunk.get('char_count')} != len(text)={len(c_text)}")
+        if isinstance(c_text, str) and LEAKED_CHROME_RE.match(re.sub(r"\s+", " ", c_text).strip()):
+            errors.append(f"[header/footer {cid}] leaked page header/footer: '{c_text}'")
+
+        src = chunk.get("source") or {}
+        if src.get("page") != c_page or src.get("section") != c_section:
             errors.append(f"[chunk {cid}] source page/section does not match chunk metadata")
 
-        scan_pages = {f["page"] for f in data.get("flags", []) if f.get("type") == "scan"}
         if chunk.get("origin") == "manual_transcription":
-            if chunk["page"] not in scan_pages:
-                errors.append(f"{cid}: manual_transcription only allowed on pages flagged 'scan'")
+            if c_page not in scan_pages:
+                errors.append(f"[transcription {cid}] manual_transcription only allowed on pages flagged 'scan'")
             if chunk.get("bbox") is not None:
-                errors.append(f"{cid}: manual_transcription chunk must have bbox=null")
-            continue  # scanned page has no PDF text layer to search
-        if _norm(src["quote"]) not in page_texts.get(src["page"], ""):
-            errors.append(f"[quote {cid}] quote not found on page {src['page']} of {data['file']}")
+                errors.append(f"[transcription {cid}] manual_transcription chunk must have bbox=null")
+            continue
+
+        quote = src.get("quote", "")
+        if isinstance(c_page, int) and _norm(quote) not in page_texts.get(src.get("page"), ""):
+            errors.append(f"[quote {cid}] quote not found on page {src.get('page')} of {data['file']}")
 
     return errors
 
 
 def main() -> int:
-    root = Path(__file__).resolve().parent
-    schema = json.loads((root / "T02_The_PDF_Whisperer_student" / "T02_The_PDF_Whisperer_student" / "common" / "schema" / "t02_common.schema.json").read_text(encoding="utf-8"))
-    pdf_dir = root / "T02_The_PDF_Whisperer_student" / "T02_The_PDF_Whisperer_student" / "inputs"
-    gold_files = sorted((root / "gold").glob("*.json"))
+    member_a_dir = Path(__file__).resolve().parent
+    repo_root = member_a_dir.parent.parent
+    schema = json.loads((member_a_dir / "t02_common.schema.json").read_text(encoding="utf-8"))
+    pdf_dir = repo_root / "shared" / "handouts" / "inputs"
+    gold_files = sorted((member_a_dir / "gold").glob("*.json"))
 
     if not gold_files:
         print("No gold JSON files found.")

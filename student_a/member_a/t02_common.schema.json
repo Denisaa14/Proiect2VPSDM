@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "T02 Common Output Schema (v1)",
+  "type": "object",
+  "required": ["schema_version", "file", "page_count", "coordinate_system", "sections", "chunks", "flags"],
+  "properties": {
+    "schema_version": { "const": "t02-common-v1" },
+    "file": { "type": "string", "minLength": 1 },
+    "page_count": { "type": "integer", "minimum": 1 },
+    "coordinate_system": { "const": "pdf_points_top_left_original_page" },
+    "note": { "type": "string" },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "parent_id", "level", "title", "page", "end_page", "bbox"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "parent_id": { "type": ["string", "null"] },
+          "level": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "page": { "type": "integer", "minimum": 1 },
+          "end_page": { "type": "integer", "minimum": 1 },
+          "bbox": {
+            "type": ["array", "null"],
+            "items": { "type": "number" },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "origin": { "type": "string", "enum": ["pdf_text", "manual_transcription", "ocr"] }
+        }
+      }
+    },
+    "chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chunk_id", "file", "page", "section", "kind", "text", "char_count", "bbox", "source"],
+        "properties": {
+          "chunk_id": { "type": "string", "minLength": 1 },
+          "file": { "type": "string", "minLength": 1 },
+          "page": { "type": "integer", "minimum": 1 },
+          "section": { "type": "string", "minLength": 1 },
+          "kind": { "type": "string", "enum": ["prose", "note", "list", "caption", "heading"] },
+          "text": { "type": "string", "minLength": 1 },
+          "char_count": { "type": "integer", "minimum": 1 },
+          "bbox": {
+            "type": ["array", "null"],
+            "items": { "type": "number" },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "origin": { "type": "string", "enum": ["pdf_text", "manual_transcription", "ocr"] },
+          "source": {
+            "type": "object",
+            "required": ["file", "page", "line", "section", "quote"],
+            "properties": {
+              "file": { "type": "string", "minLength": 1 },
+              "page": { "type": "integer", "minimum": 1 },
+              "line": { "type": ["integer", "null"] },
+              "section": { "type": "string", "minLength": 1 },
+              "quote": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["page", "section", "type", "detail"],
+        "properties": {
+          "page": { "type": "integer", "minimum": 1 },
+          "section": { "type": ["string", "null"] },
+          "type": { "type": "string", "minLength": 1 },
+          "detail": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "conflicts": { "type": "array" },
+    "tables": { "type": "array" }
+  }
+}
