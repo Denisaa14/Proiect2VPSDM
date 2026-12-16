@@ -551,4 +551,86 @@ Am adăugat și teste pentru fragmentarea începutului unui cuvânt și pentru c
 
 Evaluatorul nu validează automat transcrierile manuale ale paginilor scanate. De asemenea, verificarea citărilor complete depinde de corectitudinea structurii secțiunilor furnizate de Studentul A. Verificarea limitelor cuvintelor nu înlocuiește validarea semantică a valorilor hardware.
 
+### M2-07 – Evaluarea fragmentării layout-aware
+PROMPT: [### M2-07 — Evaluarea calității fragmentării layout-aware
+
+Am finalizat evaluatorul de citări și verificările de regresie pentru Student C. Implementarea actuală are 52 de teste trecute, iar rezultatele au fost verificate local și publicate pe main.
+
+Atașez versiunea actualizată a proiectului.
+
+În această etapă doresc să evaluez contribuția algoritmică a Studentului C, comparând implementarea baseline din `baseline.py` cu metoda layout-aware din `layout_chunker.py`.
+
+Te rog să respecți următoarele cerințe:
+
+1. Analizează implementările existente înainte de a propune modificări. Nu rescrie algoritmii și nu modifica fișierele colegilor.
+
+2. Definește un protocol de evaluare reproductibil, folosind aceeași limită de 500 de caractere pentru ambele metode și aceleași documente de intrare.
+
+3. Propune un set fix de exemple gold pentru cele trei PDF-uri originale, care să includă paragrafe informative, descrieri funcționale și informații tehnice. Exemplele trebuie extrase din PDF-urile originale, nu generate din rezultatele algoritmilor. Indică documentul, pagina și textul exact pentru a le putea verifica manual. Nu selecta exemplele exclusiv pentru a favoriza metoda layout-aware.
+
+4. Evaluează separat:
+   - acoperirea informației de referință;
+   - păstrarea informației complete într-un singur chunk;
+   - fragmentarea informației între chunk-uri;
+   - respectarea limitei de dimensiune a chunk-urilor.
+
+5. Diferențiază informația fragmentată de informația complet absentă. Nu combina arbitrar chunk-uri din documente sau pagini diferite.
+
+6. Tratează explicit exemplele mai mari de 500 de caractere, paginile scanate și textul care apare de mai multe ori. Justifică numitorii metricilor și eventualele excluderi.
+
+7. Păstrează evaluarea separată de scorer-ul pentru citări și de evaluatorul de tabele. Nu introduce biblioteci suplimentare dacă nu sunt necesare.
+
+8. Propune un modul separat `student_c/src/chunking_scorer.py`, un fișier gold independent, teste unitare și un raport JSON comparativ. Include teste pentru informații păstrate integral, fragmentate, absente și pentru documente sau pagini incorecte.
+
+9. Dacă identifici limitări ale algoritmului layout-aware existent, raportează-le cu exemple concrete înainte de a propune modificarea acestuia. Nu modifica algoritmul în această etapă fără justificare.
+
+10. Rulează evaluarea pe proiectul atașat, dacă mediul disponibil permite acest lucru. Separă rezultatele efectiv obținute de cele estimate. Nu presupune că layout-aware este superior dacă rezultatele nu demonstrează acest lucru.
+
+Furnizează fișierele Python complete, setul gold propus, explicația metricilor, comenzile necesare verificării locale și limitările implementării.
+
+Momentan nu implementăm evaluarea bugetului total de context. Aceasta va fi tratată separat în etapa următoare.
+]
+#### Sugestia AI
+
+AI a propus implementarea unui evaluator separat pentru compararea metodei baseline cu metoda layout-aware, utilizând un set fix de 53 de referințe extrase din cele trei PDF-uri originale.
+
+Metricile propuse urmăresc acoperirea informației, păstrarea acesteia într-un singur chunk, fragmentarea și respectarea limitei de dimensiune.
+
+#### Decizia mea
+
+Am păstrat implementarea evaluatorului în `chunking_scorer.py`, setul de referințe în `gold/chunking_examples.json` și testele aferente.
+
+Am utilizat aceeași limită de 500 de caractere pentru ambele metode. Am exclus din calculul ratei de păstrare integrală cele trei referințe care depășesc această dimensiune, dar le-am păstrat în evaluarea acoperirii informației.
+
+#### Verificare și analiză critică
+
+Am analizat rezultatele pentru referința TMR-17, reprezentând rândul PRESCALE de la pagina 3.
+
+Metoda baseline fragmentează informația între chunk-urile C011 și C012, în timp ce metoda layout-aware o păstrează integral în chunk-ul C013.
+
+În urma verificării am identificat că evaluatorul inițial putea accepta o referință alfanumerică incompletă, inclusiv atunci când aceasta se afla la limita dintre două chunk-uri.
+
+Am adăugat două teste de regresie, care inițial au eșuat, confirmând problema. Am modificat evaluatorul pentru a verifica limitele alfanumerice ale referințelor în textul reconstituit și pentru a identifica ulterior chunk-urile corespunzătoare.
+
+Am ajustat și datele sintetice ale testului pentru informații repetate, astfel încât concatenarea fragmentelor să respecte separarea cuvintelor dintr-un text real.
+
+#### Rezultate finale
+
+- Baseline: 38/50 referințe păstrate integral, reprezentând 76%.
+- Layout-aware: 48/50 referințe păstrate integral, reprezentând 96%.
+- Creșterea ratei de păstrare integrală: 20 de puncte procentuale.
+- Ambele metode recuperează cele 53 de referințe evaluate.
+- 22/22 teste pentru evaluatorul de chunking.
+- 74/74 teste pentru întreaga implementare Student C.
+
+Rezultatele evaluării au rămas neschimbate după corecția evaluatorului.
+
+#### Limitări și decizii
+
+Nu am modificat algoritmii existenți de chunking. Metoda layout-aware poate depăși limita de 500 de caractere în cazul unui cuvânt foarte lung, însă toate chunk-urile generate pentru cele trei PDF-uri evaluate respectă limita.
+
+Setul gold a fost verificat automat în raport cu stratul textual al PDF-urilor, dar nu pot considera toate exemplele validate vizual integral.
+
+Rezultatele susțin un avantaj al metodei layout-aware pentru referințele evaluate, fără a demonstra superioritatea acesteia în toate situațiile posibile.
+
 

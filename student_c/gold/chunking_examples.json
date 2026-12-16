@@ -1,0 +1,445 @@
+{
+  "description": "Fixed reference texts selected from the original PDFs before running either chunker.",
+  "selection_rules": [
+    "First prose paragraph after Overview; first complete repeated informative paragraph on the Overview page.",
+    "Interface introduction when prose exists; first and last data rows of the interface ports table.",
+    "All functional paragraphs on the page bearing Functional description, before the next generic informative paragraph.",
+    "First two functional paragraphs as a contiguous pair, plus the complete functional paragraph group as a long reference (overlapping diagnostics).",
+    "First complete application-note paragraph on the continuation page when present.",
+    "First and last data rows on additional register-summary, register-description and revision-history pages; SKB parameter and footnote; GPIO rotated appendix includes the SW note on DEBOUNCE."
+  ],
+  "matching_policy": "Case-sensitive evidence matching with alphanumeric and underscore boundary checks, flexible whitespace, within one document and physical page; repeated text is one page-level reference",
+  "examples": [
+    {
+      "id": "TMR-01",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "informative_overview",
+      "label": "overview",
+      "text": "TMR-Lite is a 32-bit programmable down-counter with an AXI4-Lite register interface. This release\ncontains the register block; the counter core connects to its hw_ ports. The block uses one clock, clk, and\none active-low asynchronous reset, rst_n."
+    },
+    {
+      "id": "TMR-02",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "informative_repeated",
+      "label": "repeat",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no\nrequirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the\nregister block into the peripheral address space of the host processor."
+    },
+    {
+      "id": "TMR-03",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "revision_first",
+      "text": "0.6\n2026-02-11\nRP\nFirst version."
+    },
+    {
+      "id": "TMR-04",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "revision_last",
+      "text": "0.9\n2026-05-07\nAS\nByte strobes; SLVERR for unmapped addresses. Register tables re-typed."
+    },
+    {
+      "id": "TMR-05",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "technical",
+      "label": "interface_intro",
+      "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low\nasynchronous reset rst_n and the hardware ports listed below."
+    },
+    {
+      "id": "TMR-06",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "technical",
+      "label": "ports_first",
+      "text": "reg_ctrl\nout\n32\nCurrent value of CTRL."
+    },
+    {
+      "id": "TMR-07",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "technical",
+      "label": "ports_last",
+      "text": "reg_scratch\nout\n32\nCurrent value of SCRATCH."
+    },
+    {
+      "id": "TMR-08",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "functional",
+      "label": "functional_1",
+      "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle."
+    },
+    {
+      "id": "TMR-09",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "functional",
+      "label": "functional_2",
+      "text": "When CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero."
+    },
+    {
+      "id": "TMR-10",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "functional",
+      "label": "functional_3",
+      "text": "When CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is\nthe usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching\nIRQ_EN bit are both 1."
+    },
+    {
+      "id": "TMR-11",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "functional",
+      "label": "functional_4",
+      "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the\nsame cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered\nwith OKAY."
+    },
+    {
+      "id": "TMR-12",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "functional",
+      "label": "functional_5",
+      "text": "An access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a\nregister a write changes. All registers hold their reset values while rst_n is low."
+    },
+    {
+      "id": "TMR-13",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "functional_pair",
+      "label": "functional_first_pair",
+      "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.\nWhen CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero."
+    },
+    {
+      "id": "TMR-14",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 2,
+      "category": "long_functional",
+      "label": "functional_complete",
+      "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.\nWhen CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.\nWhen CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is\nthe usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching\nIRQ_EN bit are both 1.\nWriting 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the\nsame cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered\nwith OKAY.\nAn access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a\nregister a write changes. All registers hold their reset values while rst_n is low."
+    },
+    {
+      "id": "TMR-15",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "category": "informative_note",
+      "label": "application_note_first",
+      "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is\nstopped."
+    },
+    {
+      "id": "TMR-16",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "category": "technical",
+      "label": "register_summary_first",
+      "text": "CTRL\n0x00\nRW\n0x00000000\nTimer control."
+    },
+    {
+      "id": "TMR-17",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 3,
+      "category": "technical",
+      "label": "register_summary_last",
+      "text": "PRESCALE\n0x0C\nRW\n0x00000003\nPrescaler."
+    },
+    {
+      "id": "TMR-18",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 4,
+      "category": "technical",
+      "label": "register_summary_cont_first",
+      "text": "STATUS\n0x10\nRO\n0x00000001\nStatus."
+    },
+    {
+      "id": "TMR-19",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 4,
+      "category": "technical",
+      "label": "register_summary_cont_last",
+      "text": "VERSION\n0x24\nRO\n0x00010002\nVersion."
+    },
+    {
+      "id": "TMR-20",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 6,
+      "category": "technical",
+      "label": "register_fields_first",
+      "text": "31:0\nVALUE\nRO\n0x544D5201\nBlock identifier 'TMR' rev 1."
+    },
+    {
+      "id": "TMR-21",
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 6,
+      "category": "technical",
+      "label": "register_fields_last",
+      "text": "31:16\nMAJOR\nRO\n0x1\nMajor version."
+    },
+    {
+      "id": "GPIO-01",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "informative_overview",
+      "label": "overview",
+      "text": "GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed\nthrough an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block."
+    },
+    {
+      "id": "GPIO-02",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "informative_repeated",
+      "label": "repeat",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement.\nIntegrators usually connect the interrupt output to a platform interrupt controller and map the register block into the\nperipheral address space of the host processor."
+    },
+    {
+      "id": "GPIO-03",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "interface_intro",
+      "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low\nasynchronous reset rst_n and the hardware ports listed below."
+    },
+    {
+      "id": "GPIO-04",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "ports_first",
+      "text": "hw_data_in\nin\n32\nNew value for DATA_IN."
+    },
+    {
+      "id": "GPIO-05",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "ports_last",
+      "text": "reg_debounce\nout\n32\nCurrent value of DEBOUNCE."
+    },
+    {
+      "id": "GPIO-06",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "functional",
+      "label": "functional_1",
+      "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin."
+    },
+    {
+      "id": "GPIO-07",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "functional",
+      "label": "functional_2",
+      "text": "Reading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle."
+    },
+    {
+      "id": "GPIO-08",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "functional",
+      "label": "functional_3",
+      "text": "A rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its\nIRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1."
+    },
+    {
+      "id": "GPIO-09",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "functional",
+      "label": "functional_4",
+      "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered\nwith SLVERR. All registers hold their reset values while rst_n is low."
+    },
+    {
+      "id": "GPIO-10",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "functional_pair",
+      "label": "functional_first_pair",
+      "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.\nReading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle."
+    },
+    {
+      "id": "GPIO-11",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 1,
+      "category": "long_functional",
+      "label": "functional_complete",
+      "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.\nReading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle.\nA rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its\nIRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1.\nWriting 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered\nwith SLVERR. All registers hold their reset values while rst_n is low."
+    },
+    {
+      "id": "GPIO-12",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "category": "informative_note",
+      "label": "application_note_first",
+      "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is\nstopped."
+    },
+    {
+      "id": "GPIO-13",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "category": "technical",
+      "label": "register_summary_first",
+      "text": "DATA_IN\n0x00\nRO\n0x00000000\nInput data."
+    },
+    {
+      "id": "GPIO-14",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 2,
+      "category": "technical",
+      "label": "register_summary_last",
+      "text": "RISE_EN\n0x0C\nRW\n0x00000000\nRising-edge interrupt enable."
+    },
+    {
+      "id": "GPIO-15",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 3,
+      "category": "technical",
+      "label": "register_summary_cont_first",
+      "text": "FALL_EN\n0x10\nRW\n0x00000000\nFalling-edge interrupt enable."
+    },
+    {
+      "id": "GPIO-16",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 3,
+      "category": "technical",
+      "label": "register_summary_cont_last",
+      "text": "ID\n0x1C\nRO\n0x4750494F\nIdentifier."
+    },
+    {
+      "id": "GPIO-17",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "category": "technical",
+      "label": "register_fields_first",
+      "text": "15:0\nPINS\nRO\n0x0\nSampled pin values."
+    },
+    {
+      "id": "GPIO-18",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 4,
+      "category": "technical",
+      "label": "register_fields_last",
+      "text": "31:0\nVALUE\nRO\n0x4750494F\nBlock identifier 'GPIO'."
+    },
+    {
+      "id": "GPIO-19",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 5,
+      "category": "technical_rotated",
+      "label": "appendix_first",
+      "text": "DATA_IN\n0x00\nPINS\n15:0\nRO\n0x0"
+    },
+    {
+      "id": "GPIO-20",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 5,
+      "category": "technical_rotated",
+      "label": "appendix_last",
+      "text": "ID\n0x1C\nVALUE\n31:0\nRO\n0x4750494F\nASCII 'GPIO'"
+    },
+    {
+      "id": "GPIO-21",
+      "file": "gpio_datasheet_v0.4.pdf",
+      "page": 5,
+      "category": "technical_rotated",
+      "label": "appendix_sw_note",
+      "text": "DEBOUNCE\n0x18\nCYCLES\n11:0\nRW\n0x10\nboard team: default 0x20 (32 cycles) from v0.5"
+    },
+    {
+      "id": "SKB-01",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "informative_overview",
+      "label": "overview",
+      "text": "SKB-Stream is a two-entry buffer between a valid/ready source and a valid/ready sink. A beat is transferred on a\nrising clock edge where valid and ready are both high. Each beat carries W data bits (default 32) and a last flag."
+    },
+    {
+      "id": "SKB-02",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "informative_repeated",
+      "label": "repeat",
+      "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement.\nIntegrators usually connect the interrupt output to a platform interrupt controller and map the register block into the\nperipheral address space of the host processor."
+    },
+    {
+      "id": "SKB-03",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "ports_first",
+      "text": "clk\nin\n1\nClock."
+    },
+    {
+      "id": "SKB-04",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "ports_last",
+      "text": "m_last\nout\n1\nOutput last flag."
+    },
+    {
+      "id": "SKB-05",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "technical",
+      "label": "parameter",
+      "text": "W\n32\nData width in bits."
+    },
+    {
+      "id": "SKB-06",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "functional",
+      "label": "functional_1",
+      "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted."
+    },
+    {
+      "id": "SKB-07",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "functional",
+      "label": "functional_2",
+      "text": "The m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored."
+    },
+    {
+      "id": "SKB-08",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "functional",
+      "label": "functional_3",
+      "text": "A beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not\nchange s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are\nstored."
+    },
+    {
+      "id": "SKB-09",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "functional_pair",
+      "label": "functional_first_pair",
+      "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.\nThe m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored."
+    },
+    {
+      "id": "SKB-10",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "long_functional",
+      "label": "functional_complete",
+      "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.\nThe m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored.\nA beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not\nchange s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are\nstored."
+    },
+    {
+      "id": "SKB-11",
+      "file": "skb_architecture_spec_1.0.pdf",
+      "page": 1,
+      "category": "technical_note",
+      "label": "footnote",
+      "text": "1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle.\n2) W is fixed to 32 in the first tape-out; other widths are not verified."
+    }
+  ],
+  "excluded_pages": [
+    {
+      "file": "tmr_datasheet_rev0.9_draft.pdf",
+      "page": 5,
+      "reason": "image-only scan; no independently transcribed gold text in this text-layer protocol"
+    }
+  ]
+}

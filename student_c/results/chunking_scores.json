@@ -1,0 +1,2886 @@
+{
+    "limit_chars": 500,
+    "gold_path": "student_c/gold/chunking_examples.json",
+    "gold_sha256": "05be721d5cac4f8940dba4f108c7a5b9e21972714e075d849a3c1047607ef0c2",
+    "pymupdf_version": "2.2",
+    "join_rules": {
+        "baseline": "",
+        "layout_aware": " "
+    },
+    "results": [
+        {
+            "file": "gpio_datasheet_v0.4.pdf",
+            "pdf_sha256": "c7ba0e6ee11de7b6c36528908625db17b0e69e2a660ff545ce5443833528339a",
+            "page_count": 5,
+            "scanned_pages": [],
+            "layout_flagged_pages": [],
+            "excluded_pages": [],
+            "methods": [
+                {
+                    "method": "baseline",
+                    "all_references": {
+                        "total": 21,
+                        "intact": 16,
+                        "fragmented": 5,
+                        "absent": 0,
+                        "covered": 21,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.7619047619047619,
+                        "fragmentation_rate": 0.23809523809523808,
+                        "absence_rate": 0.0
+                    },
+                    "eligible_single_chunk": {
+                        "total": 20,
+                        "intact": 16,
+                        "fragmented": 4,
+                        "absent": 0,
+                        "covered": 20,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.8,
+                        "fragmentation_rate": 0.2,
+                        "absence_rate": 0.0
+                    },
+                    "overlength_references": {
+                        "total": 1,
+                        "intact": 0,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 1,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.0,
+                        "fragmentation_rate": 1.0,
+                        "absence_rate": 0.0
+                    },
+                    "by_category": {
+                        "functional": {
+                            "total": 4,
+                            "intact": 2,
+                            "fragmented": 2,
+                            "absent": 0,
+                            "covered": 4,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.5,
+                            "fragmentation_rate": 0.5,
+                            "absence_rate": 0.0
+                        },
+                        "functional_pair": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_note": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_overview": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_repeated": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "long_functional": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical": {
+                            "total": 9,
+                            "intact": 8,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 9,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.8888888888888888,
+                            "fragmentation_rate": 0.1111111111111111,
+                            "absence_rate": 0.0
+                        },
+                        "technical_rotated": {
+                            "total": 3,
+                            "intact": 3,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 3,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        }
+                    },
+                    "size": {
+                        "limit": 500,
+                        "total_chunks": 15,
+                        "compliant": 15,
+                        "oversized_count": 0,
+                        "compliance_rate": 1.0,
+                        "max_chars": 500,
+                        "oversized_chunks": []
+                    },
+                    "page_reconstruction": [
+                        {
+                            "page": 1,
+                            "scanned": false,
+                            "chunk_count": 7,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 2,
+                            "scanned": false,
+                            "chunk_count": 3,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 3,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 4,
+                            "scanned": false,
+                            "chunk_count": 3,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 5,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        }
+                    ],
+                    "details": [
+                        {
+                            "id": "GPIO-01",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "informative_overview",
+                            "text": "GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed\nthrough an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block.",
+                            "raw_reference_chars": 213,
+                            "normalized_reference_chars": 213,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-02",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "informative_repeated",
+                            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement.\nIntegrators usually connect the interrupt output to a platform interrupt controller and map the register block into the\nperipheral address space of the host processor.",
+                            "raw_reference_chars": 277,
+                            "normalized_reference_chars": 277,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C002"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 3
+                        },
+                        {
+                            "id": "GPIO-03",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low\nasynchronous reset rst_n and the hardware ports listed below.",
+                            "raw_reference_chars": 170,
+                            "normalized_reference_chars": 170,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C002",
+                                "C003"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-04",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "hw_data_in\nin\n32\nNew value for DATA_IN.",
+                            "raw_reference_chars": 39,
+                            "normalized_reference_chars": 39,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-05",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "reg_debounce\nout\n32\nCurrent value of DEBOUNCE.",
+                            "raw_reference_chars": 46,
+                            "normalized_reference_chars": 46,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-06",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.",
+                            "raw_reference_chars": 172,
+                            "normalized_reference_chars": 172,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C003",
+                                "C004"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-07",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "Reading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle.",
+                            "raw_reference_chars": 259,
+                            "normalized_reference_chars": 259,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-08",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "A rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its\nIRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1.",
+                            "raw_reference_chars": 221,
+                            "normalized_reference_chars": 221,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C004",
+                                "C005"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-09",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered\nwith SLVERR. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 186,
+                            "normalized_reference_chars": 186,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C005"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-10",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional_pair",
+                            "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.\nReading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle.",
+                            "raw_reference_chars": 432,
+                            "normalized_reference_chars": 432,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C003",
+                                "C004"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-11",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "long_functional",
+                            "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.\nReading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle.\nA rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its\nIRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1.\nWriting 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered\nwith SLVERR. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 841,
+                            "normalized_reference_chars": 841,
+                            "eligible_single_chunk": false,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C003",
+                                "C004",
+                                "C005"
+                            ],
+                            "minimum_chunks": 3,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-12",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 2,
+                            "category": "informative_note",
+                            "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is\nstopped.",
+                            "raw_reference_chars": 124,
+                            "normalized_reference_chars": 124,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C008"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-13",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "DATA_IN\n0x00\nRO\n0x00000000\nInput data.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C010"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-14",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "RISE_EN\n0x0C\nRW\n0x00000000\nRising-edge interrupt enable.",
+                            "raw_reference_chars": 56,
+                            "normalized_reference_chars": 56,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C010"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-15",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "FALL_EN\n0x10\nRW\n0x00000000\nFalling-edge interrupt enable.",
+                            "raw_reference_chars": 57,
+                            "normalized_reference_chars": 57,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C011"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-16",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "ID\n0x1C\nRO\n0x4750494F\nIdentifier.",
+                            "raw_reference_chars": 33,
+                            "normalized_reference_chars": 33,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C011"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-17",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "15:0\nPINS\nRO\n0x0\nSampled pin values.",
+                            "raw_reference_chars": 36,
+                            "normalized_reference_chars": 36,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C012"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-18",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "31:0\nVALUE\nRO\n0x4750494F\nBlock identifier 'GPIO'.",
+                            "raw_reference_chars": 49,
+                            "normalized_reference_chars": 49,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C014"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-19",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 5,
+                            "category": "technical_rotated",
+                            "text": "DATA_IN\n0x00\nPINS\n15:0\nRO\n0x0",
+                            "raw_reference_chars": 29,
+                            "normalized_reference_chars": 29,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-20",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 5,
+                            "category": "technical_rotated",
+                            "text": "ID\n0x1C\nVALUE\n31:0\nRO\n0x4750494F\nASCII 'GPIO'",
+                            "raw_reference_chars": 45,
+                            "normalized_reference_chars": 45,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-21",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 5,
+                            "category": "technical_rotated",
+                            "text": "DEBOUNCE\n0x18\nCYCLES\n11:0\nRW\n0x10\nboard team: default 0x20 (32 cycles) from v0.5",
+                            "raw_reference_chars": 80,
+                            "normalized_reference_chars": 80,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        }
+                    ]
+                },
+                {
+                    "method": "layout_aware",
+                    "all_references": {
+                        "total": 21,
+                        "intact": 19,
+                        "fragmented": 2,
+                        "absent": 0,
+                        "covered": 21,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.9047619047619048,
+                        "fragmentation_rate": 0.09523809523809523,
+                        "absence_rate": 0.0
+                    },
+                    "eligible_single_chunk": {
+                        "total": 20,
+                        "intact": 19,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 20,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.95,
+                        "fragmentation_rate": 0.05,
+                        "absence_rate": 0.0
+                    },
+                    "overlength_references": {
+                        "total": 1,
+                        "intact": 0,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 1,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.0,
+                        "fragmentation_rate": 1.0,
+                        "absence_rate": 0.0
+                    },
+                    "by_category": {
+                        "functional": {
+                            "total": 4,
+                            "intact": 4,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 4,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "functional_pair": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_note": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_overview": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_repeated": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "long_functional": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical": {
+                            "total": 9,
+                            "intact": 9,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 9,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical_rotated": {
+                            "total": 3,
+                            "intact": 3,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 3,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        }
+                    },
+                    "size": {
+                        "limit": 500,
+                        "total_chunks": 15,
+                        "compliant": 15,
+                        "oversized_count": 0,
+                        "compliance_rate": 1.0,
+                        "max_chars": 498,
+                        "oversized_chunks": []
+                    },
+                    "page_reconstruction": [
+                        {
+                            "page": 1,
+                            "scanned": false,
+                            "chunk_count": 7,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 2,
+                            "scanned": false,
+                            "chunk_count": 3,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 3,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 4,
+                            "scanned": false,
+                            "chunk_count": 3,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 5,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        }
+                    ],
+                    "details": [
+                        {
+                            "id": "GPIO-01",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "informative_overview",
+                            "text": "GPIO-Lite provides 16 general purpose pins with per-pin direction, edge interrupts and debouncing, programmed\nthrough an AXI4-Lite register interface. The pin logic connects to the hw_ ports of the register block.",
+                            "raw_reference_chars": 213,
+                            "normalized_reference_chars": 213,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-02",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "informative_repeated",
+                            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement.\nIntegrators usually connect the interrupt output to a platform interrupt controller and map the register block into the\nperipheral address space of the host processor.",
+                            "raw_reference_chars": 277,
+                            "normalized_reference_chars": 277,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C002",
+                                "C006"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 3
+                        },
+                        {
+                            "id": "GPIO-03",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low\nasynchronous reset rst_n and the hardware ports listed below.",
+                            "raw_reference_chars": 170,
+                            "normalized_reference_chars": 170,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-04",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "hw_data_in\nin\n32\nNew value for DATA_IN.",
+                            "raw_reference_chars": 39,
+                            "normalized_reference_chars": 39,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-05",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "reg_debounce\nout\n32\nCurrent value of DEBOUNCE.",
+                            "raw_reference_chars": 46,
+                            "normalized_reference_chars": 46,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-06",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.",
+                            "raw_reference_chars": 172,
+                            "normalized_reference_chars": 172,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-07",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "Reading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle.",
+                            "raw_reference_chars": 259,
+                            "normalized_reference_chars": 259,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C005"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-08",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "A rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its\nIRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1.",
+                            "raw_reference_chars": 221,
+                            "normalized_reference_chars": 221,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C005"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-09",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered\nwith SLVERR. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 186,
+                            "normalized_reference_chars": 186,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C006"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-10",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "functional_pair",
+                            "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.\nReading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle.",
+                            "raw_reference_chars": 432,
+                            "normalized_reference_chars": 432,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C004",
+                                "C005"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-11",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 1,
+                            "category": "long_functional",
+                            "text": "A pin drives its DATA_OUT.PINS bit when its DIR.OE bit is 1. A pin whose DIR.OE bit is 0 is an input and is not\ndriven. DATA_IN.PINS shows the debounced value of every pin.\nReading DATA_IN on an output pin returns the value seen on the pad. When DEBOUNCE.BYPASS is 0, a pin\nchange is accepted only after the pin is stable for DEBOUNCE.CYCLES clock cycles. When DEBOUNCE.BYPASS\nis 1, a pin change is accepted in the next clock cycle.\nA rising edge on a pin sets its IRQ_STAT bit when the matching RISE_EN bit is 1. A falling edge on a pin sets its\nIRQ_STAT bit when the matching FALL_EN bit is 1. The irq_any output is high whenever any IRQ_STAT bit is 1.\nWriting 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. An access to an unmapped address is answered\nwith SLVERR. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 841,
+                            "normalized_reference_chars": 841,
+                            "eligible_single_chunk": false,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C004",
+                                "C005",
+                                "C006"
+                            ],
+                            "minimum_chunks": 3,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-12",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 2,
+                            "category": "informative_note",
+                            "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is\nstopped.",
+                            "raw_reference_chars": 124,
+                            "normalized_reference_chars": 124,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C008"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-13",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "DATA_IN\n0x00\nRO\n0x00000000\nInput data.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C010"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-14",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "RISE_EN\n0x0C\nRW\n0x00000000\nRising-edge interrupt enable.",
+                            "raw_reference_chars": 56,
+                            "normalized_reference_chars": 56,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C010"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-15",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "FALL_EN\n0x10\nRW\n0x00000000\nFalling-edge interrupt enable.",
+                            "raw_reference_chars": 57,
+                            "normalized_reference_chars": 57,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C011"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-16",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "ID\n0x1C\nRO\n0x4750494F\nIdentifier.",
+                            "raw_reference_chars": 33,
+                            "normalized_reference_chars": 33,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C011"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-17",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "15:0\nPINS\nRO\n0x0\nSampled pin values.",
+                            "raw_reference_chars": 36,
+                            "normalized_reference_chars": 36,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C012"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-18",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "31:0\nVALUE\nRO\n0x4750494F\nBlock identifier 'GPIO'.",
+                            "raw_reference_chars": 49,
+                            "normalized_reference_chars": 49,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C014"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-19",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 5,
+                            "category": "technical_rotated",
+                            "text": "DATA_IN\n0x00\nPINS\n15:0\nRO\n0x0",
+                            "raw_reference_chars": 29,
+                            "normalized_reference_chars": 29,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-20",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 5,
+                            "category": "technical_rotated",
+                            "text": "ID\n0x1C\nVALUE\n31:0\nRO\n0x4750494F\nASCII 'GPIO'",
+                            "raw_reference_chars": 45,
+                            "normalized_reference_chars": 45,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "GPIO-21",
+                            "file": "gpio_datasheet_v0.4.pdf",
+                            "page": 5,
+                            "category": "technical_rotated",
+                            "text": "DEBOUNCE\n0x18\nCYCLES\n11:0\nRW\n0x10\nboard team: default 0x20 (32 cycles) from v0.5",
+                            "raw_reference_chars": 80,
+                            "normalized_reference_chars": 80,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "file": "skb_architecture_spec_1.0.pdf",
+            "pdf_sha256": "0584c7969e0c3865f7db4acfe20528ee5afef6147a918d3ac7e17d0653dc2b12",
+            "page_count": 1,
+            "scanned_pages": [],
+            "layout_flagged_pages": [],
+            "excluded_pages": [],
+            "methods": [
+                {
+                    "method": "baseline",
+                    "all_references": {
+                        "total": 11,
+                        "intact": 7,
+                        "fragmented": 4,
+                        "absent": 0,
+                        "covered": 11,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.6363636363636364,
+                        "fragmentation_rate": 0.36363636363636365,
+                        "absence_rate": 0.0
+                    },
+                    "eligible_single_chunk": {
+                        "total": 10,
+                        "intact": 7,
+                        "fragmented": 3,
+                        "absent": 0,
+                        "covered": 10,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.7,
+                        "fragmentation_rate": 0.3,
+                        "absence_rate": 0.0
+                    },
+                    "overlength_references": {
+                        "total": 1,
+                        "intact": 0,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 1,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.0,
+                        "fragmentation_rate": 1.0,
+                        "absence_rate": 0.0
+                    },
+                    "by_category": {
+                        "functional": {
+                            "total": 3,
+                            "intact": 2,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 3,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.6666666666666666,
+                            "fragmentation_rate": 0.3333333333333333,
+                            "absence_rate": 0.0
+                        },
+                        "functional_pair": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_overview": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_repeated": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "long_functional": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical": {
+                            "total": 3,
+                            "intact": 3,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 3,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical_note": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        }
+                    },
+                    "size": {
+                        "limit": 500,
+                        "total_chunks": 6,
+                        "compliant": 6,
+                        "oversized_count": 0,
+                        "compliance_rate": 1.0,
+                        "max_chars": 500,
+                        "oversized_chunks": []
+                    },
+                    "page_reconstruction": [
+                        {
+                            "page": 1,
+                            "scanned": false,
+                            "chunk_count": 6,
+                            "normalized_page_equal": true
+                        }
+                    ],
+                    "details": [
+                        {
+                            "id": "SKB-01",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "informative_overview",
+                            "text": "SKB-Stream is a two-entry buffer between a valid/ready source and a valid/ready sink. A beat is transferred on a\nrising clock edge where valid and ready are both high. Each beat carries W data bits (default 32) and a last flag.",
+                            "raw_reference_chars": 227,
+                            "normalized_reference_chars": 227,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-02",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "informative_repeated",
+                            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement.\nIntegrators usually connect the interrupt output to a platform interrupt controller and map the register block into the\nperipheral address space of the host processor.",
+                            "raw_reference_chars": 277,
+                            "normalized_reference_chars": 277,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C002"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 3
+                        },
+                        {
+                            "id": "SKB-03",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "clk\nin\n1\nClock.",
+                            "raw_reference_chars": 15,
+                            "normalized_reference_chars": 15,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C002"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-04",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "m_last\nout\n1\nOutput last flag.",
+                            "raw_reference_chars": 30,
+                            "normalized_reference_chars": 30,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-05",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "W\n32\nData width in bits.",
+                            "raw_reference_chars": 24,
+                            "normalized_reference_chars": 24,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-06",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.",
+                            "raw_reference_chars": 251,
+                            "normalized_reference_chars": 251,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C003",
+                                "C004"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-07",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "The m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored.",
+                            "raw_reference_chars": 157,
+                            "normalized_reference_chars": 157,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-08",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "A beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not\nchange s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are\nstored.",
+                            "raw_reference_chars": 233,
+                            "normalized_reference_chars": 233,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-09",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional_pair",
+                            "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.\nThe m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored.",
+                            "raw_reference_chars": 409,
+                            "normalized_reference_chars": 409,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C003",
+                                "C004"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-10",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "long_functional",
+                            "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.\nThe m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored.\nA beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not\nchange s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are\nstored.",
+                            "raw_reference_chars": 643,
+                            "normalized_reference_chars": 643,
+                            "eligible_single_chunk": false,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C003",
+                                "C004"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-11",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical_note",
+                            "text": "1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle.\n2) W is fixed to 32 in the first tape-out; other widths are not verified.",
+                            "raw_reference_chars": 182,
+                            "normalized_reference_chars": 182,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C005",
+                                "C006"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        }
+                    ]
+                },
+                {
+                    "method": "layout_aware",
+                    "all_references": {
+                        "total": 11,
+                        "intact": 10,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 11,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.9090909090909091,
+                        "fragmentation_rate": 0.09090909090909091,
+                        "absence_rate": 0.0
+                    },
+                    "eligible_single_chunk": {
+                        "total": 10,
+                        "intact": 10,
+                        "fragmented": 0,
+                        "absent": 0,
+                        "covered": 10,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 1.0,
+                        "fragmentation_rate": 0.0,
+                        "absence_rate": 0.0
+                    },
+                    "overlength_references": {
+                        "total": 1,
+                        "intact": 0,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 1,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.0,
+                        "fragmentation_rate": 1.0,
+                        "absence_rate": 0.0
+                    },
+                    "by_category": {
+                        "functional": {
+                            "total": 3,
+                            "intact": 3,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 3,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "functional_pair": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_overview": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_repeated": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "long_functional": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical": {
+                            "total": 3,
+                            "intact": 3,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 3,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical_note": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        }
+                    },
+                    "size": {
+                        "limit": 500,
+                        "total_chunks": 7,
+                        "compliant": 7,
+                        "oversized_count": 0,
+                        "compliance_rate": 1.0,
+                        "max_chars": 498,
+                        "oversized_chunks": []
+                    },
+                    "page_reconstruction": [
+                        {
+                            "page": 1,
+                            "scanned": false,
+                            "chunk_count": 7,
+                            "normalized_page_equal": true
+                        }
+                    ],
+                    "details": [
+                        {
+                            "id": "SKB-01",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "informative_overview",
+                            "text": "SKB-Stream is a two-entry buffer between a valid/ready source and a valid/ready sink. A beat is transferred on a\nrising clock edge where valid and ready are both high. Each beat carries W data bits (default 32) and a last flag.",
+                            "raw_reference_chars": 227,
+                            "normalized_reference_chars": 227,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-02",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "informative_repeated",
+                            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no requirement.\nIntegrators usually connect the interrupt output to a platform interrupt controller and map the register block into the\nperipheral address space of the host processor.",
+                            "raw_reference_chars": 277,
+                            "normalized_reference_chars": 277,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C002",
+                                "C006"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 3
+                        },
+                        {
+                            "id": "SKB-03",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "clk\nin\n1\nClock.",
+                            "raw_reference_chars": 15,
+                            "normalized_reference_chars": 15,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-04",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "m_last\nout\n1\nOutput last flag.",
+                            "raw_reference_chars": 30,
+                            "normalized_reference_chars": 30,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-05",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "W\n32\nData width in bits.",
+                            "raw_reference_chars": 24,
+                            "normalized_reference_chars": 24,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-06",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.",
+                            "raw_reference_chars": 251,
+                            "normalized_reference_chars": 251,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-07",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "The m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored.",
+                            "raw_reference_chars": 157,
+                            "normalized_reference_chars": 157,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-08",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional",
+                            "text": "A beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not\nchange s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are\nstored.",
+                            "raw_reference_chars": 233,
+                            "normalized_reference_chars": 233,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C005"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-09",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "functional_pair",
+                            "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.\nThe m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored.",
+                            "raw_reference_chars": 409,
+                            "normalized_reference_chars": 409,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-10",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "long_functional",
+                            "text": "Once m_valid is high, it stays high until a clock edge where m_ready is high. While m_valid is high and m_ready is\nlow, m_data and m_last do not change. Every beat accepted on the input appears exactly once on the output, in the\norder it was accepted.\nThe m_last flag of an output beat equals the s_last flag of the same input beat. m_valid is low while rst_n is low.\ns_ready is low when two beats are stored.\nA beat accepted while the buffer is empty is presented on the output in the next clock cycle. The source must not\nchange s_data or s_last while s_valid is high and s_ready is low. s_ready is high when fewer than two beats are\nstored.",
+                            "raw_reference_chars": 643,
+                            "normalized_reference_chars": 643,
+                            "eligible_single_chunk": false,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C004",
+                                "C005"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "SKB-11",
+                            "file": "skb_architecture_spec_1.0.pdf",
+                            "page": 1,
+                            "category": "technical_note",
+                            "text": "1) Rev 1.1 (ECO-17, not yet approved) may allow s_ready high when full if m_ready is high in the same cycle.\n2) W is fixed to 32 in the first tape-out; other widths are not verified.",
+                            "raw_reference_chars": 182,
+                            "normalized_reference_chars": 182,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C007"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "file": "tmr_datasheet_rev0.9_draft.pdf",
+            "pdf_sha256": "15beb4bbb1b33096fc72bf69d3771922622fa2b48c5c69263507c84b41dad08b",
+            "page_count": 6,
+            "scanned_pages": [
+                5
+            ],
+            "layout_flagged_pages": [
+                5
+            ],
+            "excluded_pages": [
+                {
+                    "file": "tmr_datasheet_rev0.9_draft.pdf",
+                    "page": 5,
+                    "reason": "image-only scan; no independently transcribed gold text in this text-layer protocol"
+                }
+            ],
+            "methods": [
+                {
+                    "method": "baseline",
+                    "all_references": {
+                        "total": 21,
+                        "intact": 15,
+                        "fragmented": 6,
+                        "absent": 0,
+                        "covered": 21,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.7142857142857143,
+                        "fragmentation_rate": 0.2857142857142857,
+                        "absence_rate": 0.0
+                    },
+                    "eligible_single_chunk": {
+                        "total": 20,
+                        "intact": 15,
+                        "fragmented": 5,
+                        "absent": 0,
+                        "covered": 20,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.75,
+                        "fragmentation_rate": 0.25,
+                        "absence_rate": 0.0
+                    },
+                    "overlength_references": {
+                        "total": 1,
+                        "intact": 0,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 1,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.0,
+                        "fragmentation_rate": 1.0,
+                        "absence_rate": 0.0
+                    },
+                    "by_category": {
+                        "functional": {
+                            "total": 5,
+                            "intact": 3,
+                            "fragmented": 2,
+                            "absent": 0,
+                            "covered": 5,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.6,
+                            "fragmentation_rate": 0.4,
+                            "absence_rate": 0.0
+                        },
+                        "functional_pair": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_note": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_overview": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_repeated": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "long_functional": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical": {
+                            "total": 11,
+                            "intact": 9,
+                            "fragmented": 2,
+                            "absent": 0,
+                            "covered": 11,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.8181818181818182,
+                            "fragmentation_rate": 0.18181818181818182,
+                            "absence_rate": 0.0
+                        }
+                    },
+                    "size": {
+                        "limit": 500,
+                        "total_chunks": 14,
+                        "compliant": 14,
+                        "oversized_count": 0,
+                        "compliance_rate": 1.0,
+                        "max_chars": 500,
+                        "oversized_chunks": []
+                    },
+                    "page_reconstruction": [
+                        {
+                            "page": 1,
+                            "scanned": false,
+                            "chunk_count": 2,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 2,
+                            "scanned": false,
+                            "chunk_count": 6,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 3,
+                            "scanned": false,
+                            "chunk_count": 4,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 4,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 5,
+                            "scanned": true,
+                            "chunk_count": 0,
+                            "normalized_page_equal": null
+                        },
+                        {
+                            "page": 6,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        }
+                    ],
+                    "details": [
+                        {
+                            "id": "TMR-01",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "informative_overview",
+                            "text": "TMR-Lite is a 32-bit programmable down-counter with an AXI4-Lite register interface. This release\ncontains the register block; the counter core connects to its hw_ ports. The block uses one clock, clk, and\none active-low asynchronous reset, rst_n.",
+                            "raw_reference_chars": 247,
+                            "normalized_reference_chars": 247,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-02",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "informative_repeated",
+                            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no\nrequirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the\nregister block into the peripheral address space of the host processor.",
+                            "raw_reference_chars": 277,
+                            "normalized_reference_chars": 277,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 2
+                        },
+                        {
+                            "id": "TMR-03",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "0.6\n2026-02-11\nRP\nFirst version.",
+                            "raw_reference_chars": 32,
+                            "normalized_reference_chars": 32,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-04",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "0.9\n2026-05-07\nAS\nByte strobes; SLVERR for unmapped addresses. Register tables re-typed.",
+                            "raw_reference_chars": 88,
+                            "normalized_reference_chars": 88,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-05",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low\nasynchronous reset rst_n and the hardware ports listed below.",
+                            "raw_reference_chars": 170,
+                            "normalized_reference_chars": 170,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C004",
+                                "C005"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-06",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "reg_ctrl\nout\n32\nCurrent value of CTRL.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C005"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-07",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "reg_scratch\nout\n32\nCurrent value of SCRATCH.",
+                            "raw_reference_chars": 44,
+                            "normalized_reference_chars": 44,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C006"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-08",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.",
+                            "raw_reference_chars": 210,
+                            "normalized_reference_chars": 210,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C006"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-09",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "When CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.",
+                            "raw_reference_chars": 226,
+                            "normalized_reference_chars": 226,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C006",
+                                "C007"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-10",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "When CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is\nthe usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching\nIRQ_EN bit are both 1.",
+                            "raw_reference_chars": 221,
+                            "normalized_reference_chars": 221,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C007"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-11",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the\nsame cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered\nwith OKAY.",
+                            "raw_reference_chars": 229,
+                            "normalized_reference_chars": 229,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C007"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-12",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "An access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a\nregister a write changes. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 182,
+                            "normalized_reference_chars": 182,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C007",
+                                "C008"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-13",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional_pair",
+                            "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.\nWhen CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.",
+                            "raw_reference_chars": 437,
+                            "normalized_reference_chars": 437,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C006",
+                                "C007"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-14",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "long_functional",
+                            "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.\nWhen CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.\nWhen CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is\nthe usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching\nIRQ_EN bit are both 1.\nWriting 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the\nsame cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered\nwith OKAY.\nAn access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a\nregister a write changes. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 1072,
+                            "normalized_reference_chars": 1072,
+                            "eligible_single_chunk": false,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C006",
+                                "C007",
+                                "C008"
+                            ],
+                            "minimum_chunks": 3,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-15",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 3,
+                            "category": "informative_note",
+                            "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is\nstopped.",
+                            "raw_reference_chars": 124,
+                            "normalized_reference_chars": 124,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C009"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-16",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "CTRL\n0x00\nRW\n0x00000000\nTimer control.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C011"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-17",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "PRESCALE\n0x0C\nRW\n0x00000003\nPrescaler.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C011",
+                                "C012"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-18",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "STATUS\n0x10\nRO\n0x00000001\nStatus.",
+                            "raw_reference_chars": 33,
+                            "normalized_reference_chars": 33,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C013"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-19",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "VERSION\n0x24\nRO\n0x00010002\nVersion.",
+                            "raw_reference_chars": 35,
+                            "normalized_reference_chars": 35,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C013"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-20",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 6,
+                            "category": "technical",
+                            "text": "31:0\nVALUE\nRO\n0x544D5201\nBlock identifier 'TMR' rev 1.",
+                            "raw_reference_chars": 54,
+                            "normalized_reference_chars": 54,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C014"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-21",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 6,
+                            "category": "technical",
+                            "text": "31:16\nMAJOR\nRO\n0x1\nMajor version.",
+                            "raw_reference_chars": 33,
+                            "normalized_reference_chars": 33,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C014"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        }
+                    ]
+                },
+                {
+                    "method": "layout_aware",
+                    "all_references": {
+                        "total": 21,
+                        "intact": 19,
+                        "fragmented": 2,
+                        "absent": 0,
+                        "covered": 21,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.9047619047619048,
+                        "fragmentation_rate": 0.09523809523809523,
+                        "absence_rate": 0.0
+                    },
+                    "eligible_single_chunk": {
+                        "total": 20,
+                        "intact": 19,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 20,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.95,
+                        "fragmentation_rate": 0.05,
+                        "absence_rate": 0.0
+                    },
+                    "overlength_references": {
+                        "total": 1,
+                        "intact": 0,
+                        "fragmented": 1,
+                        "absent": 0,
+                        "covered": 1,
+                        "coverage_rate": 1.0,
+                        "intact_rate": 0.0,
+                        "fragmentation_rate": 1.0,
+                        "absence_rate": 0.0
+                    },
+                    "by_category": {
+                        "functional": {
+                            "total": 5,
+                            "intact": 5,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 5,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "functional_pair": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_note": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_overview": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "informative_repeated": {
+                            "total": 1,
+                            "intact": 1,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        },
+                        "long_functional": {
+                            "total": 1,
+                            "intact": 0,
+                            "fragmented": 1,
+                            "absent": 0,
+                            "covered": 1,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 0.0,
+                            "fragmentation_rate": 1.0,
+                            "absence_rate": 0.0
+                        },
+                        "technical": {
+                            "total": 11,
+                            "intact": 11,
+                            "fragmented": 0,
+                            "absent": 0,
+                            "covered": 11,
+                            "coverage_rate": 1.0,
+                            "intact_rate": 1.0,
+                            "fragmentation_rate": 0.0,
+                            "absence_rate": 0.0
+                        }
+                    },
+                    "size": {
+                        "limit": 500,
+                        "total_chunks": 15,
+                        "compliant": 15,
+                        "oversized_count": 0,
+                        "compliance_rate": 1.0,
+                        "max_chars": 500,
+                        "oversized_chunks": []
+                    },
+                    "page_reconstruction": [
+                        {
+                            "page": 1,
+                            "scanned": false,
+                            "chunk_count": 2,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 2,
+                            "scanned": false,
+                            "chunk_count": 7,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 3,
+                            "scanned": false,
+                            "chunk_count": 4,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 4,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        },
+                        {
+                            "page": 5,
+                            "scanned": true,
+                            "chunk_count": 0,
+                            "normalized_page_equal": null
+                        },
+                        {
+                            "page": 6,
+                            "scanned": false,
+                            "chunk_count": 1,
+                            "normalized_page_equal": true
+                        }
+                    ],
+                    "details": [
+                        {
+                            "id": "TMR-01",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "informative_overview",
+                            "text": "TMR-Lite is a 32-bit programmable down-counter with an AXI4-Lite register interface. This release\ncontains the register block; the counter core connects to its hw_ ports. The block uses one clock, clk, and\none active-low asynchronous reset, rst_n.",
+                            "raw_reference_chars": 247,
+                            "normalized_reference_chars": 247,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C003"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-02",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "informative_repeated",
+                            "text": "This paragraph is informative. It describes typical use of the block in a system and contains no\nrequirement. Integrators usually connect the interrupt output to a platform interrupt controller and map the\nregister block into the peripheral address space of the host processor.",
+                            "raw_reference_chars": 277,
+                            "normalized_reference_chars": 277,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C004"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 2
+                        },
+                        {
+                            "id": "TMR-03",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "0.6\n2026-02-11\nRP\nFirst version.",
+                            "raw_reference_chars": 32,
+                            "normalized_reference_chars": 32,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-04",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 1,
+                            "category": "technical",
+                            "text": "0.9\n2026-05-07\nAS\nByte strobes; SLVERR for unmapped addresses. Register tables re-typed.",
+                            "raw_reference_chars": 88,
+                            "normalized_reference_chars": 88,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C001"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-05",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "The block has an AXI4-Lite slave port (8-bit address, 32-bit data, byte strobes), a clock clk, an active-low\nasynchronous reset rst_n and the hardware ports listed below.",
+                            "raw_reference_chars": 170,
+                            "normalized_reference_chars": 170,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C005"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-06",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "reg_ctrl\nout\n32\nCurrent value of CTRL.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C005"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-07",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "technical",
+                            "text": "reg_scratch\nout\n32\nCurrent value of SCRATCH.",
+                            "raw_reference_chars": 44,
+                            "normalized_reference_chars": 44,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C006"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-08",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.",
+                            "raw_reference_chars": 210,
+                            "normalized_reference_chars": 210,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C006"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-09",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "When CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.",
+                            "raw_reference_chars": 226,
+                            "normalized_reference_chars": 226,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C007"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-10",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "When CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is\nthe usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching\nIRQ_EN bit are both 1.",
+                            "raw_reference_chars": 221,
+                            "normalized_reference_chars": 221,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C007"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-11",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "Writing 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the\nsame cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered\nwith OKAY.",
+                            "raw_reference_chars": 229,
+                            "normalized_reference_chars": 229,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C008"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-12",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional",
+                            "text": "An access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a\nregister a write changes. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 182,
+                            "normalized_reference_chars": 182,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C008"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-13",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "functional_pair",
+                            "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.\nWhen CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.",
+                            "raw_reference_chars": 437,
+                            "normalized_reference_chars": 437,
+                            "eligible_single_chunk": true,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C006",
+                                "C007"
+                            ],
+                            "minimum_chunks": 2,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-14",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 2,
+                            "category": "long_functional",
+                            "text": "The counter starts from LOAD.VALUE when CTRL.EN changes from 0 to 1. Software normally programs\nLOAD and PRESCALE before it sets CTRL.EN. When CTRL.PRESCALE_EN is 0, the counter\ndecrements once per clock cycle.\nWhen CTRL.PRESCALE_EN is 1, the counter decrements once every PRESCALE.DIV + 1 clock cycles.\nWhen the counter reaches zero, IRQ_STAT.EXPIRE is set. When CTRL.PERIODIC is 1, the counter\nreloads LOAD.VALUE after it reaches zero.\nWhen CTRL.PERIODIC is 0, the counter stops at zero and STATUS.IDLE becomes 1. A periodic timer is\nthe usual choice for a system tick. The irq output is high whenever an IRQ_STAT bit and the matching\nIRQ_EN bit are both 1.\nWriting 1 to an IRQ_STAT bit clears it; writing 0 to it has no effect. If hardware sets an IRQ_STAT bit in the\nsame cycle as software clears it, the bit stays set. Writes to read-only registers are ignored and answered\nwith OKAY.\nAn access to an unmapped address is answered with SLVERR. The byte strobes select which bytes of a\nregister a write changes. All registers hold their reset values while rst_n is low.",
+                            "raw_reference_chars": 1072,
+                            "normalized_reference_chars": 1072,
+                            "eligible_single_chunk": false,
+                            "status": "fragmented",
+                            "matching_chunk_ids": [
+                                "C006",
+                                "C007",
+                                "C008"
+                            ],
+                            "minimum_chunks": 3,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-15",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 3,
+                            "category": "informative_note",
+                            "text": "Low-power designs often gate the clock of the block while it is idle; register contents are kept while the clock is\nstopped.",
+                            "raw_reference_chars": 124,
+                            "normalized_reference_chars": 124,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C010"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-16",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "CTRL\n0x00\nRW\n0x00000000\nTimer control.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C012"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-17",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 3,
+                            "category": "technical",
+                            "text": "PRESCALE\n0x0C\nRW\n0x00000003\nPrescaler.",
+                            "raw_reference_chars": 38,
+                            "normalized_reference_chars": 38,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C013"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-18",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "STATUS\n0x10\nRO\n0x00000001\nStatus.",
+                            "raw_reference_chars": 33,
+                            "normalized_reference_chars": 33,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C014"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-19",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 4,
+                            "category": "technical",
+                            "text": "VERSION\n0x24\nRO\n0x00010002\nVersion.",
+                            "raw_reference_chars": 35,
+                            "normalized_reference_chars": 35,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C014"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-20",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 6,
+                            "category": "technical",
+                            "text": "31:0\nVALUE\nRO\n0x544D5201\nBlock identifier 'TMR' rev 1.",
+                            "raw_reference_chars": 54,
+                            "normalized_reference_chars": 54,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        },
+                        {
+                            "id": "TMR-21",
+                            "file": "tmr_datasheet_rev0.9_draft.pdf",
+                            "page": 6,
+                            "category": "technical",
+                            "text": "31:16\nMAJOR\nRO\n0x1\nMajor version.",
+                            "raw_reference_chars": 33,
+                            "normalized_reference_chars": 33,
+                            "eligible_single_chunk": true,
+                            "status": "intact",
+                            "matching_chunk_ids": [
+                                "C015"
+                            ],
+                            "minimum_chunks": 1,
+                            "longest_exact_token_run_if_absent": null,
+                            "source_occurrences": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "aggregate": {
+        "baseline": {
+            "all_references": {
+                "total": 53,
+                "intact": 38,
+                "fragmented": 15,
+                "absent": 0,
+                "covered": 53,
+                "coverage_rate": 1.0,
+                "intact_rate": 0.7169811320754716,
+                "fragmentation_rate": 0.2830188679245283,
+                "absence_rate": 0.0
+            },
+            "eligible_single_chunk": {
+                "total": 50,
+                "intact": 38,
+                "fragmented": 12,
+                "absent": 0,
+                "covered": 50,
+                "coverage_rate": 1.0,
+                "intact_rate": 0.76,
+                "fragmentation_rate": 0.24,
+                "absence_rate": 0.0
+            },
+            "overlength_references": {
+                "total": 3,
+                "intact": 0,
+                "fragmented": 3,
+                "absent": 0,
+                "covered": 3,
+                "coverage_rate": 1.0,
+                "intact_rate": 0.0,
+                "fragmentation_rate": 1.0,
+                "absence_rate": 0.0
+            }
+        },
+        "layout_aware": {
+            "all_references": {
+                "total": 53,
+                "intact": 48,
+                "fragmented": 5,
+                "absent": 0,
+                "covered": 53,
+                "coverage_rate": 1.0,
+                "intact_rate": 0.9056603773584906,
+                "fragmentation_rate": 0.09433962264150944,
+                "absence_rate": 0.0
+            },
+            "eligible_single_chunk": {
+                "total": 50,
+                "intact": 48,
+                "fragmented": 2,
+                "absent": 0,
+                "covered": 50,
+                "coverage_rate": 1.0,
+                "intact_rate": 0.96,
+                "fragmentation_rate": 0.04,
+                "absence_rate": 0.0
+            },
+            "overlength_references": {
+                "total": 3,
+                "intact": 0,
+                "fragmented": 3,
+                "absent": 0,
+                "covered": 3,
+                "coverage_rate": 1.0,
+                "intact_rate": 0.0,
+                "fragmentation_rate": 1.0,
+                "absence_rate": 0.0
+            }
+        }
+    }
+}
