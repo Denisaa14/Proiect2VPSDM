@@ -483,4 +483,72 @@ Am obținut 12/12 teste noi trecute și 30/30 teste Student C trecute în 0,40 s
 
 **Concluzie:** Am implementat și validat o metrică reproductibilă pentru acuratețea celulelor, păstrând separat abaterile structurale și valorile incorecte.
 
+### M2-06 – Evaluarea corectitudinii citărilor
+PROMPT : [Am finalizat implementarea evaluatorului de celule pentru M2. Am obținut 30/30 teste Student C trecute și am verificat rezultatele pentru toate cele trei PDF-uri. Am documentat deciziile tehnice și am actualizat repository-ul.
+
+Următoarea etapă este implementarea evaluării acurateței citărilor.
+
+Analizează structura actuală a proiectului, schema source.schema.json, rezultatele Studentului A, rezultatele Studentului B și chunk-urile generate de Studentul C.
+
+Vreau să dezvoltăm un modul separat, student_c/src/citation_scorer.py, care să permită verificarea citărilor în raport cu documentele PDF originale.
+
+Cerințe:
+
+1. Verifică identitatea documentului, pagina indicată, existența citatului și referința către secțiune.
+2. Compară textul citat cu textul din PDF, utilizând o normalizare conservatoare a spațiilor, fără modificarea valorilor hardware.
+3. Separă existența secțiunii și validitatea intervalului de pagini de confirmarea apartenenței efective a informației la secțiune.
+4. Verifică eventualele neconcordanțe între metadatele obiectului extras și câmpul său source.
+5. Tratează explicit paginile scanate și transcrierile manuale. O citare neverificabilă automat nu trebuie considerată corectă.
+6. Analizează particularitățile citatelor din rândurile tabelelor, inclusiv tabelele rotite și valorile moștenite din celule unite.
+7. Diferențiază citările validate, incorecte, incomplete și neverificate. Raportează toate aceste categorii, fără eliminarea convenabilă a cazurilor problematice din numitor.
+8. Separă verificarea documentului, paginii și textului (source_text_accuracy) de acuratețea citărilor complete (citation_accuracy).
+9. Analizează aplicabilitatea metricilor atât pentru baseline și layout-aware C, cât și pentru rezultatele integrate ale colegilor. Nu inventa câmpuri de secțiune care lipsesc din chunk-urile actuale.
+10. Adaugă teste pozitive și negative pentru verificările implementate, inclusiv document greșit, pagină greșită, citat inexistent, secțiune greșită și transcriere neverificată.
+11. Generează un raport JSON separat, pentru toate cele trei PDF-uri, cu detalii suficiente pentru verificarea manuală a rezultatelor.
+
+Reutilizează PyMuPDF și componentele existente, fără biblioteci suplimentare. Nu modifica implementările Studenților A și B, evaluatorul de celule sau algoritmii de chunking deja validați.
+
+Păstrează implementarea simplă, modulară și ușor de explicat. Precizează ce verificări sunt automatizabile și ce situații necesită validare manuală.
+
+Furnizează codul complet al modulului nou și al testelor, preferabil și sub forma fișierelor Python separate, pentru a evita pierderea unor fragmente la exportarea răspunsului.
+
+Nu prezenta rezultatele propuse drept rezultate experimentale confirmate înainte de rularea efectivă.
+]
+#### Sugestia AI
+
+AI a propus implementarea unui evaluator separat pentru verificarea citatelor și a referințelor la documentele PDF originale. Am separat verificarea existenței textului în document de validarea completă a citării, care include și secțiunea și consistența metadatelor.
+
+#### Decizia mea
+
+Am păstrat implementarea propusă în fișierul `src/citation_scorer.py`, împreună cu cele 19 teste inițiale. Am considerat utilă separarea celor două metrici, deoarece existența textului la pagina corectă nu garantează automat corectitudinea întregii citări.
+
+#### Verificare manuală
+
+Am verificat rândul STATUS din tabelul de registre al documentului TMR, atât în PDF-ul original, cât și în rezultatele Studentului A și ale Studentului B.
+
+Am identificat o neconcordanță: Studentul A declară secțiunea 4 ca fiind limitată la pagina 3, deși tabelul extras de Studentul B continuă la pagina 4.
+
+Am păstrat această neconcordanță în raport, fără să modific rezultatele colegilor.
+
+#### Verificarea critică a codului generat
+
+În urma verificării suplimentare, am identificat că metoda inițială de căutare textuală putea accepta un fragment din interiorul unei valori hexazecimale. De exemplu, citatul CTRL 0x1 era validat pentru textul original CTRL 0x10.
+
+Am adăugat testul `test_partial_hex_value`, care inițial a eșuat, confirmând problema.
+
+Am modificat implementarea pentru a verifica limitele cuvintelor în cazul citărilor structurate, utilizând biblioteca standard `re`. Am păstrat comportamentul de căutare textuală pentru chunk-urile care pot conține fragmente de cuvinte.
+
+Am adăugat și teste pentru fragmentarea începutului unui cuvânt și pentru comportamentul chunk-urilor fără secțiune.
+
+#### Rezultate
+
+- 22/22 teste pentru evaluatorul de citări.
+- 52/52 teste pentru întreaga implementare Student C.
+- Rezultatele evaluării celor trei documente au rămas neschimbate după corecție.
+- Reproductibilitatea raportului inițial a fost confirmată prin compararea hash-urilor.
+
+#### Limitări
+
+Evaluatorul nu validează automat transcrierile manuale ale paginilor scanate. De asemenea, verificarea citărilor complete depinde de corectitudinea structurii secțiunilor furnizate de Studentul A. Verificarea limitelor cuvintelor nu înlocuiește validarea semantică a valorilor hardware.
+
 
