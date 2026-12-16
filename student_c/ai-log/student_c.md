@@ -633,4 +633,78 @@ Setul gold a fost verificat automat în raport cu stratul textual al PDF-urilor,
 
 Rezultatele susțin un avantaj al metodei layout-aware pentru referințele evaluate, fără a demonstra superioritatea acesteia în toate situațiile posibile.
 
+### M2-08 — Verificarea bugetului de context
+PROMPT:
 
+Am finalizat evaluarea chunking-ului layout-aware pentru Student C. Rezultatele sunt 76% pentru baseline și 96% pentru layout-aware privind păstrarea referințelor eligibile într-un singur chunk. Implementarea are 74 de teste trecute.
+
+Atașez versiunea actualizată a proiectului.
+
+Cerința profesoarei pentru Student C la M2 include verificarea dimensiunii fiecărui chunk în raport cu bugetul de context al modelului pentru un laptop cu 8 GB RAM.
+
+Te rog să implementezi un evaluator separat, respectând următoarele cerințe:
+
+1. Analizează documentația M1, deciziile existente și implementările actuale. Verifică dacă a fost stabilit anterior un buget numeric de context. Dacă acesta lipsește, semnalează lipsa și propune o valoare justificată, configurabilă, fără să pretinzi că a fost stabilită la M1.
+
+2. Separă explicit numărul de caractere, numărul de tokeni și memoria RAM. Nu deduce consumul real de memorie exclusiv din lungimea textului.
+
+3. Analizează posibilitatea unui context total de 2048 de tokeni, cu 512 rezervați instrucțiunilor și metadatelor, 512 răspunsului și 1024 informației extrase. Justifică această alegere sau propune o alternativă argumentată.
+
+4. Dacă există un tokenizer funcțional instalat local, utilizează-l și documentează modelul corespunzător. În caz contrar, propune o estimare conservatoare, reproductibilă și offline, explicând limitele acesteia. Nu prezenta estimările drept numărători exacte de tokeni.
+
+5. Verifică fiecare chunk generat de baseline și layout-aware pentru toate cele trei PDF-uri. Verifică separat și chunk-urile efectiv furnizate de Student A, deoarece acestea fac parte din rezultatul integrat al echipei.
+
+6. Include un raport cu numărul de chunk-uri analizate, numărul celor conforme și neconforme, dimensiunea maximă, media și detaliile individuale pentru fragmentele care depășesc bugetul. Distinge verificarea limitei algoritmice de 500 de caractere de verificarea bugetului de context.
+
+7. Tratează explicit limitarea deja identificată în layout_chunker.py privind cuvintele mai lungi de 500 de caractere. Nu modifica algoritmul fără justificare și nu ascunde eventualele încălcări ale limitei.
+
+8. Adaugă teste pentru fragmente sub limită, exact la limită, peste limită, valori invalide ale configurației și text gol. Include un experiment sintetic care demonstrează că verificarea detectează un fragment deliberat supradimensionat.
+
+9. Propune fișierele `student_c/src/context_budget.py`, `student_c/tests/test_context_budget.py` și un raport `student_c/results/context_budget.json`. Nu modifica implementările anterioare sau fișierele colegilor.
+
+10. Rulează local verificările dacă mediul disponibil permite. Raportează numai rezultate efectiv obținute și delimitează clar concluziile despre bugetul de context de cele care ar necesita un benchmark real al memoriei RAM.
+
+Păstrează implementarea simplă, deterministă și fără dependențe suplimentare dacă nu sunt necesare. Nu efectua descărcări automate, nu introduce un model LLM în repository și nu trece încă la raportul final M2.
+
+Furnizează fișierele complete, justificarea deciziilor, rezultatele experimentale, limitările și comenzile pentru verificarea locală.
+
+
+### M2-08 – Evaluarea bugetului de context
+
+#### Sugestia AI
+
+AI a propus implementarea unui evaluator separat pentru verificarea dimensiunii chunk-urilor și a încadrării acestora într-un buget estimat de context.
+
+În documentația M1 analizată nu a fost identificată o valoare numerică explicită a bugetului de tokeni, fiind menționată doar constrângerea de 8 GB RAM.
+
+#### Decizia mea
+
+Am păstrat implementarea din `context_budget.py`, cu o configurație de lucru de 2048 de tokeni, dintre care 512 rezervați instrucțiunilor și metadatelor, 512 răspunsului și 1024 informației extrase.
+
+Am utilizat numărul de octeți UTF-8 drept estimare conservatoare și reproductibilă offline. Am ales să nu introduc dependențe suplimentare sau să descarc un model LLM pentru această etapă.
+
+Am separat verificarea limitei algoritmice de 500 de caractere de verificarea bugetului de context.
+
+#### Verificare și analiză critică
+
+Am rulat evaluatorul pe toate cele trei PDF-uri, pentru ambele metode ale Studentului C și pentru chunk-urile furnizate de Student A.
+
+Pentru a verifica funcționarea evaluatorului, am repetat experimentul cu un buget mai restrictiv, de 512 tokeni estimați disponibili pentru informație.
+
+În această configurație, trei chunk-uri ale Studentului A au depășit bugetul, în timp ce toate chunk-urile Studentului C au rămas conforme. Am salvat separat raportul experimentului alternativ în `results/context_budget_512.json`.
+
+Am revenit ulterior la configurația implicită și am verificat reproductibilitatea prin compararea hash-urilor fișierului rezultat.
+
+#### Rezultate
+
+- 16/16 teste specifice bugetului de context.
+- 90/90 teste pentru întreaga implementare Student C.
+- 144/144 chunk-uri conforme cu bugetul estimat de 1024 de tokeni.
+- 141/144 chunk-uri conforme cu bugetul estimat de 512 tokeni.
+- Reproductibilitatea raportului implicit a fost confirmată.
+
+#### Limitări
+
+Estimatorul bazat pe octeți UTF-8 nu reprezintă o numărătoare exactă a tokenilor unui model concret și nici o limită superioară demonstrată pentru orice tokenizer.
+
+Bugetul adoptat reprezintă o decizie experimentală pentru M2. Nu am măsurat consumul real de RAM al unui model LLM, astfel încât rezultatele nu demonstrează automat posibilitatea rulării acestuia pe un sistem cu 8 GB RAM.
